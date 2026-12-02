@@ -104,6 +104,19 @@
       },
       "target_shabbat": "2026-11-28",
       "category": "tanach"
+    },
+    {
+      "id": "5787-2026-12-05",
+      "title": {
+        "en": "Vayeishev: What Careful Listening Might Change",
+        "he": "וישב: מה עשויה לשנות הקשבה קשובה"
+      },
+      "parashah": {
+        "en": "Vayeishev",
+        "he": "וישב"
+      },
+      "target_shabbat": "2026-12-05",
+      "category": "tanach"
     }
   ]
 }
