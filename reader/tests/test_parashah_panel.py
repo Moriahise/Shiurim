@@ -71,9 +71,35 @@ class ParashahTests(unittest.TestCase):
                 for edition in reading["versions"].values():
                     self.assertTrue(edition["title"] and edition["source"] and edition["text"])
                     self.assertIn(edition["license"], allowed)
-        html = parashah_panel.parashah_page(entries["vayishlach"])
+        html = parashah_panel.mefarshim_page(entries["vayishlach"])
         self.assertIn('lang="he" dir="rtl"', html)
         self.assertIn("Ben Ish Chai · Second Year", html)
+
+    def test_complete_mefarshim_are_stored_verse_by_verse_for_every_portion(self):
+        if "commentaries" not in parashah_panel.CONFIG["sources"]:
+            self.skipTest("commentaries are specific to Shiurim")
+        allowed = {"Public Domain", "CC0", "CC-BY", "CC-BY-SA"}
+        entries = parashah_panel.load()
+        for portion in entries.values():
+            works = portion["mefarshim"]
+            self.assertEqual([w["key"] for w in works], list(parashah_panel.MEFARSHIM_ORDER), portion["slug"])
+            for work in works:
+                self.assertIn(work["versions"]["he"]["license"], allowed)
+                for edition in work["versions"]["en"]:
+                    self.assertTrue(edition["license"] in allowed or edition["license"] == "CC-BY-NC" and "Strickman" in edition["title"])
+            verses = {(v["c"], v["v"]) for v in portion["chumash"]["verses"]}
+            covered = {(c, v) for c, v in verses for w in works if str(v) in w["chapters"].get(str(c), {})}
+            self.assertGreater(len(covered), len(verses) // 3, portion["slug"])
+        html = parashah_panel.mefarshim_page(entries["noach"])
+        for key in parashah_panel.MEFARSHIM_ORDER:
+            self.assertIn(f'data-pa-mef="{key}"', html)
+            self.assertIn(f'data-mef="{key}"', html)
+        self.assertIn('id="noach-m-6-9"', html)
+        self.assertIn("Hebrew only", html)  # Abarbanel has little English
+        main = parashah_panel.parashah_page(entries["noach"])
+        self.assertIn('href="mefarshim/"', main)
+        markup, _, _ = parashah_panel.panel([entries["noach"]])
+        self.assertIn('data-src="../../parashah/noach/mefarshim/"', markup)
 
     def test_hirsch_has_the_same_verses_as_the_chumash(self):
         editions = parashah_panel.load()
