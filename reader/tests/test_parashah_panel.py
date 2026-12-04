@@ -12,7 +12,7 @@ DATA = ROOT / "reader/parashah-aids/data"
 
 
 def record(slug, en, he):
-    return {"slug": slug, "en": en, "he": he, "sichos": [{"title": "Sicha", "url": "https://www.chabad.org/x"}],
+    return {"slug": slug, "en": en, "he": he, "book": "Genesis", "sichos": [{"title": "Sicha", "url": "https://www.chabad.org/x"}],
             "dailyzohar": "https://dailyzohar.com/parasha/x/", "zohar": None,
             "zohar_link": {"section": "Zohar, " + en, "he_section": "זהר, " + he, "url": "https://www.sefaria.org/Zohar"},
             "moharan": {"ref": "Likutei Moharan 1", "heRef": "ליקוטי מוהר״ן א", "score": 3, "complete": True,
@@ -56,6 +56,25 @@ class ParashahTests(unittest.TestCase):
             if "moharan" in sources:
                 self.assertTrue(r["moharan"]["sections"], path.name)
 
+    def test_local_commentaries_cover_all_portions_with_edition_attribution(self):
+        if "commentaries" not in parashah_panel.CONFIG["sources"]:
+            self.skipTest("commentaries are specific to Shiurim")
+        allowed = {"Public Domain", "CC0", "CC-BY", "CC-BY-SA"}
+        entries = parashah_panel.load()
+        self.assertEqual(len(entries), 54)
+        for portion in entries.values():
+            readings = portion["commentaries"]
+            names = {reading["en"] for reading in readings}
+            self.assertTrue({"Ramban", "Abarbanel", "Ibn Ezra", "Or HaChaim"} <= names, portion["slug"])
+            for reading in readings:
+                self.assertTrue(reading["url"].startswith("https://www.sefaria.org/"))
+                for edition in reading["versions"].values():
+                    self.assertTrue(edition["title"] and edition["source"] and edition["text"])
+                    self.assertIn(edition["license"], allowed)
+        html = parashah_panel.parashah_page(entries["vayishlach"])
+        self.assertIn('lang="he" dir="rtl"', html)
+        self.assertIn("Ben Ish Chai · Second Year", html)
+
     def test_lesson_gains_a_small_panel_and_the_parashah_page_holds_the_text(self):
         source = next(iter(sorted((ROOT / "site/shiur").glob("*/index.html"))))
         found = [record("bereshit", "Bereshit", "בראשית")]
@@ -74,7 +93,8 @@ class ParashahTests(unittest.TestCase):
         for key, _, _ in parashah_panel.TABS:
             self.assertIn(f'id="{key}" data-pane="{key}"', standalone)
         expected = {"chumash": 'lang="he" dir="rtl"><b>בראשית.</b>', "moharan": "Happy are those",
-                    "zohar": "https://dailyzohar.com/parasha/x/", "sichos": "https://www.chabad.org/x"}
+                    "zohar": "https://dailyzohar.com/parasha/x/", "sichos": "https://www.chabad.org/x",
+                    "commentaries": "https://archive.org/details/derpentateuch01hirsuoft"}
         for key, _, _ in parashah_panel.TABS:
             self.assertIn(expected[key], standalone)
 

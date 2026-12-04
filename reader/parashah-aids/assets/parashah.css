@@ -57,6 +57,13 @@ html[data-mode=en] .pa-zp .pa-ar{display:none}
 .pa-credit{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-size:10.5px;color:var(--muted);line-height:1.6}
 .pa-sichos{list-style:none;padding:0;margin:0}
 .pa-sichos li{padding:11px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:16px}
+.pa-comment{margin:0 0 10px;border:1px solid var(--line);background:var(--white)}
+.pa-comment>summary{cursor:pointer;padding:9px 13px;color:var(--ink)}
+.pa-comment-body{padding:10px 13px;border-top:1px solid var(--line)}
+.pa-comment-body .pa-credit{margin:14px 0 0}
+.pa-comment-kind{font-size:.76em;margin-inline-start:.55em;color:var(--muted)}
+.pa-comment-text{line-height:1.75;margin-block:8px}
+.pa-comment-text[lang=he]{font-family:var(--he);font-size:1.19em}
 .pa-links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px}
 .pa-cards{display:grid;gap:12px;margin:6px 0 10px}
 .pa-card{display:block;padding:16px 18px;background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold)}

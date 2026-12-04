@@ -1,0 +1,1259 @@
+{
+  "bereshit": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>בְּרֵאשִׁית בָּרָא אֱלֹהִים</b> אָמַר רַבִּי יִצְחָק: לֹא הָיָה צָרִיךְ לְהַתְחִיל הַתּוֹרָה אֶלָּא מֵ\"הַחֹדֶשׁ הַזֶּה לָכֶם\" (שמות יב ב), שֶׁהִיא מִצְוָה רִאשׁוֹנָה שֶׁנִּצְטַוּוּ בָּהּ יִשְׂרָאֵל. וּמָה טַעַם פָּתַח בִּבְרֵאשִׁית? שֶׁאִם יֹאמְרוּ אֻמּוֹת הָעוֹלָם: \"לִסְטִים אַתֶּם, שֶׁכְּבַשְׁתֶּם לָכֶם אַרְצוֹת שִׁבְעָה גּוֹיִם\", הֵם אוֹמְרִים לָהֶם: \"כָּל הָאָרֶץ שֶׁל הַקָּבָּ\"ה הִיא, וּנְתָנָהּ לַאֲשֶׁר יָשַׁר בְּעֵינָיו; וּבִרְצוֹנוֹ נְתָנָהּ לָהֶם, וּבִרְצוֹנוֹ נְטָלָהּ מֵהֶם וּנְתָנָהּ לָנוּ\". וְזוֹ אַגָּדָה בַּלָּשׁוֹן שֶׁכְּתָבָהּ רַבֵּינוּ שְׁלֹמֹה בְּפֵרוּשָׁיו. וְיֵשׁ לִשְׁאֹל בָּהּ, כִּי צֹרֶךְ גָּדוֹל הוּא לְהַתְחִיל הַתּוֹרָה בִּ\"בְרֵאשִׁית בָּרָא אֱלֹהִים\", כִּי הוּא שֹׁרֶשׁ הָאֱמוּנָה; וְשֶׁאֵינוֹ מַאֲמִין בָּזֶה וְחוֹשֵׁב שֶׁהָעוֹלָם קַדְמוֹן, הוּא כּוֹפֵר בָּעִקָּר וְאֵין לוֹ תּוֹרָה כְּלָל. וְהַתְּשׁוּבָה, מִפְּנֵי שֶׁמַּעֲשֵׂה בְּרֵאשִׁית – סוֹד עָמֹק, אֵינוֹ מוּבָן מִן הַמִּקְרָאוֹת, וְלֹא יִוָּדַע עַל בֻּרְיוֹ אֶלָּא מִפִּי הַקַּבָּלָה עַד מֹשֶׁה רַבֵּנוּ מִפִּי הַגְּבוּרָה, וְיוֹדְעָיו חַיָּבִין לְהַסְתִּיר אוֹתוֹ. לְכָךְ אָמַר רַבִּי יִצְחָק שֶׁאֵין לְהַתְחָלַת הַתּוֹרָה צֹרֶךְ בִּ\"בְרֵאשִׁית בָּרָא\", וְהַסִּפּוּר בְּמָה שֶׁנִּבְרָא בְּיוֹם רִאשׁוֹן וּמָה נַעֲשָׂה בְּיוֹם שֵׁנִי וּשְׁאָר הַיָּמִים, וְהָאֲרִיכוּת בִּיצִירַת אָדָם וְחַוָּה, וְחֶטְאָם וְעָנְשָׁם, וְסִפּוּר גַּן עֵדֶן וְגֵרוּשׁ אָדָם מִמֶּנּוּ, כִּי כָל זֶה לֹא יוּבַן בִּינָה שְׁלֵמָה מִן הַכְּתוּבִים. וְכָל שֶׁכֵּן סִפּוּר דּוֹר הַמַּבּוּל וְהַפַּלָּגָה, שֶׁאֵין הַצֹּרֶךְ בָּהֶם גָּדוֹל. וְיַסְפִּיק לְאַנְשֵׁי הַתּוֹרָה בִּלְעֲדֵי הַכְּתוּבִים הָאֵלֶּה, וְיַאֲמִינוּ בִּכְלָל בַּנִּזְכָּר לָהֶם בַּעֲשֶׂרֶת הַדִּבְּרוֹת (שמות כ י): \"כִּי שֵׁשֶׁת יָמִים עָשָׂה ה' אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ אֶת הַיָּם וְאֶת כָּל אֲשֶׁר בָּם וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי\", וְתִשָּׁאֵר הַיְּדִיעָה לַיְּחִידִים שֶׁבָּהֶם הֲלָכָה לְמֹשֶׁה מִסִּינַי, עִם הַתּוֹרָה שֶׁבְּעַל פֶּה. וְנָתַן רַבִּי יִצְחָק טַעַם לָזֶה, כִּי הִתְחִילָה הַתּוֹרָה בִּ\"בְרֵאשִׁית בָּרָא אֱלֹהִים\" וְסִפּוּר כָּל עִנְיַן הַיְּצִירָה עַד בְּרִיאַת אָדָם, וְשֶׁהִמְשִׁילוֹ בְּמַעֲשֵׂה יָדָיו וְכֹל שַׁתָּ תַחַת רַגְלָיו, וְגַן עֵדֶן – שֶׁהוּא מִבְחַר הַמְּקוֹמוֹת הַנִּבְרָאִים בָּעוֹלָם הַזֶּה – נַעֲשָׂה מָכוֹן לְשִׁבְתּוֹ, עַד שֶׁגֵּרֵשׁ אוֹתוֹ חֶטְאוֹ מִשָּׁם. וְאַנְשֵׁי דּוֹר הַמַּבּוּל, בְּחֶטְאָם גֹּרְשׁוּ מִן הָעוֹלָם כֻּלּוֹ, וְהַצַּדִּיק בָּהֶם לְבַדּוֹ נִמְלָט, הוּא וּבָנָיו. וְזַרְעָם, חֶטְאָם גָּרַם לָהֶם לַהֲפִיצָם בִּמְקוֹמוֹת וּלְזָרוֹתָם בַּאֲרָצוֹת, וְתָפְשׂוּ לָהֶם הַמְּקוֹמוֹת לְמִשְׁפְּחוֹתָם בְּגוֹיֵיהֶם כְּפִי שֶׁנִּזְדַּמֵּן לָהֶם. אִם כֵּן רָאוּי הוּא, כַּאֲשֶׁר יוֹסִיף הַגּוֹי לַחֲטוֹא, שֶׁיֹּאבַד מִמְּקוֹמוֹ וְיָבוֹא גּוֹי אַחֵר לָרֶשֶׁת אֶת אַרְצוֹ, כִּי כֵן הוּא מִשְׁפַּט הָאֱלֹהִים בָּאָרֶץ מֵעוֹלָם. וְכָל שֶׁכֵּן עִם הַמְסֻפָּר בַּכָּתוּב כִּי כְּנַעַן מְקֻלָּל וְנִמְכַּר לְעֶבֶד עוֹלָם, וְאֵינוֹ רָאוּי שֶׁיִּירַשׁ מִבְחַר מְקוֹמוֹת הַיִּשּׁוּב, אֲבָל יִירָשׁוּהָ עַבְדֵי ה' זֶרַע אוֹהֲבוֹ, כְּעִנְיָן שֶׁכָּתוּב (תהלים קה מד): \"וַיִּתֵּן לָהֶם אַרְצוֹת גּוֹיִם וַעֲמַל לְאֻמִּים יִירָשׁוּ בַּעֲבוּר יִשְׁמְרוּ חֻקָּיו וְתוֹרֹתָיו יִנְצֹרוּ\". כְּלוֹמַר, שֶׁגֵּרֵשׁ מִשָּׁם מוֹרְדָיו, וְהִשְׁכִּין בּוֹ עוֹבְדָיו, שֶׁיֵּדְעוּ כִּי בַּעֲבוֹדָתוֹ יִנְחָלוּהָ, וְאִם יֶחְטְאוּ לוֹ – תָּקִיא אוֹתָם הָאָרֶץ כַּאֲשֶׁר קָאָה אֶת הַגּוֹי אֲשֶׁר לִפְנֵיהֶם. וַאֲשֶׁר יְבָאֵר הַפֵּרוּשׁ שֶׁכָּתַבְתִּי, לְשׁוֹנָם בִּבְרֵאשִׁית רַבָּה (פרשה א) שֶׁאֲמָרוּהָ שָׁם בַּלָּשׁוֹן הַזֶּה: רַבִּי יְהוֹשֻׁעַ דְּסִכְנִין בְּשֵׁם רַבִּי לֵוִי פָּתַח, \"כֹּחַ מַעֲשָׂיו הִגִּיד לְעַמּוֹ\" (תהלים קיא ו). מָה טַעַם גִּלָּה לָהֶם הקב\"ה לְיִשְׂרָאֵל מַה שֶׁנִּבְרָא בְּיוֹם רִאשׁוֹן וּמָה שֶׁנִּבְרָא בְּיוֹם שֵׁנִי? מִפְּנֵי ז' אֻמּוֹת, שֶׁלֹּא יִהְיוּ מוֹנִין אֶת יִשְׂרָאֵל וְאוֹמְרִים לָהֶם: הֲלֹא אֻמָּה שֶׁל בְּזִיזוֹת אַתֶּם. וְיִשְׂרָאֵל מְשִׁיבִין לָהֶם: וְאַתֶּם הֲלֹא בְּזוּזָה הִיא בְּיֶדְכֶם, הֲלֹא \"כַּפְתֹּרִים הַיֹּצְאִים מִכַּפְתּוֹר הִשְׁמִידֻם וַיֵּשְׁבוּ תַחְתָּם\" (דברים ב כג). הָעוֹלָם וּמְלוֹאוֹ שֶׁל הקב\"ה הוּא, כְּשֶׁרָצָה – נְתָנוֹ לָכֶם; כְּשֶׁרָצָה – נְטָלוֹ מִכֶּם וּנְתָנוֹ לָנוּ. הֲדָא הוּא דִכְתִיב (תהלים קיא ו), \"לָתֵת לָהֶם נַחֲלַת גּוֹיִם\" – \"כֹּחַ מַעֲשָׂיו הִגִּיד לְעַמּוֹ\": בִּשְׁבִיל לָתֵת לָהֶם נַחֲלַת גּוֹיִם, הִגִּיד לָהֶם אֶת בְּרֵאשִׁית. וּכְבָר בָּא לָהֶם מִמָּקוֹם אַחֵר עוֹד הָעִנְיָן שֶׁהִזְכַּרְתִּי. בְּתַעֲלוּמוֹת מַעֲשֵׂה בְּרֵאשִׁית, אָמְרוּ רַבּוֹתֵינוּ זַ\"ל: \"כֹּחַ מַעֲשָׂיו הִגִּיד לְעַמּוֹ\", לְהַגִּיד כֹּחַ מַעֲשֵׂה בְּרֵאשִׁית לְבָשָׂר וָדָם אִי אֶפְשָׁר; לְפִיכָךְ סָתַם לְךָ הַכָּתוּב בְּרֵאשִׁית בָּרָא אֱלֹהִים. אִם כֵּן נִתְבָּאֵר מָה שֶׁאָמַרְנוּ בָּזֶה."
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "IN THE BEGINNING G-D CREATED. Rabbi Yitzchak said: The Torah, which is the book of laws, should have begun with the verse, <i>This month shall be unto you the first of the months</i>, which is the first commandment given to Israel. What then is the reason that it begins with the creation? Should the nations of the world say to Israel, “You are robbers because you took unto yourselves the lands of the seven nations of Canaan,” they [Israel] may reply to them, “The whole world belongs to the Holy One, blessed be He. He gave it to whom He pleased, and according to His Will, He took it [the land] from them and gave it to us.”<br>This is a homiletic exposition as quoted by Rabbi Shlomo [Rashi] in his commentaries.<br>One may object that it was indeed very necessary to begin the Torah with the chapter of <i>In the beginning G-d created</i> for this is the root of faith, and he who does not believe in this and thinks the world was eternal denies the essential principle of the [Judaic] religion and has no Torah at all.<br>The answer is that the process of creation is a deep mystery not to be understood from the verses, and it cannot truly be known except through the tradition going back to Moses our teacher who received it from the mouth of the Almighty, and those who know it are obligated to conceal it. It is for this reason that Rabbi Yitzchak said that it was not necessary for the Torah to begin with the chapter of <i>In the beginning G-d created</i> and the narration of what was created on the first day, what was done on the second and other days, as well as a prolonged account of the creation of Adam and Eve, their sin and punishment, and the story of the Garden of Eden and the expulsion of Adam from it, because all this cannot be understood completely from the verses. It is all the more unnecessary for the story of the generations of the flood and of the dispersion to be written in the Torah for there is no great need of these narratives, and, for people who believe in the Torah, it would suffice without these verses. They would believe in the general statement mentioned to them in the Ten Commandments: <i>For in six days the Eternal made heaven and earth, the sea, and all that is in them, and rested on the seventh day</i>, and the knowledge of the process of creation would remain with individuals as a tradition from Moses who received the law on Sinai together with the Oral Torah.<br>Rabbi Yitzchak then gave a reason for it. The Torah began with the chapter of <i>In the beginning G-d created</i> and recounted the whole subject of creation until the making of man, how He [G-d] granted him dominion over the works of His hands, and that He put all things under his feet; and how the Garden of Eden, which is the choicest of places created in this world, was made the place of his abode until his sin caused his expulsion therefrom; and how the people of the generation of the flood were completely expelled from the world on account of their sin, and the only righteous one among them — he [Noah] and his children — were saved; and how the sin of their descendants caused them to be scattered to various places and dispersed to different countries, and how subsequently they seized unto themselves places <i>after their families, in their nations</i>, as chance permitted. If so, it is proper that when a people continues to sin it should lose its place and another people should come to inherit its land, for such has been the rule of G-d in the world from the beginning. This is true all the more regarding that which is related in Scripture, namely that Canaan was cursed and sold as a servant forever. It would therefore not be proper that he inherit the choicest of places of the civilized world. Rather, the servants of G-d — the seed of His beloved one, Abraham — should inherit it, even as it is written, <i>And He gave them the lands of the nations, and they took the labor of the peoples in possession; that they might keep His statutes, and observe His laws</i>. That is to say, He expelled those who rebelled against Him, and settled therein those who served Him so that they know by serving Him they will inherit it, whereas if they sin against Him, the land will vomit them out, just as it vomited out the nation before them.<br>Elucidating the explanation I have written are the words of the Sages in Bereshith Rabbah, wherein they say as follows: “Rabbi Yehoshua, of the city of Siknin, in the name of Rabbi Levi opened [his discourse on this chapter of Creation with the verse]: <i>He hath declared to His people the power of His works</i>. Why did the Holy One, blessed be He, reveal to Israel what was created on the first day and what was created on the second day? It is on account of the seven nations who inhabited the land of Canaan, so that they should not taunt Israel and say to them: ‘Are you not a nation of robbers?’ Israel could then reply to them: ‘And you, is it not booty in your hands? <i>Have not the Caphtorim that came forth from Caphtor destroyed them and dwelt in their stead?</i> The world and the fullness thereof belong to the Holy One, blessed be He. When He willed it, He gave it to you, and when He willed it, He took it from you and gave it to us.’ It is this which Scripture says, <i>To give them the heritage of the nations</i>. <i>He hath declared to His people the power of His works</i> in order <i>to give them the heritage of the nations</i>. Hence He told them the account of creation.”<br>There is yet another source for the subject I have mentioned: the mysteries in the process of creation. It is what our Rabbis of blessed memory have said: <i>“He hath declared to His people the power of His works</i>. To declare the power of the process of creation to a mortal being is impossible. Therefore, Scripture closed the matter: <i>In the beginning G-d created.”</i> Thus is elucidated what we have said on this subject."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "ידבר ומסדר הבריאה טעם סמיכות מלות בראשית למלת ברא<br><b>בראשית ברא אלהים עד יום אחד.</b> ראיתי להעיר בפסוקים האלה שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>בראשית</b> חכמינו אמרו שהבי\"ת נוסף כבי\"ת בָראשונָה (בראשית י\"ג ד'), כי נמצא \"ראשונה יסעו\" (במדבר ב' ט') ואילו היה טעמו כן, היה הבי\"ת נקמץ בקמץ גדול וי\"א כי בראשית לעולם סמוך והטעם בראשית הערב או הלילה או החשך והנה שכחו \"וירא ראשית לו\" (דבר' ל\"ג כ\"א), וי\"א שהבי\"ת נושא (צ\"ל נוסף) בלי טעם וטעמם שלא יעלה על לב שאין ראשית לשמים ולארץ ע\"כ אמר בראשית, ולפי דעתי שהוא סמוך, כמו, \"בראשית ממלכת יהויקים\" (ירמי' כ\"ו א'), ואל תתמה איך נסמך על פועל עבר והנה כן \"תחלת דבר ד' בהושע ויאמר ד' אל הושע\" (הושע א' ב'), קרית חנה דוד (ישעי' כ\"ט א') והטעם יתבאר לך בפסוק השני,"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "בְּעֵזֶר יוֹצֵר אוֹרָה. אֲבָאֵר פֵּירוּשׁ הַתּוֹרָה. לְיַחֵד שְׁמוֹ הַנּוֹרָא. אֲשֶׁר עָשַׂאנִי מֵרֵאשִׁית. וַיְעָצַנִי וְקָרָאנִי רֵאשִׁית. לַעֲסוֹק בְּנוֹעַם רֵאשִׁית. אַתְחִיל לְבָאֵר סֵפֶר בְּרֵאשִׁית:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Bereshit, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Bereshit%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ויעש ה' אלהים לאדם ולאשתו כתנות עור וילבשם, הנה ידוע מה שכתב רבינו האר\"י ז\"ל בענין הלבושים דאדם הראשון קודם החטא היו כתנות אור מן ה\"חשמל\" וכשחטא הפסיד אותם הלבושים ד\"חשמל\" שהם שע\"ח נהורין כמנין \"חשמל\", ועשה לו מלבוש אחר מקליפת נגה והם כתנת עור וכנזכר בעץ חיים שער ק\"ן פרק ד' יעוין שם, גם כתב הארי ז\"ל בשער הכונות בכונת מלביש ערומים, דמלבוש האדם הוא מן הקדושה ועל ידי עבירות שעושה גורם שיתאחזו הקליפות במלבושיו, והנה המלבושים יש בהם אור המקיף מחוץ להם כנודע כי יש אור פנימי בפנים ונכלל בתוך הגוף, והמלבוש סובב את הגוף ועל המלבוש הם האורות המקיפים ועומדים מחוץ המלבושים, ולכל לבוש ולבוש יש בחינת אור מקיף כפי ערכו, ואין לך דבר שדוחה את הקליפות כמו אור מקיף, לפי שאין יכולת בקליפות לינק ולהתאחז באור המקיף, ולכן הוא עומד בחוץ ואין לו פחד מהקליפות וכו' יעוין שם:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Bereshit, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Bereshit%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ותרא האישה כי טוב העץ למאכל וכי תאווה הוא לעיניים ונחמד העץ להשכיר ותיקח מפריו ותאכל (בראשית ג, ו). הינה, רבותינו זיכרונם לברכה אמרו (ברכות מ.): עץ שאכל אדם הראשון, חיטה היה. עוד אמרו (שם): גפן היה. עוד אמרו (שם): תאנה היה. ובאמת, אלו ואלו דברי אלוקים חיים, דכלהו איתנהו, כי עץ הדעת היה בו פרי טעם חיטה, ופרי טעם תאנה, ופרי טעם גפן. ואל תתמה על הדבר – הלוא במן מצינו דאמרו רבותינו זיכרונם לברכה (ספרי בהעלתך יא, ה) שהיה מתהפך לכל טעמים שבעולם. ונראה דהיה בעץ הדעת פרות משלושה מינים אלו שהם ראשי תבות חג\"ת, מכונים לשלושה קוין שהם: ח'סד ג'בורה ת'פארת, אשר גם כן ראשי תבות שלהם חג\"ת; והאדם שנקרא \"עץ השדה\" (דברים כ, יט), הנה גם בו יש שלושה קווין שהם חג\"ת; ולכן זכר הכתוב שלושה חלוקות: \"טוב העץ למאכל\" – כנגד פרות שהיה בהם טעם חיטה; ונרמזה החיטה במילת \"טוב\" במלואם: טית ואו בית, אותיות באמצעיות עם כולל עולים מספר \"חטה\" שהוא כ\"ב. \"וכי תאווה הוא לעיניים\" – כנגד פירות שהיה בהם טעם תאנה, ונרמזה התאנה בתבת \"תאוה\" הם אותיות \"תאנה\". וכיצד יתחלף? הנה הוא\"ו באותיות א\"ט ב\"ח ג\"ז ד\"ו יתחלף בדלת, ואות דלת באותיות דטלנ\"ת יתחלף בנון; וסדר חילוף כזה נמצא בסוד ארבעה נהרות; ועוד מצינו לרבנו האר\"י ז\"ל שנשתמש בחילוף כיוצא בזה. \"ונחמד העץ להשכיל\" – כנגד פרות שהיה בהם טעם גפן, כי הגפן יוצא ממנו יין שהוא מפקח, כמו שאמרו רבותינו זיכרונם לברכה (יומא עו:): חמרא וריחני פקחין; ונרמזו הענבים בתבת \"העץ להשכיל\", כי אותיות \"עץ\" עם כולל שתי אותיות עולים מספר \"מענב\", רוצה לומר, שיש בעץ טעם מענב. ולכן, בעת שאנחנו נכנסים לשבת, נעשה קדושת השבת בשלושה דברים: לתקן קלקול עץ הדעת שנעשה סמוך לכניסת שבת, שהיה בסוף יום שישי (סנהדרין לח:) שכבר התחילה תוספת שבת להיכנס, והינו, שנעשה קדוש של שבת בכניסתו ביין ולחם ונר; והינו, לחם – תיקון של \"ותרא האישה כי טוב העץ למאכל\"; ונר – תיקון של \"וכי תאווה הוא לעיניים\", כי הנאת הנר היא למראה עיניים, וצריך גם כן להסתכל בנרות; והיין של הקידוש – תיקון של \"ונחמד העץ להשכיל\", כי חמרא וריחני פקחין, ולכן נביא גם כן הדס להריח. ובמקום אחר כתבתי, בסיעתא דשמיא: כמו שחטא אדם הראשון וחוה היה על ידי אכילה, כן עיקר התיקון שצריכין אנחנו לתקן יהיה על ידי אכילה, כמו שמצינו בהכשר כלים של איסור דקימא לן: כבולעו, כך פולטו (פסחים ל:), וכן הדבר הזה, כמו שבלעו הנשמות זוהמה על ידי אכילה, כן יפלטו הזוהמה על ידי תיקון האכילה. וכן היצר הרע שהוא השטן (ב\"ב, טז.) והוא הנחש, מאחר שרואה שהתגבורת שהיה לו עם האדם הוא על ידי אכילה, לכך הוא יתגרה וילחם בענייני האכילה יותר, ולכך צריך האדם לקדש עצמו בענייני האכילה ביותר, הן מצד הברכות שיהיו בכוונה שלמה, והן מצד גוף המאכל שיהיה נקי מכל תערובת איסור של תולעים ושל דם ושל תערובת איסור בבעלי-חיים ונבלות וטרפות וכל דברים אסורים, וגם שיהיה נקי מגזל וכיוצא, ושיזהר בלימוד התורה על השולחן, ויתרחק מכל דבר אסור על השולחן, וכל מיני כעס והקפדה, כי בענייני האכילה יהיה יסוד לכל תיקוני עבודת הקודש שיעבוד האדם את בוראו. ולכן אמרו רבותינו זיכרונם לברכה (פסחים קא.): אין קידוש, אלא במקום סעודה; רמזו לפי דרכם, שלא יתקדש האדם בקדושה יתרה לפלוט הסיגים הבלועים בו, אלא במקום סעודה, כלומר, כאשר יהיה נזהר באכילתו בכל הפרטים הנזכרים לעיל. ועוד רמזו חכמינו זיכרונם לברכה לפי דרכם על דרך שאמרו (גיטין ע.): סעודה שהנאתך מרובה בה, משוך ידך ממנה, כי על ידי מיעוט אכילה מקנה האדם קדושה יתרה לנפשו ונחה עליו רוח ה'; ולכן, סימן של הצדיק עובד אלוקים הוא ניכר על ידי אכילתו, וכמו אותה המעשה שכתב הגאון חיד\"א ז\"ל ב\"שמחת-הרגל\", דף י, עמוד ב, ברמזי \"קדש ורחץ וכו'\" – מעשה שהיה בזמן הרב הגאון מהר\"י קובו ז\"ל; יעין שם. ואחשוב בזה על דרך המוסר: דלכן נתן הקדוש-ברוך-הוא מלאכת אוכל נפש הקדושה, שהם התורה שנקראת לחם ויין (ב\"ר מג ו) ומים (ב\"ק, יז.), שבה הנפש מתקדשת וניזונת במקום אכילה של הגוף, שנתן הלשון שבו עסק התורה בתוך הפה שבו אכילה ומזון של הגוף, כדי שהאדם ייקח מוסר לעצמו להשוות לפחות מלאכת הקודש שהיא במקום הזה כמו מלאכת החול, דכמו שהוא עושה במקום זה מלאכת הגוף ברצון לב ובשמחה וזריזות וחשק נמרץ מצד כל איבריו וגידיו, כן יעשה מלאכת הקדושה היא עסק התורה אשר היא גם כן בפה. וכמו שאמרו רבותינו זיכרונם לברכה (ערובין נד.): \"כי חיים הם למוצאיהם\" (משלי ד, כב) – למוציאיהם בפה; ואם לא ישווה שתי המלכות אלה, אין לו פה להשיב בעמדו בדין במשפט האלוקים. ואמשול משל בזה: למלמד אחד תלמיד חכם שהיה לו תלמידים בחורים שלומד עימהם בכל יום גמרא. ויהי היום, והינה הוא יום שבעה עשר בתמוז שהוא יום תענית-ציבור, והתלמידים בעל כרחם באו לפניו ללמוד גמרא כשאר הימים, אך ראה פניהם זועפים, והרגיש כי מחמת מוראו באו, ורוצים ללמוד בהתרשלות ועצבות ועצלות באמרם דתש כוחם מחמת התענית. מה עשה המלמד? אחר שישבו לפניו קודם שהתחיל בלימוד אמר להם: אני היום תש כוחי ואיני יכול ללמוד, ורוצה אני לשחק במין שחוק שקורין בערבי \"קמאר\" (קלפים), היש בכם מי שיודע לשחק בזה השחוק? ויענו כולם בשמחת לב ויאמרו: יש ויש, הינה כולנו חכמים, כולנו נבונים בזה; והביא להם הניירות של השחוק והתחילו לשחק בהם משך רבע שעה בחשק נמרץ וכוח גדול ובזעקות גדולות כמנהגם. ואחר שעבר רבע שעה אמר להם: בני, אני חשבתי, מחמת כי יום זה הוא תענית, אין בכם כוח ללמוד ולדבר, ועתה אני רואה שיש לכם כוח גדול גם ביום זה, אם כן תביאו הגמרות ונלמד, והם ניצודו בדבר זה, שהוכרחו ללמוד אותו היום בכוח וחשק, כי לא נשאר להם התנצלות לומר \"יום תענית הוא\", שכבר הראו כוחם חזק במלאכה של חול. וכן בנמשל: עשה הקדוש-ברוך-הוא מלאכה של מזון הנפש וקדושתה בפה, ששם הוא מקום מלאכה של מזון הגוף וחיזוקו, כדי שלא יוכל האדם לעשות התנצלות של יצר הרע בהתרשלותו בעסק התורה, והינה הוא נתפס מינה ובה. לכן האם יקדש עצמו בעסק התורה לעשותו בפה בהתלהבות וחשק ושמחה, מכוח עסק הגשמי המצוי שם, דלפחות תהיה כוהנת כפונדקית! ולכן אמרו רבותינו זיכרונם לברכה: \"אין קידוש\", שהאדם יקדש עצמו בעסק התורה כראוי, \"אלא במקום סעודה\" – הוא הפה, שמשם ייקח מוסר השכל לדבר זה."
+        }
+      }
+    },
+    {
+      "en": "Rambam · Mishneh Torah",
+      "he": "רמב״ם · משנה תורה",
+      "ref": "Mishneh Torah, Foundations of the Torah 1:1",
+      "kind": "halakhah",
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Foundations_of_the_Torah_1%3A1",
+      "versions": {
+        "he": {
+          "title": "Wikisource Mishneh Torah",
+          "source": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+          "license": "CC-BY-SA",
+          "text": "יסוד היסודות ועמוד החכמות לידע שיש שם מצוי ראשון והוא ממציא כל נמצא וכל הנמצאים משמים וארץ ומה שביניהם לא נמצאו אלא מאמתת המצאו."
+        }
+      }
+    }
+  ],
+  "noach": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 6:9:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_6%3A9%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֵלֶּה תּוֹלְדוֹת נֹחַ</b> טַעְמוֹ פֵּרְשׁוּ בּוֹ (הראב\"ע והרד\"ק) קוֹרוֹתָיו, כְּטַעַם \"מַה יֵּלֶד יוֹם\" (משלי כז א), וְיִרְמֹז אֶל כָּל הַפָּרָשָׁה. וְאֵינוֹ נָכוֹן בְּעֵינַי, כִּי אֵין קוֹרוֹת הָאָדָם תּוֹלְדוֹתָיו. וְהַנָּכוֹן שֶׁהוּא כְּמַשְׁמָעוֹ, כְּמוֹ \"אֵלֶּה תּוֹלְדוֹת בְּנֵי נֹחַ\" (בראשית י':א'), \"וְאֵלֶּה תּוֹלְדוֹת יִשְׁמָעֵאל\" (בראשית כ\"ה:י\"ב), יֹאמַר אֵלֶּה תּוֹלְדוֹת נֹחַ שֵׁם חָם וָיָפֶת, אֲבָל הֶחְזִיר \"וַיּוֹלֶד נֹחַ\" בַּעֲבוּר שֶׁהִפְסִיק וְאָמַר \"נֹחַ אִישׁ צַדִּיק תָּמִים הָיָה\", לְהוֹדִיעַ לָמָּה צִוָּהוּ בַּתֵּבָה. וְאַף עַל פִּי שֶׁכְּבָר אָמַר לְמַעְלָה (ה לב) \"וַיְהִי נֹחַ בֶּן חֲמֵשׁ מֵאוֹת שָׁנָה וַיּוֹלֶד נֹחַ אֶת שֵׁם אֶת חָם וְאֶת יָפֶת\", חָזַר לְהַזְכִּירָם פַּעַם אַחֶרֶת, לְהַגִּיד כִּי לֹא הָיָה כְּכָל אֲבוֹתָיו שֶׁיּוֹלִידוּ בָּנוֹת וּבָנִים. וְזֶה טַעַם \"שְׁלֹשָׁה בָּנִים\", כִּי יַזְכִּיר מִסְפָּרָם לֵאמֹר כִּי אֵלֶּה שְׁלֹשָׁה לְבַדָּם הָיוּ תּוֹלְדוֹתָיו וְנִצְּלוּ בִּזְכוּתוֹ, וּמֵאֵלֶּה נָפְצָה כָל הָאָרֶץ:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "THESE ARE ‘TOLDOTH’ NOAH. Commentators have explained the word <i>toldoth</i> to mean “his experiences” [or “his events”] much the same as the sense of: <i>what a day ‘yeiled’ (may bring forth)</i>.<br>In this way the word <i>toldoth</i> refers to the entire section [since all the events of the flood are occurrences in the life of Noah]. But this does not appear to me to be correct since the external events in the life of a person, [over which he has no control], are not his <i>toldoth</i>.<br>The correct interpretation is that the word <i>toldoth</i> here retains its literal meaning of “progeny,” just as, <i>These are ‘toldoth’ (the progeny of) the sons of Noah;</i> <i>And these are ‘toldoth’ (the progeny of) Ishmael</i>. Thus Scripture is saying, “These are the progeny of Noah: Shem, Ham, and Japheth.”<br>Scripture however repeats, <i>And Noah begot three sons</i>, because [at the end of the first verse] it interrupted by saying, <i>Noah was a righteous man, and whole-hearted</i>, in order to inform us why He commanded him concerning the ark. And even though Scripture has already stated above, <i>And Noah was five hundred years old; and Noah begot Shem, Ham, and Japheth</i>, it returns to mention them a second time in order to relate that Noah was unlike all his ancestors who begot daughters and sons. This is the meaning of the words, <i>three sons;</i> Scripture mentions their number in order to say that these three alone were his progeny, and they were saved by his merit, <i>and by them was the whole earth overspread</i>."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 6:9:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_6%3A9%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "אלה תולדות נח נח וגו'. עד וידבר אלהים אל נח לאמר צא מן התיבה. ואמנם השאלות הנופלות בספור הזה כפי פשוטי הכתובים הם אלו:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 6:9:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_6%3A9%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>אלה תולדות.</b> כמו הקורות כטעם מה ילד יום (משלי כז א) וכמוהו אלה תולדות יעקב (בראשית לז ב):"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 6:9:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_6%3A9%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֵלֶּה תּוֹלְדוֹת נֹחַ.</b> אָמְרוֹ <b>אֵלֶּה</b> שֶׁיּוֹרֶה עַל פִּסּוּל זוּלָתָם. יֵשׁ מָקוֹם לוֹמַר שֶׁנִּתְכַּוֵּן לִפְסוֹל דּוֹרוֹ, אֶלָּא שֶׁלֹּא הָיָה צָרִיךְ לְהוֹדִיעַ זֶה שֶׁכְּבָר נִפְסְלוּ וְנֶחְתְּמוּ לִמָּחוֹת. אָכֵן יִתְבָּאֵר עַל דֶּרֶךְ אָמְרָם זִכְרוֹנָם לִבְרָכָה (בראשית רבה ל:ו) עִקַּר תּוֹלְדוֹתֵיהֶם שֶׁל צַדִּיקִים מִצְווֹת וּמַעֲשִׂים טוֹבִים, עַד כָּאן. דִּקְדְּקוּ לוֹמַר ״עִקַּר״ וְלֹא הִסְפִּיק לָהֶם לוֹמַר שֶׁגַּם מַעֲשִׂים טוֹבִים יִתְיַחֵס לָהֶם שֵׁם תּוֹלָדוֹת, לְדַיֵּק תֵּבַת ״אֵלֶּה״, פֵּרוּשׁ אֵלֶּה הֵם הָעִקָּר לַצַּדִּיקִים, וּפָסַל בְּעֶרְכָּם הַבָּנִים הַמֻּזְכָּרִים בַּפָּרָשָׁה הַקּוֹדֶמֶת דִּכְתִיב ״וַיּוֹלֶד נֹחַ״ וְגוֹ׳."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> אלה תולדת נח, Theses are the generations of Noach.</b> When the Torah uses the term \"these,\" it usually intends to exclude something, i.e. \"these generations and not any others.\" In this instance there was no need for the Torah to use the term \"these,\" as we already know that all the generations were doomed. For this reason the sages understand the word to teach us that the <b>principal</b> \"generations,\" i.e. descendants of a person, are man's good deeds. They therefore read the verse as if there were no comma between the words נח, נח to indicate that Noach's descendants were his good deeds (<i>Bereshit Rabbah</i> 30,6). The <i>Midrash</i> was careful to say that the \"principal\" descendants of the righteous are their good deeds; naturally they also have <b>other</b> descendants. When the good deeds of Noach are described by the word אלה, this is only in contrast with those of the word תולדת at the beginning of chapter 5."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Noach, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Noach%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ואתם פרו ורבו שרצו בארץ ורבו בה, יש להקשות מאחר שאמר פרו ורבו למה הוצרך לומר עוד שרצו ורבו, ועוד למה נקיט לשון שרצו שהוא לשון האמור בשרצים, ועוד תיבת \"בה\" לשון יתר דודאי הוא בה ולא בשמים,"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Noach, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Noach%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "(בראשית ט ז): \"ואתם פרו ורבו, שרצו בארץ ורבו בה\". נראה לי, בסייעתא דשמיא: \"אתם\" – אותיות \"אמת\", שהם רומזים לעשרים ושתיים אותיות התורה, כי א' הוא בראש, ומ' באמצע, ות' בסוף; דהיינו, אם תכניס אותיות מנצפ\"ך בתוך העשרים ושתים אותיות, אז תהיה אות מ' באמצע. וידוע כי עשרים ושבע אותיות התורה הם צינורות השפע, ולכן האותיות נקראים כלים, וכאשר ירבו האותיות במלואם ומילוי מלואם ועוד כמה מילואים, אז ירבו הצינורות, וממילא ירבה השפע, בסוד מה שאמר אלישע הנביא עליו השלום (מ\"ב ד, ג): \"לכי שאלי לך כלים מן החוץ מאת כל שכניך, כלים ריקים אל תמעיטי\"."
+        }
+      }
+    },
+    {
+      "en": "Rambam · Mishneh Torah",
+      "he": "רמב״ם · משנה תורה",
+      "ref": "Mishneh Torah, Kings and Wars 9:1",
+      "kind": "halakhah",
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars_9%3A1",
+      "versions": {
+        "he": {
+          "title": "Wikisource Mishneh Torah",
+          "source": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+          "license": "CC-BY-SA",
+          "text": "על ששה דברים נצטווה אדם הראשון:על ע\"ז ועל ברכת השם ועל שפיכות דמים ועל גילוי עריות ועל הגזל ועל הדינים אע\"פ שכולן הן קבלה בידינו ממשה רבינו והדעת נוטה להן מכלל דברי תורה יראה שעל אלו נצטוה הוסיף לנח אבר מן החי שנאמר אך בשר בנפשו דמו לא תאכלו נמצאו שבע מצות וכן היה הדבר בכל העולם עד אברהם בא אברהם ונצטוה יתר על אלו במילה והוא התפלל שחרית ויצחק הפריש מעשר והוסיף תפלה אחרת לפנות היום ויעקב הוסיף גיד הנשה והתפלל ערבית ובמצרים נצטוה עמרם במצות יתירות עד שבא משה רבינו ונשלמה תורה על ידו."
+        }
+      }
+    }
+  ],
+  "lech-lecha": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 12:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_12%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיֹּאמֶר ה' אֶל אַבְרָם לֶךְ לְךָ</b> לַהֲנָאָתְךָ וּלְטוֹבָתְךָ, וְשָׁם אֶעֶשְׂךָ לְגוֹי גָּדוֹל, וְכָאן אִי אַתָּה זוֹכֶה לְבָנִים, לְשׁוֹן רַשִׁ\"י (רש\"י על בראשית י\"ב:א'). וְאֵין צֹרֶךְ, כִּי מִשְׁפָּט הַלָּשׁוֹן כֵּן, \"הַגֶּשֶׁם חָלַף הָלַךְ לוֹ\" (שיר השירים ב יא), \"אֵלֲכָה לִּי אֶל הַגְּדֹלִים\" (ירמיהו ה ה), \"קֻמוּ וְעִבְרוּ לָכֶם אֶת נַחַל זָרֶד\" (דברים ב יג), וְרֻבָּם כָּכָה. אֲבָל רַבּוֹתֵינוּ (יומא ג עב) עָשׂוּ מִדְרָשׁ בְּמָה שֶׁאָמַר הַכָּתוּב (דברים י א) \"וְעָשִׂיתָ לְּךָ אֲרוֹן עֵץ\" וַ\"עֲשֵׂה לְךָ שְׁתֵּי חֲצוֹצְרֹת כֶּסֶף\" (במדבר י ב), בַּעֲבוּר שֶׁאֵין הַמְּלָאכָה שֶׁלּוֹ, וְהָיָה רָאוּי שֶׁיֹּאמַר כְּמוֹ שֶׁאָמַר בַּמִּשְׁכָּן \"וְאֶת הַמִּשְׁכָּן תַּעֲשֶׂה\" (שמות כו א)."
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND THE ETERNAL SAID UNTO ABRAHAM ‘LECH LECHA’ (GET THEE OUT). This means, “For your own benefit and for your own good. And there I will make of you a great nation whilst here you will not merit the privilege of having children.” Thus the language of Rashi.<br>Now there is no need for it for such is the normal expression of the Hebrew language as in the verses: <i>The rain is over and gone ‘lo’;</i> <i>I will get ‘li’ unto the great men;</i> <i>Rise up, and get ‘lachem’ over the brook Zered;</i> and many similar examples. Our Rabbis, however, have made a Midrash — (a homiletical interpretation) — concerning the verses [addressed to Moses] which state, <i>And thou shalt make ‘lecha’ an ark of wood</i>, <i>and Make ‘lecha’ two trumpets of silver</i>, since it was not his work and it would have been proper for these verses to be stated in the same way as that concerning the tabernacle, i.e., <i>And thou shalt make the tabernacle</i>."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 12:1:2",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_12%3A1%3A2",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "<b>ויאמר </b>ה' אל אברם לך לך עד אחר הדברים האלה היה דבר ה' אל אברם במחזה וכבר יכלו ספקות ושאלות בפסוקים ובספורים האלו כפי פשוטיהם:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 12:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_12%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>לך לך</b>, השם צוה לאברהם ועודנו באור כשדים שיעזוב ארצו ומקום מולדתו גם בית אביו, והטעם שידע השם שתרח אחר שיצא ללכת אל ארץ כנען ישב בחרן ותרח לא מת עד אחר ששים שנה שיצא אברהם מבית אביו מחרן רק הכתוב לא פירש שניו בצאתו מאור כשדים ואחר שאמר אשר אראך גלה לו הסוד כי כן כתוב ויצאו ללכת ארצה כנען (בראשית יב ה) או יהי טעם אראך, הוא שאמר לו, \"כי את כל הארץ אשר אתה רואה לך אתננה\" (בראשית יג טו):"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 12:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_12%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיֹּאמֶר ה׳ אֶל אַבְרָם וְגוֹ׳.</b> טַעַם שֶׁדִּבֵּר אֵלָיו ה׳ קוֹדֶם הֵרָאוֹת לוֹ, מַה שֶׁלֹּא עָשָׂה כֵּן בְּכָל הַנִּבְרָאִים, שְׁנֵי טְעָמִים בַּדָּבָר: אוֹ לִהְיוֹת שֶׁהוּא עָלָיו הַשָּׁלוֹם נִשְׁתַּדֵּל בְּהַכָּרַת בּוֹרְאוֹ מַה שֶׁלֹּא עָשָׂה אָדָם זוּלָתוֹ, וּבֶן חָמֵשׁ שָׁנִים הִכִּיר אֶת בּוֹרְאוֹ מֵעַצְמוֹ בְּהִתְחַכְּמוּתוֹ (נדרים לב:), לָזֶה לֹא הֻצְרַךְ לְהִגָּלוֹת אֵלָיו אֶלָּא אָמַר אֵלָיו דִּבְּרוֹתָיו וּכְבָר הֻכַּר אֶצְלוֹ הַמְדַבֵּר."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> ויאמר ה׳ אל אברם, G'd said to Abram, etc.</b> There are two reasons for the most unusual phenomenon of G'd speaking to Abraham without having first appeared to him in some kind of vision. 1) Abraham's constant endeavour to get to know his Creator, something no one had ever done before him. According to our tradition Abraham already recognised his Creator at the age of five without having received any guidance from a teacher. G'd therefore did not have to prove His existence to Abraham by appearing to him in a vision. He could take it for granted that Abraham was aware of who was speaking to him."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Lech Lecha, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Lech_Lecha%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"אני אל שדי התהלך לפני והיה תמים\", נראה לי בסיעתא דשמיא דידוע שם \"אל שדי\" מאיר בעולם הבריאה, והטעם כי עולם הבריאה הוא עולם השלישי ששם קדושה משולשת, ולכן מאיר שם אל שדי דחשבונו משולש, כל שליש הוא קט\"ו כמנין \"חסד גדול\", ולכן משה רבנו עליו השלום שזכה אל הנשמות דבינה דבריאה כמו שכתוב בשער הפסוקים בפרשת בראשית, נקרא משה שהוא מספר \"אל שדי\", שכל שליש הוא מספר \"חסד גדול\" שהוא היה בסוד החסדים בנפש רוח ונשמה שלו, כמו שכתוב \"ותרא אותו כי טוב הוא\", ולכן נתנה תורה על ידו דהתורה נתנה לנו מעולם הבריאה."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Lech Lecha, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Lech_Lecha%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ואברם כבד מאוד, במקנה בכסף ובזהב (בראשית יג, ב). נראה לי, בסייעתא דשמיא: בא הכתוב ללמדנו שבח אברהם אבינו עליו השלום במידות הטובות הנפשיות, לומר: אף-על-פי שאתה רואה שהיה לו מידת הזריזות גדולה, וכאשר בארנו בסייעתא דשמיא בפרשה זו, בפסוק (שם יב, ד): \"וילך אברם כאשר דיבר אליו ה'\", כלומר תכף ומיד, ואף-על-פי שהיה בן שבעים וחמש שנים. וכן כאשר אמר לו הקדוש-ברוך-הוא (שם כב, ב, ג): \"לך לך אל ארץ המוריה וכו', והעלהו שם לעולה\" – השכים בבוקר בבוקר לעשות רצון השם יתברך – אל תחשוב שהיה משתמש במידת הזריזות שהייתה אצלו תשמיש של חול, להתנהג בזריזות גם בעניינים גשמיים הגופניים; לא כן! אלא אדרבא, היה מתנהג להפך בכבדות; וזה שאמר: \"ואברם כבד מאוד\" – שהיה מתנהג בכבדות \"במקנה בכסף ובזהב\", רוצה לומר, בקניין שיש לו בכסף ובזהב לא היה זריז רודף אחריהם להשיגם. ועין להרב חיד\"א ז\"ל ב\"דברים אחדים\", בפסוק (משלי ו, ו): \"לך אל נמלה עצל, ראה דרכיה וחכם\", רוצה לומר: תלמד הזריזות מן הנמלה, אך אתה תשתמש בזריזות בדברים הנפשיים ותוריים דווקא, שתהיה לך הזריזות בהם לחכמה, ולא תשתמש בה להשגת הגשמיות שהם הבל; יעין שם."
+        }
+      }
+    }
+  ],
+  "vayera": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 18:1:2",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_18%3A1%3A2",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>בְּאֵלֹנֵי מַמְרֵא</b> לְהוֹדִיעַ הַמָּקוֹם אֲשֶׁר בּוֹ נִמּוֹל, וְזֶה גִּלּוּי הַשְּׁכִינָה אֵלָיו לְמַעֲלָה וְכָבוֹד לוֹ, כְּעִנְיָן שֶׁבָּא בַּמִּשְׁכָּן \"וַיֵּצְאוּ וַיְבָרֲכוּ אֶת הָעָם וַיֵּרָא כְבוֹד ה' אֶל כָּל הָעָם\" (ויקרא ט כג), כִּי מִפְּנֵי הִשְׁתַּדְּלוּתָם בְּמִצְוַת הַמִּשְׁכָּן זָכוּ לִרְאִיַּת הַשְּׁכִינָה. וְאֵין גִּלּוּי הַשְּׁכִינָה כָּאן וְכָאן לְצַוּוֹת לָהֶם מִצְוָה אוֹ לְדִבּוּר כְּלָל, אֶלָּא גְּמוּל הַמִּצְוָה הַנַּעֲשֵׂית כְּבָר, וּלְהוֹדִיעַ כִּי רָצָה הָאֱלֹהִים אֶת מַעֲשֵׂיהֶם, כְּעִנְיָן שֶׁנֶּאֱמַר (תהלים יז טו) \"אֲנִי בְּצֶדֶק אֶחֱזֶה פָנֶיךָ אֶשְׂבְּעָה בְהָקִיץ תְּמוּנָתֶךָ\", וְכֵן בְּיַעֲקֹב אָמַר (בראשית ל\"ב:ב') \"וַיִּפְגְּעוּ בוֹ מַלְאֲכֵי אֱלֹהִים\", וְאֵין שָׁם דִּבּוּר וְלֹא שֶׁחִדְּשׁוּ בּוֹ דָּבָר רַק שֶׁזָּכָה לִרְאִיַּת מַלְאֲכֵי עֶלְיוֹן וְיָדַע כִּי מַעֲשָׂיו רְצוּיִים. וְכֵן הָיָה לְאַבְרָהָם בִּרְאִיַּת הַשְּׁכִינָה זְכוּת וְהַבְטָחָה. וְכֵן אָמְרוּ (מכילתא שירתא ג) בְּיוֹרְדֵי הַיָּם שֶׁאָמְרוּ \"זֶה אֵלִי וְאַנְוֵהוּ\", רָאֲתָה שִׁפְחָה עַל הַיָּם מָה שֶׁלֹּא רָאָה יְחֶזְקֵאל הַנָּבִיא, זְכוּת לָהֶם בְּעֵת הַנֵּס הַגָּדוֹל שֶׁהֶאֱמִינוּ בַּה' וּבְמֹשֶׁה עַבְדּוֹ. וּפְעָמִים יָבֹא בִּשְׁעַת הַקֶּצֶף, \"וַיֹּאמְרוּ כָּל הָעֵדָה לִרְגּוֹם אֹתָם בָּאֲבָנִים וּכְבוֹד ה' נִרְאָה בְּאֹהֶל מוֹעֵד אֶל כָּל בְּנֵי יִשְׂרָאֵל\" (במדבר יד י), וְיִהְיֶה זֶה לְהָגֵן עַל עֲבָדָיו הַצַּדִּיקִים וְלִכְבוֹדָם. וְאַל תָּחוּשׁ לְהֶפְסֵק הַפָּרָשָׁה, כִּי הָעִנְיָן מְחֻבָּר, וְלָכֵן אָמַר \"וַיֵּרָא אֵלָיו\" וְלֹא אָמַר \"וַיֵּרָא ה' אֶל אַבְרָהָם\", אֲבָל בַּפָּרָשָׁה רָצָה לְסַדֵּר כָּבוֹד הַנַּעֲשֶׂה לוֹ בְּעֵת שֶׁעָשָׂה הַמִּילָה, וְאָמַר כִּי נִגְלֵית עָלָיו הַשְּׁכִינָה וְשָׁלַח אֵלָיו מַלְאָכָיו לְבַשֵּׂר אֶת אִשְׁתּוֹ וְגַם לְהַצִּיל לוֹט אָחִיו בַּעֲבוּרוֹ, כִּי אַבְרָהָם נִתְבַּשֵּׂר בְּבֵן מִפִּי הַשְּׁכִינָה כְּבָר, וְשָׂרָה מִפִּי הַמַּלְאָךְ שֶׁדִּבֵּר עִם אַבְרָהָם כְּדֵי שֶׁתִּשְׁמַע שָׂרָה, כְּמוֹ שֶׁאָמַר \"וְשָׂרָה שׁוֹמַעַת\", וְזוֹ כַּוָּנָתָם שֶׁאָמְרוּ (סוטה יד) לְבַקֵּר אֶת הַחוֹלֶה, שֶׁלֹּא הָיָה לְדִבּוּר אֶלָּא לְכָבוֹד לוֹ, וְעוֹד אָמְרוּ (ב\"ר מח ד) \"מִזְבַּח אֲדָמָה תַּעֲשֶׂה לִּי\" (שמות כ כד), וּמָה אִם זֶה שֶׁבָּנָה מִזְבֵּחַ לִשְׁמִי הֲרֵינִי נִגְלֶה עָלָיו וּמְבָרְכוֹ, אַבְרָהָם שֶׁמָּל עַצְמוֹ לִשְׁמִי עַל אַחַת כַּמָּה וְכַמָּה. וְשֶׁמָּא כִּוְּנוּ עוֹד בָּזֶה לוֹמַר שֶׁהָיָה לוֹ בְּמַרְאֶה הַשְּׁכִינָה רִפּוּי לְמַחֲלַת הַמִּילָה, כִּי כֵן רָאוּי לִהְיוֹת, כְּדִכְתִיב (משלי טז טו) \"בְּאוֹר פְּנֵי מֶלֶךְ חַיִּים\":"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "IN THE OAKS OF MAMRE. This is to inform us of the place wherein he was circumcised.<br>Now this revelation of the <i>Shechinah</i> (the Divine Presence) came to Abraham as a mark of distinction and honor, even as it is said in connection with the dedication of the Tabernacle, <i>And they</i> [Moses and Aaron] <i>came out, and blessed the people, and the glory of the Eternal appeared unto all the people</i>, as it was on account of their effort in fulfilling the commandment of building the Tabernacle that they merited seeing the <i>Shechinah</i>. Now the revelation of the <i>Shechinah</i> here and there was not at all for the purpose of charging them with some commandment or to impart some communication. Instead, it was a reward for the commandment which had already been performed, and it informed them that their deeds have G-d’s approval, even as it says, <i>As for me, I shall behold Thy face in righteousness; I shall be satisfied, when I awake, with Thy likeness</i>. Similarly, in connection with Jacob, Scripture says, <i>And the angels of G-d met him</i>, and yet we find no communication there, nor is any new matter conveyed. Instead, the verse only informs us that he merited seeing angels of the Supreme One, and thus he knew that his deeds had His approval. And so it was with Abraham: the seeing of the <i>Shechinah</i> (the Divine Presence) was both merit [for his having performed the commandment of circumcision] and assurance of G-d’s approval.<br>Similarly did the Sages say of those who passed through the Red Sea and said, <i>This is my G-d, and I will glorify Him:</i> “A handmaid saw at the sea what Ezekiel the prophet never saw.” This they merited at the time of the great miracle because <i>they believed in the Eternal, and in Moses his servant</i>.<br>At times the appearance of the <i>Shechinah</i> comes in a moment of anger, as mentioned in the verse: <i>And the whole congregation bade stone them with stones, when the glory of the Eternal appeared in the tent of meeting unto all the children of Israel</i>. That was for the protection of His righteous servants and their honor.<br>Now do not be concerned about the interruption of the portion since the subject is after all connected. It is for this reason that the verse says, <i>And He appeared to him</i>, and it does not say, “And the Eternal appeared to Abraham.” But in this present chapter Scripture wishes to give an account of the honor that was bestowed upon him [Abraham] at the time he performed the circumcision, and it tells that the <i>Shechinah</i> appeared to him and sent him His angels to inform his wife [that she would give birth to a son], and also to save his relative Lot on his account. Abraham had already been informed by the <i>Shechinah</i> concerning the birth of a son, and Sarah was now informed by word of the angel who spoke with Abraham in order that Sarah should hear, even as it says, <i>And Sarah heard</i>.<br>This is the intent of the Sages’ saying, “G-d came to visit the sick man,” meaning that it was not for the purpose of some utterance but as a mark of honor to him.<br>They have also said, “<i>An altar of earth thou shalt make unto Me</i>. Now if any person just built an altar to My name, he is assured that I will appear unto him and bless him. All the more is such assurance given to Abraham who circumcised himself for My name.”<br>It is possible that the Sages may have further intended to say [by their remark, “He came to visit the sick man,”] that the vision of the <i>Shechinah</i> was a cure for his sickness on account of the circumcision, for so it should be, as it is written, <i>In the light of the King’s countenance is life</i>."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 18:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_18%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וירא אליו ה' וגו' עד ויסע משם אברהם ארצה הנגב. ובספור הזה ראיתי כפי פשוטי הכתובים שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 18:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_18%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>וירא.</b> הנה קצת אמרו, כי השם ג' אנשים, הוא אחד, והוא נ' ולא יתפרדו והנה שכחו \"ויבאו שני המלאכים סדומה\" (בראשית יט א), ומפרשים אמרו שהשם נראה אליו במראות נבואה ואחר כן נשא עיניו וראה ג' מלאכים האחד בא לבשר שרה והשנים הלכו לסדום, האחד להשחית והשני להציל את לוט"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 18:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_18%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיֵּרָא אֵלָיו ה׳.</b> יֵשׁ לָדַעַת לָמָּה שִׁנָּה הַכָּתוּב לְהַקְדִּים הָרוֹאֶה קֹדֶם הַנִּרְאֶה שֶׁהִתְחִיל לְדַבֵּר בּוֹ, שֶׁהָיָה לוֹ לוֹמַר ״וַיֵּרָא ה׳ אֵלָיו״, וּכְמוֹ כֵן מָצִינוּ שֶׁדִּבֵּר בְּכָל הַמְּקוֹמוֹת הַקּוֹדְמוֹת (בראשית י״ב:ז׳) ״וַיֵּרָא ה׳ אֶל אַבְרָם וְגוֹ׳ לְזַרְעֲךָ״ וְגוֹ׳, ״וַיֵּרָא ה׳ אֶל וְגוֹ׳ אֲנִי אֵל שַׁדַּי״ (בראשית י״ז:א׳)."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> וידא אליו ה׳. G'd appeared to him.</b> Why is Abraham, the subject of the vision, mentioned before G'd? The normal construction would have been וירא השם אליו. In the previous visions Abraham received, G'd is always referred to first (compare 12,7 and 17,1)."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Vayera, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Vayera%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ויקומו וילכו יחדיו אל באר שבע וישב אברהם בבאר שבע\", יש לדעת למאי אצטריך למימר \"וישב אברהם בבאר שבע\" כיון דאמר דהלך לשם מסתמא ישב שם? ועוד למה פרט בזה שם אברהם בלבד והוה ליה למימר \"וישבו\" לשון רבים כדנקיט \"ויקומו וילכו\"."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Vayera, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Vayera%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "כי ברך אברכך, והרבה ארבה את זרעך ככוכבי השמים וכחול אשר על שפת-הים (בראשית כב, יז). הלשון כפול ומכופל! ונראה לי, בסייעתא דשמיא, דידוע שאין לך דבר בעולם שאין בו חיצוניות ופנימיות, דהיינו, נסתר ונגלה. ולכן כל דיבור הבטחה שהבטיח הקדוש-ברוך-הוא לצדיקים, יש בזה נסתר הרומז על טובת הנשמה, ונגלה הרומז על טובת הגוף. ולכן בהבטחת הריבוי שהבטיח השם יתברך לאברהם אבינו עליו השלום, יש בזה נסתר, דהיינו שיהיו זרעו צדיקים שנמשלו לכוכבים, כמו שכתוב (דניאל יב, ג): \"ומצדיקי הרבים, ככוכבים לעולם ועד\"; וזה הריבוי הוא באיכות, שכול אחד יהיה שקול ונחשב כמאה או כאלף בני-אדם או יותר; ויש בהבטחה זו דבר נגלה, שהוא ריבוי בכמות, שיהיו זרעו רבים לגולגלותם כחול שלא יספר. וזה שאמר: \"כי ברך אברכך\" שתי ברכות: אחת בנסתר, הנוגע לנפש, ואחת בנגלה, הנוגע לגוף; ופרש ואמר: \"והרבה ארבה את זרעך\" בשני מיני ריבוי: האחד באיכות, שיהיו ככוכבי השמים, כלומר צדיקים, שאז הם רבים באיכות, שאחד נחשב להמון רב, וכמו שכתוב (ש\"ב כד, טו): \"שבעים אלף איש\" – זה אבישי שהיה שקול בצדקתו כשבעים אלף איש (ברכות סב:), וזהו טוב נפשיי; והשני, ריבוי בכמות, שיהיו רבם כחול אשר \"על שפת-הים\" ולא אמר \"כחול\" בסתם, לרמוז שיהיו הם שומרים את העולם, כמו שאמרו רבותינו זיכרונם לברכה (תענית ג:) על הפסוק: \"כארבע רוחות השמים\" (זכריה ב, י) כשאם שאי אפשר לעולם בלי רוחות, כך אי אפשר לעולם בלי ישראל. וידוע כי הקדוש-ברוך-הוא שם החול על שפת-הים לשמור את העולם, שלא ישטוף הים את העולם, שבאמת הוא גבוה מן היבשה, וכמו שכתוב (ירמיה ה, כב): \"אשר שמתי חול גבול לים, חוק עולם ולא יעברנהו\", נמצא, חול אשר על שפת-הים, שם אותו הקדוש-ברוך-הוא לשמור את העולם. וכמו שאמרנו שאין לך דבר שאין בו חיצוניות ופנימיות, כן כל מצווה ומצווה יש בה חיצוניות ופנימיות; וכן הוא במצוות שבת: החיצוניות שבה, הוא עונג שבת הנגלה, שהגוף מתענג ביום זה באכילה ושתייה וכסות ועונה בתוספת מרובה על ימי החול; וכן מתענג במנוחה, שהוא שובת מכול מלאכה ועסק גשמי, וכל זה הוא נגלה. והפנימיות שבה, הוא עונג הנפש בתוספת נפש רוח ונשמה של קדושת שבת, והארת עילוי העולמות, וזיווגי המידות הנעשה למעלה, וכול זה הוא נסתר. ובזה יובן בסייעתא דשמיא הטעם, שאומרים בקבלת שבת שני פעמים \"בואי כלה, בואי כלה\" ופעם אחת בלחש; והיינו, שתי פעמים בקול רם כנגד חלקי החיצוניות שהם נגלים השייכים לגוף, שהם: אחד – עונג אכילה ושתייה שהוא ב\"קום ועשה\", ואחד – עונג מנוחה בשביתתו ממלאכה, שהוא עניין \"שב ואל תעשה\", ופעם אחת בלחש, כנגד הפנימיות שהוא דרך נסתר השייכה לנפש, בתוספת הקדושה ונשמה יתרה דשבת-קודש."
+        }
+      }
+    }
+  ],
+  "chayei-sara": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 23:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_23%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>מֵאָה שָׁנָה וְעֶשְׂרִים שָׁנָה</b> לְשׁוֹן רַשִׁ\"י (רש\"י על בראשית כ\"ג:א'), לְכָךְ נִכְתַּב שָׁנָה בְּכָל כְּלָל וּכְלָל, לוֹמַר לְךָ שֶׁכָּל אֶחָד נִדְרָשׁ לְעַצְמוֹ, בַּת מֵאָה כְּבַת עֶשְׂרִים לְחֵטְא וּבַת עֶשְׂרִים כְּבַת שְׁבַע לְיוֹפִי. וְכֵן כָּתַב בִּשְׁנֵי חַיֵּי אַבְרָהָם (רש\"י על בראשית כ\"ה:ז'). וְאֵין מִדְרָשׁוֹ זֶה נָכוֹן, שֶׁהֲרֵי בִּשְׁנֵי חַיֵּי יִשְׁמָעֵאל (שם פסוק יז) נֶאֱמַר כִּשְׁנֵי חַיֵּי אַבְרָהָם בְּשָׁוֶה, וְלֹא הָיוּ שָׁוִים בְּטוֹבָה, אֲבָל הָיָה מִתְּחִלָּה רָשָׁע וְעָשָׂה תְּשׁוּבָה בַּסּוֹף. וְעוֹד כִּי שָׁנָה שָׁנָה לְחַלֵּק מַשְׁמַע, וְאֵינֶנּוּ נִדְרָשׁ לְהַשְׁווֹתָן. אֲבָל \"שָׁנָה שָׁנָה וְשָׁנִים\" דֶּרֶךְ הַלָּשׁוֹן הוּא, וּמָה שֶׁאָמְרוּ בִּבְרֵאשִׁית רַבָּה (בראשית רבה נ\"ח:א') בַּת מֵאָה כְּבַת עֶשְׂרִים לְחֵטְא, לֹא דָּרְשׁוּ כֵּן אֶלָּא מִיִּתּוּר הַלָּשׁוֹן שֶׁחָזַר וְאָמַר \"שְׁנֵי חַיֵּי שָׂרָה\", שֶׁכְּלָלָן וְהִשְׁוָה אוֹתָן. וְלֹא יִדְרְשׁוּ כֵן בְּאַבְרָהָם:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "A HUNDRED AND TWENTY YEARS Rashi comments: “The reason the word ‘years’ is written at every term is that it informs you that each term must be interpreted by itself. At the age of one hundred she was as a woman of twenty as regards sin [for at the age of twenty she had not sinned since she had not reached the age when she was subject to punishment], and at the age of twenty she was as beautiful as when she was seven.” Rashi wrote similarly on the verse, <i>the years of Abraham’s life</i>.<br>However, this exegesis of his is not correct. In the case of the verse, <i>the years of the life of Ishmael</i>, it is stated exactly as in the verse, <i>the years of Abraham’s life</i>, whereas these years of Ishmael were not all equally good since Ishmael was wicked in his early years, and only in the end did he repent of his evil ways. Furthermore, the repetition of the word “year” at every term would seem to indicate an intent to distinguish between them and, thus, should not be interpreted to imply equality. Rather, the use of the word <i>shanah</i> (year) and <i>shanim</i> (years) in this instance is the customary usage of the Hebrew language, while that which the Rabbis have said in Bereshith Rabbah, “At the age of one hundred she was as a woman of twenty as regards sin,” is an interpretation which they derived only from the redundant expression, the <i>years of the life of Sarah</i>, which includes them all and equates them. The Rabbis would not make a similar interpretation of the verse concerning Abraham [since in his case Scripture does not conclude with a similar comprehensive expression]."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 23:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_23%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "ויהיו חיי שרה עד ואברהם זקן בא בימים ויש בספור הזה שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 23:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_23%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>חיי.</b> לשון רבים ולא יתפרדו ומנהג הלשון להקדים המספר הרב על המעט והפך הדבר כמו שני יעקב:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 23:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_23%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיִּהְיוּ חַיֵּי שָׂרָה.</b> צָרִיךְ לָדַעַת לָמָּה אָמַר <b>וַיִּהְיוּ</b> וְלֹא אָמַר כַּסֵּדֶר הָאָמוּר בְּכָל הַצַּדִּיקִים ״וַיְחִי אָדָם״ (בראשית ה:ג) ״וַיְחִי שֵׁם״ (בראשית יא:יא), אוֹ יֹאמַר ״אֵלֶּה שְׁנֵי״ כַּסֵּדֶר הָאָמוּר בְּאַבְרָהָם?"
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> ויהיו חיי שרה, The life of Sarah was 127 years, etc.</b> Why did the Torah use the term ויהיו to describe Sarah's life when everyone else's life is described by the word ויחי?"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Chayei Sara, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Chayei_Sara%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"אחותינו את היי לאלפי רבבה\" (בראשית כד, ס), נראה לי בסיעתא דשמיא דידוע שיש ארבע עולמות שהם אצילות בריאה יצירה עשיה, וכנגדן ארבע מדרגות המספר שהם אחדים עשיה, עשרות יצירה, מאות בריאה, אלפים אצילות, וידוע דבאצילות אין רע ועליו נאמר \"לא יגורך רע\" (תהלים ה, ה), וכתוב גם כן ב\"עץ חיים\" על אצילות נאמר \"אני ה' הוא שמי וכבודי לאחר לא אתן\" (ישעיה מב, ח), ולזה אמר \"אחותינו את\" דוקא \"היי לאלפי רבבה\" שתניקי גם מן האצילות שהוא סוד אלפים וגם מן בחי' הרבבה שהוא למעלה יותר שהוא סוד ספירת הכתר, ונרמזה בקוצו של יו\"ד, יען דאת מסטרא דקדושה. מה שאין כן הם מסטרא אחרא אין להם מגע ויניקה מבחינת האלפים, וכל שכן מבחינת הרבבות, דעל אצילות נאמר \"וכבודי לאחר לא אתן\" (ישעיה מב, ח): ובזה יובן בסיעתא דשמיא מה שאמרו רבותינו ז\"ל \"וראו כל עמי הארץ כי שם ה' נקרא עליך ויראו ממך\" (דברים כח, י), תנא דבי רבי אליעזר הגדול אלו תפילין שבראש, והיינו כי תפילין של ראש הוא סוד האצילות, דעלה אתמר \"וכבודי לאחר לא אתן\" (ישעיה מב, ח) שאין מגע לקליפה שם, ולכך הם נכנעים יותר, מתפלין של ראש שלובשים ישראל, ועל כן מקום תפלין של ראש הוא מקום שער ששם סוף הגלגולת שהוא עיקר חלק הראש הנגלה:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Chayei Sara, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Chayei_Sara%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ויברכו את רבקה ויאמרו לה, אחותנו את היי לאלפי רבבה (בראשית כד, ס). יש לדקדק: תבת \"את\" לשון יתר, דהוה לה למימר \"אחותנו היי לאלפי רבבה\"? ונראה לי, בסייעתא דשמיא: דידוע דארבעה מדרגות יש במספר, והם:"
+        }
+      }
+    }
+  ],
+  "toldot": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 25:19:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_25%3A19%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְאֵלֶּה תּוֹלְדֹת יִצְחָק בֶּן אַבְרָהָם</b> עַל עֵשָׂו וְיַעֲקֹב בָּנָיו הָאֲמוּרִים לְמַטָּה, וְהִזְכִּיר הַכָּתוּב אֵיךְ הָיְתָה יְלִידָתָם:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND THESE ARE THE GENERATIONS OF ISAAC, ABRAHAM’s SON. Scripture says this of Esau and Jacob, Isaac’s sons who are mentioned further on. Scripture further mentions the circumstances of their birth."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 25:19:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_25%3A19%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "ואלה תולדות יצחק וגו' עד ויהי רעב. וכבר יפלו בספור הפרשה הזאת שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 25:19:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_25%3A19%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>ואלה.</b> אחר שהזכיר תולדות ישמעאל שב להזכיר תולדות יצחק שהם עשו ויעקב, וי\"א כי טעם הוליד את יצחק שהיה דומה לאביו וכל רואיו יעידו כי אברהם הולידו וי\"א כי טעם הוליד גדל ורבה, כמו \"יולדו על ברכי יוסף\" (בראשית נ' כג), והעד שאמר \"וישלחם מעל יצחק בנו\" (בראשית כה ו'):"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 25:19:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_25%3A19%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְאֵלֶּה תּוֹלְדוֹת וְגוֹ׳.</b> צָרִיךְ לָדַעַת: א׳ בִּמְקוֹם שֶׁיַּזְכִּיר תּוֹלְדוֹת יִצְחָק, הִזְכִּיר לֵידַת יִצְחָק, ב׳ לֹא הָיָה צָרִיךְ לְהוֹדִיעַ כִּי אַבְרָהָם הוֹלִיד אֶת יִצְחָק."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> ואלה תולדת, And these are the developments, etc.</b> Why did the Torah mention the birth of Isaac instead of the birth of his children at this point? Why did the Torah need to tell us here that Abraham fathered Isaac?"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Toldot, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Toldot%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ויתן לך את ברכת אברהם לך ולזרעך אתך\" (בראשית כח, ד), נראה לי בסיעתא דשמיא דידוע אברהם הוא סוד החסדים ויצחק סוד הגבורות, וידוע כי אומות העולם אין להם יניקה והשפעה מן החסדים אלא רק מן הגבורות מפני כי החיצונים שהם שורש האומות אין להם אחיזה בחסדים, נמצא אין יניקה ושפע מן החסדים שהם סוד אברהם אלא רק לישראל דוקא, ולזה אמר \"ויתן לך את ברכת אברם\" סוד החסדים, \"לך ולזרעך אתך\" ולא עשה כן לכל גוי: ונראה לי בסיעתא דשמיא דלכן תמצא בזה חשבון מכוון ביעקב וזרעו כנגד מספר אברהם שהוא סוד החסדים, כיצד שם העקרי של יעקב אבינו עליו השלום הוא שם יעקב, אבל ישראל וישורון באו לו בתוספת וכמו שכתוב שמאהבתך שאהבת אותו ומשמחתך ששמחת בו קראת את שמו ישראל וישורון, והנה שם יעקוב מלא בוא\"ו עולה קפ\"ח צרף עם זה י\"א אותיות של ישראל ישורון שהם תוספת הרי קצ\"ט, צרף עם זה מ\"ט אותיות של השבטים שהם זרעו, הרי רמ\"ח מספר אברהם שהוא סוד החסדים, ולזה אמר \"ויתן לך את ברכת אברהם לך ולזרעך אתך\", לך ולזרעך דייקא שיש בכם חשבון מכוון למספר אברהם: ומאחר שאין לחיצונים אחיזה בחסדים לכן תמצא שכל העברת הטומאה היא על ידי המים שהאדם טובל במים ונטהר מטומאתו, ולא עוד אלא שיש כח ברביעית מים בלבד להעביר ולדחות את רוח רעה מעל הידים הבאה לו ע\"י השינה בלילה, כי מי החסד דוחים את הטומאה בכל מקום, ולכן צריך תחלה תתן הימין את הכלי של המים ליד שמאל כאדון הגוזר על עבדו לשמשו, כדי להגביר החסד על הדין, שאז יכנעו החיצונים ותיעקר רוח רעה לגמרי על ידי מי החסד:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Toldot, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Toldot%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ואל שדי יברך אותך (בראשית כח, ג). נראה לי בסייעתא דשמיא: הנה ברכה זו שברך יצחק את יעקב באחרונה מתחלת באות ואו ומסיימת באות מם, רמז למילוי שם הוי\"ה דיודין שעולה מספר מ\"ו; אבל ברכה ראשונה שברכו ב\"ויתן לך האלוקים\" (שם כז, כח) מתחלת באות ואו ומסיימת באות כף, הרי כ\"ו כמניין שם הוי:ה כפשוטו. נמצא, תחילה ברכו כנגד מספר הפשוט, ואחר-כך ברכו כנגד מספר המילוי שהוא מ\"ו, דהוא מילוי ע\"ב שעולה \"חסד\". וידוע מה שכתוב בזוהר הקדוש בפרשה זו, דף קמו, דיעקב וזרעו לא נשתמשו בעולם זה אלא בברכה אחרונה של יצחק, והיא זו; אבל ברכה ראשונה שמורה לימות המשיח. ובזה פרשתי בסייעתא דשמיא רמז הכתוב (תהילים כט, יא): \"ה' עוז לעמו ייתן, ה' יברך את עמו בשלום\" – חלק תבת \"שלום\" לשתיים וקרי בה \"של ומ\", כלומר, יברכם עתה בזמן הזה בברכה של ו\"מ, שהיא ברכה של \"ואל שדי\" המתחלת באות ואו ומסיימת באות מם. ובזה יובן בסייעתא דשמיא רמז הכתוב (שמות טו, יז): \"תביאמו ותטעמו בהר נחלתך מכון לשבתך פעלת ה'\" - קרי בה \"תביא מו ותטע מו\", דהיינו, ברכת \"ואל שדי\" שראשה ואו וסופה מם; \"בהר נחלתך\", רוצה לומר, קודם ביאת המשיח, שאז \"נחלתך\" שהוא בית-המקדש נקרא \"הר\", אך כשיהיה \"מכון לשבתך\", שבית שלישי נקרא \"בית\", אז \"פעלת ה'\", כלומר, תפעל בברכה ראשונה של \"ויתן לך האלוקים\", שראשה ואו וסופה כף, כמניין שמך \"ה'\". ואמר \"ויתן לך את ברכת אברהם\", לפי שיצחק – מידתו גבורה, שהיא מידת לילה, ויש לאומות העולם יניקה ממנה; אך אברהם – מידתו חסד, שהוא מידת יום, ואין לאומות העולם יניקה ממנו. ולזה אמר: אך-על-פי שאני הגבורה – מברך אותך ואומר לך שיתן לך ברכת אברהם שהוא החסד, מידת היום; וכמו שנאמר (בראשית כב, ג): \"וישכם אברהם בבוקר\". \"לך ולזרעך איתך\", כי מזה אין יניקה לזולתכם, אלא יהיו לך לבדך, ואין לזרים אתכם, שהיא השפעה מעולה וגדולה, דאפילו בשבת שכולו קודש יש מעלה גדולה בתוספת נפש רוח ונשמה של היום על תוספת נפש רוח ונשמה של הלילה, כי זו בחינת נקובא, וזו בחינת דכרא."
+        }
+      }
+    }
+  ],
+  "vayetzei": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 28:12:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_28%3A12%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְהִנֵּה סֻלָּם מֻצָּב אַרְצָה וְרֹאשׁוֹ מַגִּיעַ הַשָּׁמָיְמָה וְהִנֵּה מַלְאֲכֵי אֱלֹהִים עֹלִים וְיֹרְדִים בּוֹ</b> הֶרְאָהוּ בַּחֲלוֹם הַנְּבוּאָה כִּי כָל הַנַּעֲשֶׂה בָּאָרֶץ נַעֲשֶׂה עַל יְדֵי הַמַּלְאָכִים, וְהַכֹּל בִּגְזֵרַת עֶלְיוֹן עֲלֵיהֶם, כִּי מַלְאֲכֵי אֱלֹהִים אֲשֶׁר שָׁלַח ה' לְהִתְהַלֵּךְ בָּאָרֶץ לֹא יַעֲשׂוּ קְטַנָּה אוֹ גְּדוֹלָה עַד שׁוּבָם לְהִתְיַצֵּב עַל אֲדוֹן כָּל הָאָרֶץ לֵאמֹר לְפָנָיו, הִתְהַלַּכְנוּ בָּאָרֶץ וְהִנֵּה יוֹשֶׁבֶת בְּשַׁלְוָה אוֹ מְלֵאָה חֶרֶב וָדָם, וְהוּא יְצַוֶּה עֲלֵיהֶם לָשׁוּב לָרֶדֶת בָּאָרֶץ וְלַעֲשׂוֹת דְּבָרוֹ. וְהֶרְאָהוּ כִּי הוּא יִתְבָּרַךְ נִצָּב עַל הַסֻּלָּם וּמַבְטִיחוֹ לְיַעֲקֹב בְּהַבְטָחָה גְּדוֹלָה לְהוֹדִיעַ שֶׁהוּא לֹא יִהְיֶה בְּיַד הַמַּלְאָכִים, אֲבָל יִהְיֶה חֵלֶק ה' וְיִהְיֶה עִמּוֹ תָּמִיד, כְּמוֹ שֶׁאָמַר \"וְהִנֵּה אָנֹכִי עִמָּךְ וּשְׁמַרְתִּיךָ בְּכֹל אֲשֶׁר תֵּלֵךְ\", כִּי מַעֲלָתוֹ גְּדוֹלָה מִשְּׁאָר הַצַּדִּיקִים שֶׁנֶּאֱמַר בָּהֶם (תהלים צא יא) \"כִּי מַלְאָכָיו יְצַוֶּה לָּךְ לִשְׁמָרְךָ בְּכָל דְּרָכֶיךָ\". וְעַל דַּעַת רַבִּי אֱלִיעֶזֶר הַגָּדוֹל (פרקי דר\"א לה) הָיְתָה זֹאת הַמַּרְאָה כְּעִנְיַן בֵּין הַבְּתָרִים לְאַבְרָם, כִּי הֶרְאָהוּ מֶמְשֶׁלֶת אַרְבַּע מַלְכֻיּוֹת וּמַעֲלָתָם וִירִידָתָם, וְזֶה טַעַם \"מַלְאֲכֵי אֱלֹהִים\", כְּמוֹ שֶׁנֶּאֱמַר בְּדָנִיֵּאל (י כ יג) \"שַׂר מַלְכוּת יָוָן\" \"וְשַׂר מַלְכוּת פָּרַס\", וְהִבְטִיחוֹ כִּי הוּא יִתְעַלֶּה יִהְיֶה עִמּוֹ בְּכָל אֲשֶׁר יֵלֵךְ בֵּינֵיהֶם וְיִשְׁמְרֶנּוּ וְיַצִּילֶנּוּ מִיָּדָם. אָמְרוּ (שם בפדר\"א), הֶרְאָה לוֹ הקב\"ה אַרְבַּע מַלְכֻיּוֹת מָשְׁלָן וְאָבְדָן, הֶרְאָהוּ שַׂר מַלְכוּת בָּבֶל עוֹלֶה שִׁבְעִים עֲוָקִים וְיוֹרֵד, וְהֶרְאָהוּ שַׂר מַלְכוּת מָדַי עוֹלֶה חֲמִשִּׁים וּשְׁנַיִם עֲוָקִים וְיוֹרֵד, וְהֶרְאָהוּ שַׂר מַלְכוּת יָוָן עוֹלֶה מֵאָה וּשְׁמוֹנִים עֲוָקִים וְיוֹרֵד, וְהֶרְאָהוּ שַׂר מַלְכוּת אֱדוֹם עוֹלֶה וְאֵינוֹ יוֹרֵד. אָמַר לוֹ יַעֲקֹב, \"אַךְ אֶל שְׁאוֹל תּוּרָד\" (ישעיהו יד טו), אָמַר לוֹ הקב\"ה \"אִם תַּגְבִּיהַּ כַּנֶּשֶׁר\" וְגוֹ' (עובדיה א ד):"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND BEHOLD A LADDER SET UP ON THE EARTH AND THE TOP OF IT REACHED TO HEAVEN; AND BEHOLD THE ANGELS OF G-D ASCENDING AND DESCENDING ON IT. In a prophetic dream, He showed Jacob that whatever is done on earth is effected by means of the angels, and everything is by decree given to them by the Supreme One. The angels of G-d, <i>whom the Eternal hath sent to walk to and fro through the earth</i>, would not do anything minor or major until they return to present themselves before the Master of the whole earth, saying before Him, “We have traversed the earth, and behold it dwells in peace, or is steeped in war and blood,” and He commands them to return, to descend to the earth and fulfill His charge. And He further showed him [Jacob] that He, blessed be He, stands above the ladder, and promises Jacob with supreme assurance to inform him that he will not be under the power of the angels, but he will be <i>G-d’s portion</i>, and that He will be with him always, as He said, <i>And, behold, I am with thee, and will keep thee wherever thou goest</i> for his [Jacob’s] excellence is superior to that of the other righteous ones of whom it is said, <i>For He will give His angels charge over thee, to keep thee in all thy ways</i>.<br>And in the opinion of Rabbi Eliezer the Great this vision was akin to the one seen by Abram at the time of the covenant “between the parts” for He also showed Jacob the dominion of the Four Kingdoms, their ascent and descent. This is the meaning of <i>angels of G-d</i> (mentioned here), just as it is said in the visions of Daniel: the prince of the kingdom of Greece, and the prince of the kingdom of Persia. And He promised him that He, exalted be He, will be with him wherever he will go among the nations, and He will guard him and rescue him from them. Thus the Rabbis have said: “The Holy One, blessed be He, showed him the Four Kingdoms, their dominion and their destruction. He showed him the prince of the kingdom of Babylon ascending seventy rungs and then descending the ladder. Then He showed him the prince of the kingdom of Media ascending one hundred and eighty rungs and then descending. And then He showed him the prince of the kingdom of Edom ascending and not coming down. Jacob then said to the prince of Edom, <i>Yet thou shalt be brought down to the nether-world</i>. The Holy One, blessed be He, said to [the prince of Edom], <i>Though thou make thy nest as high as the eagle</i>, etc.”"
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 28:10:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_28%3A10%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "בעבור שמסדר הפרשיות לא עשה בסדר הזה הבדל פרשה להתקשרות הספור והתאחדותו ראיתי אני להקל מלאכת הפי' הזה לחלק זה כפי ענינו לשלשה חלקים הא' בספור הליכת יעקב אל בית לבן עד ישובו עמו לעבוד עבודתו וזה יתחיל מתחלת הסדר ויצא יעקב מבאר שבע עד ויעבוד יעקב ברחל. והחלק הב' בשיבת יעקב בחרן בעבדו את לבן בעד נשיו וצאנו תחלתו מן ויעבוד יעקב ברחל עד וישמע את דברי בני לבן. והחלק הג' בספור חזרת יעקב לארצו ושובו מבית לבן תחלתו וישמע יעקב את דברי בני לבן עד סוף הדבר. והכונה הכוללת בו להודיע שיעקב בהליכתו אל בית לבן ובישיבתו שמה ובחזרתו משם אל ארץ מגורי אביו תמיד לותהו ההשגחה האלדית והיה י\"י עמו לא עזבו ולא הרפהו ואחר החלוקה הזאת אבא בגבורת י\"י אלדים לפרש החלק הראשון ואעיר בו על הספקות והשאלות כדרכי."
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 28:10:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_28%3A10%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>אמר הגאון,</b> כי וילך חרנה. ללכת, ואיננו רק כמשמעו ושב לבאר מה שפגע בדרך, ולא הלך ביום אחד, כי בדרך לן:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 28:10:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_28%3A10%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיֵּצֵא יַעֲקֹב וְגוֹ׳.</b> טַעַם שֶׁלֹּא הִסְפִּיק בְּהוֹדָעַת הֲלִיכָתוֹ בַּפָּרָשָׁה הַקּוֹדֶמֶת דִּכְתִיב (בראשית כח:ז) ״וַיִּשְׁמַע יַעֲקֹב וְגוֹ׳ וַיֵּלֶךְ״ וְגוֹ׳, לְהוֹדִיעַ אֲשֶׁר פָּגַע בַּדֶּרֶךְ קוֹדֶם הַגִּיעוֹ לִמְחוֹז חֶפְצוֹ, וּלְצַד שֶׁהִפְסִיק בָּעִנְיָן חָזַר לוֹמַר ״וַיֵּצֵא״ וְגוֹ׳. אֶלָּא צָרִיךְ לָדַעַת לָמָּה הֻצְרַךְ לוֹמַר <b>וַיֵּלֶךְ</b> וְגוֹ׳. וּמַה גַּם שֶׁפְּגִיעָתוֹ בַּמָּקוֹם הָיְתָה קוֹדֶם הַגִּיעוֹ לְחָרָן, וְלֹא הָיָה לוֹ לְהַקְדִּים הַמְאֻחָר. עוֹד לָמָּה אָמַר <b>חָרָנָה</b> וְלֹא אָמַר לְחָרָן, וַהֲגַם שֶׁאָמְרוּ זִכְרוֹנָם לִבְרָכָה (בראשית רבה פס״ח) ״כָּל תֵּיבָה״ וְכוּ׳, עִם כָּל זֶה יְכַוֵּן הַכָּתוּב עַל דָּבָר בְּשַׁנּוֹתוֹ לִפְעָמִים."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> ויצא יעקב. Jacob departed.</b> The reason that the Torah did not content itself with reporting Jacob's setting out for Padan Aram (28,5) and repeats his departure at this point is to allude to the encounters he had on the way. This, of course, raises the question why the Torah had first reported Jacob as already on the way to Padan Aram. This is especially curious in view of the encounter Jacob had on the way occurring before he even came close to Charan. Why did the Torah report events in a chronologically inverted manner? Besides, why did the Torah speak about חרנה instead of about Jacob being on the way לחרן? While it is true as we learn from <i>Bereshit Rabbah</i> 68,8 that any word which requires a letter ל as a prefix may instead have the letter ה as a suffix, the Torah surely does not employ these variations arbitrarily!"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Vayetzei, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Vayetzei%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ועתה לכה נכרתה ברית אני ואתה והיה לעד ביני וביניך\" (בראשית לא, מד), הנה הרואה יראה דמשונה ברית זה מכל הבריתות שבעולם, דכל ברית שכורת האדם עם חבירו הוא כענין התקשרות ודבקות ואחוה וריעות זה עם זה, מה שאין כן ברית זה הוא מיוסד על הפירוד להפרד זה מזה, שלא יתגלה אחד לחבירו ולא ידבק בו אלא יסתרו איש מרעהו, וצריך להבין מה זה ועל מה זה עשו את הברית באופן זה שיסתרו איש מרעהו, והענין יובן בסיעתא דשמיא דידוע כל תחתון צריך להתדמות לשרשו העליון, והנה יעקב אבינו עליו השלום שורשו בקדושה, ולבן שורשו בקליפה, וידוע שהקליפה אין לה יכולת להתאחז בצד הפנים של אור הקדושה אלא רק עומדת באחורי האור ועל כן הפנים של אור הקדושה אינו רואה את הקליפה, וכן נמי הקליפה אינה רואה את הפנים של אור הקדושה, ודוגמת זאת ממש נעשה למטה שכרתו ברית בזה שאמר \"יצף ה' ביני וביניך כי נסתר איש מרעהו\" (שם פסוק מט), והטעם מובן שכל אחד צריך להתדמות לשרשו, לכן אמרו רבותינו ז\"ל (מובא בתוס' סוטה יד, א ד\"ה מפני) על פסוק \"ויקבור אותו בגי מול בית פעור\" (דברים לד, ו), דכל זמן שפעור עולה ומקטרג רואה את משה קבור שם ונרתע ושב לאחוריו מפני שהסטרא אחרא מוכרח שתתעלם ולא תתראה לפני הקדושה: וזהו הטעם שהאדם פי הטבעת שלו באחוריו ולא בצד הפנים, דמפורש בדברי רבינו האר\"י ז\"ל בשער מאמרי רשב\"י פרשת תצוה וזה לשונו: עתה נבאר ענין נקודת האחור מה עניינה, ואמנם הוא סוד גדול וראוי להעלימו, הנה ידעת כי הקליפות נקראים \"צואה בלי מקום\" (ישעיה כח, ח), דמזונם והשפעתם מן המותרות היוצאים דרך נקודת האחור, ולכן הושם נקודה זו באחור לפי שאינם יכולים לקבל מצד הפנים. כי אינם רואים אור פני שכינה דכתיב \"לא יתייצבו הוללים לנגד עיניך\" (תהלים ה, ו), והנה זה הנקב של האחור נקראה בתורה בית פעור, וזה סוד עבודה זרה של פעור שעבודתה בכך לפעור עצמו על פניה כנודע, כי זו היא קבלת השפע שלה והבן זה עכ\"ל, נמצא מקום שיוצא ממנו הפסולת ושמרי המאכל שבאדם, הנה הוא דוגמה למקום יניקת הקליפות, ולכך הושם מקום זה באחורי האדם כי עמידת הקליפה באחור: ובזה יובן הטעם ששורה על האדם רוח רעה בכניסתו לבית הכסא, ששם נאחזים כוחות הסטרא אחרא אשר הזוהמה הוא מזונם, ולכן צריך להיות האדם נזהר מאד שלא ישהה נקביו וישקץ עצמו, אלא כל עת אשר ירגיש שהגיע זמן הפסולת לצאת, יוציאנה תכף בלי איחור ועיכוב כלל, ואזהרה זו צריכה מאד על פי הסוד, ובפרט קודם תפלה וברכה ועסק התורה, וכמו שכתוב בספר חסידים סימן תתי\"ח וזה לשונו אדם צריך להיות נקי מבפנים כבחוץ, שנאמר \"וכל קרבי את שם קדשו\" (תהלים קג, א) שלא יהיה בקרביו טנופת, לכן קודם שיתפלל וקודם אכילה ושתיה שהוא צריך לברך יעשה צרכיו וכו' עיין שם, ובגמרא אמרו הרוצה שיקבל עליו עול מלכות שמים שלימה יפנה ויטול ידיו, ויניח תפילין ויקרא קריאת שמע ויתפלל: וכתב רבינו ז\"ל בשער המצות פרשת שמיני, וזה לשונו שקוץ הנפש כתיב \"אל תשקצו את נפשותיכם\" (ויקרא יא מג), ואמרו רבותינו ז\"ל מכאן שהמשהה נקביו עובר על לא תשקצו, והטעם יובן כי ענין אכילה הוא לברר האוכל מתוך הפסולת והאוכל שהוא המזון נבלע באיברים, והפסולת נעשה מותר ונדחה למטה, ומזה נעשו הקליפות וכתיב \"וטמאתם את צפוי פסילי כספך וכו' תזרם כמו דוה צא תאמר לו\" (ישעיה ל, כב), כי הם בחינת היציאה של נקב האחור וכמו שכתבנו בענין פעור, ולכן המשהה נקביו שמשהה המותר והקליפה ההיא מלדחותה אחר שנגמר בירורה ועיכולה. הנה הוא משקץ נפשו ממש יותר ממה שמשקץ גופו ונודע \"בכל דרכיך דעהו\" (משלי ג, ו) ולכן צריך שיכוין האדם כונה זו בלכתו לבית הכסא קודם הכנסו שם כי אסור להרהר שם עד כאן לשונו:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Vayetzei, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Vayetzei%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ויקח יעקב אבן, וירימה מצבה. ויאמר יעקב לאחיו לקטו אבנים וכו' (בראשית לא, מה). צריך להבין, מה רמז יעקב אבינו עליו השלום בדבר זה שלקח הוא תחילה אבן אחת גדולה וירימה מצבה? דכיון דאמר \"מצבה\", משמע דהיתה אבן גדולה; ואחר-כך אמר לאחיו שהם בניו, לקטו אבנים קטנים להניחם על אותה האבן הגדולה או סמוך לה, ועשו מזה גל; והלוא דבר הוא, מה כוון לרמוז בכל זה? ונראה לי, בסייעתא דשמיא, דידוע: ישראל נקראו בשם \"אבן\", דכתיב (שם מט, כד): \"משם רועה אבן ישראל\". ופרשנו הטעם דנקראו \"אבן\", מפני דהאבן אשר תמצאנה למטה בקרקע מדרס כף-רגל, הנה אפשר שתעלה למעלה, שיבנו אותה בכיפת המגדל אשר יושב המלך בתוכו, ונמצא עומדת למעלה מראשו של מלך; והוא הדבר אשר דיבר הכתוב (תהילים קיח, כב): \"אבן מאסו הבונים, הייתה לראש פינה\"; כן ישראל אשר ירדו לגלות לבירא עמיקתא, והיו למדרס כף-רגל – אז יתעלו בתכלית ויתקיים בהם (דברים כח, א): \"ונתנך ה' אלוקיך עליון על כל גויי הארץ\"; אך ידוע לא גלו ישראל ונעשו מדרס כף-רגל, אלא כדי שיתווספו עליהם גרים (פסחים פז:), כי אי אפשר לישראל בלי תוספת, יען כי ישראל נקראו \"קודש\", דכתיב (ירמיה ב, ג): \"קודש ישראל לה'\", וכל קודש צריך לו תוספת, כי צריך להוסיף מחול על הקודש בכל מקום; ולכן יעקב אבינו עליו השלום לקח תחילה אבן אחת גדולה הרומזת לישראל עצמם שהם \"גוי אחד בארץ\" (ש\"ב ז, כג); ואמר לבניו: \"לקטו אבנים\", רמז לגרים, שצריכים להשתדל לקבץ גרים תמיד בכל דור ודור כדי להוסיף מחול על הקודש, כי זהו כבודו של קודש, לעשות לו תוספת מן החול בכול מקום; ולכן השבת, שקראו הכתוב (שמות לא, יד) \"קודש\", צריך לעשות לו תוספת מן החול – הן בכניסתו, הן ביציאתו."
+        }
+      }
+    }
+  ],
+  "vayishlach": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 32:4:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_32%3A4%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "נִכְתְּבָה הַפָּרָשָׁה הַזֹּאת לְהוֹדִיעַ כִּי הִצִּיל הקב\"ה אֶת עַבְדּוֹ וּגְאָלוֹ מִיַּד חָזָק מִמֶּנּוּ, וַיִּשְׁלַח מַלְאָךְ וַיַּצִּילֵהוּ. וּלְלַמְּדֵנוּ עוֹד שֶׁהוּא לֹא בָּטַח בְּצִדְקָתוֹ, וְהִשְׁתַּדֵּל בַּהַצָּלָה בְּכָל יְכָלְתּוֹ. וְיֵשׁ בָּהּ עוֹד רֶמֶז לְדוֹרוֹת, כִּי כָּל אֲשֶׁר אֵרַע לְאָבִינוּ עִם עֵשָׂו אָחִיו יֶאֱרַע לָנוּ תָּמִיד עִם בְּנֵי עֵשָׂו, וְרָאוּי לָנוּ לֶאֱחֹז בְּדַרְכּוֹ שֶׁל צַדִּיק, שֶׁנַּזְמִין עַצְמֵנוּ לִשְׁלֹשֶׁת הַדְּבָרִים שֶׁהִזְמִין הוּא אֶת עַצְמוֹ, לִתְפִלָּה וּלְדוֹרוֹן וּלְהַצָּלָה בְּדֶרֶךְ מִלְחָמָה לִבְרֹחַ וּלְהִנָּצֵל. וּכְבָר רָאוּ רַבּוֹתֵינוּ הָרֶמֶז הַזֶּה מִן הַפָּרָשָׁה הַזֹּאת כַּאֲשֶׁר אַזְכִּיר (להלן לב ט לג טו):"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "This section was written in order to inform us that the Holy One, blessed be He, delivered His servant, <i>and He redeemed him from the hand of him that is stronger than he</i>, <i>and he sent an angel</i> and saved him, and in order to further teach us that Jacob did not place his trust in his righteousness and that he strove for delivery with all his might. There is yet in this section a hint for future generations, for everything that happened to our father with his brother Esau will constantly occur to us with Esau’s children, and it is proper for us to adhere to the way of the righteous by preparing ourselves in the three things for which he prepared himself: for prayer, for giving him a present, and for rescue by methods of warfare, to flee and to be saved. Our Rabbis have already derived this hint from this section, as I shall mention."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 32:4:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_32%3A4%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וישלח יעקב מלאכים וגומר עד ויבא יעקב שלם. ויש לי לשאול בפרשה זאת גם כן שאלות ואלו הם:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 32:4:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_32%3A4%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>וישלח.</b> הנה ידענו כי ארץ אדום בין חרן ובין ארץ ישראל, וזאת תשובה על הגאון שאמר כי סיני ושעיר ופארן סמוכים הם, ואלה המלאכים הם מעבדיו:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 32:4:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_32%3A4%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיִּשְׁלַח.</b> צָרִיךְ לְדַקְדֵּק אָמְרוֹ <b>לְפָנָיו</b> לְלֹא צֹרֶךְ. גַּם לָמָּה הֻצְרַךְ לוֹמַר תֵּבַת <b>אָחִיו</b> כִּי יָדוּעַ הוּא שֶׁעֵשָׂו הוּא אָחִיו. גַּם לָמָּה הֻצְרַךְ לְהַזְכִּיר <b>אַרְצָה שֵׂעִיר שְׂדֵה</b> וְגוֹ׳, כִּי הַשְּׁלִיחוּת לֹא יִשְׁתַּנֶּה אִם יִהְיֶה שָׁם אוֹ בְּמָקוֹם אַחֵר. וְעוֹד דִּקְדֵּק לוֹמַר <b>אַרְצָה</b> וְלֹא אָמַר לְאֶרֶץ, וַהֲגַם שֶׁאָמְרוּ זַ״ל (יבמות יג:) כָּל מָקוֹם שֶׁצָּרִיךְ לָמֶ״ד וְכוּ׳, אַף עַל פִּי כֵן הֲלֹא דָּבָר הוּא שֶׁגּוֹרֵם שִׁנּוּי."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> וישלח, He sent, etc.</b> Why did the Torah say: לפניו, ahead of him, a word which appears to be superfluous? The word אחיו also needs justification. Who did not know that Esau was Jacob's brother? Even the words ארצה שעיר שדה אדום, \"to the land of Se-ir the field of Edom,\" need an explanation. What difference would it make to the angels where Esau was located? Furthermore, why did the Torah use the expression ארצה instead of לארץ? Although <i>Yevamot</i> 13 states that wherever the letter ל is required at the beginning it can be substituted for by the letter ה at the end, this does not explain when the Torah chooses one method rather than another."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Vayishlach, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Vayishlach%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ויאמר לו אלהים שמך יעקב, לא יקרא שמך עוד יעקב כי אם ישראל יהיה שמך, ויקרא את שמו ישראל\" (בראשית לה, י), נראה לי בסיעתא דשמיא טעם ליתרון שם ישראל אשר נתן לו, והוא כי ישראל הוא מספר \"יעקב, משה, דוד\", דשלשה צדיקים אלו צריכין להיות בחיבור אחד, כי הם בחינת ו\"ה שבשם ברוך הוא, והיינו יעקב באות וא\"ו וכן משה רבנו עליו השלום, אלא שיעקב מלבר ומשה מלגאו כנזכר בזוהר הקדוש ובדברי רבינו האר\"י ז\"ל, ודוד הוא בחינת ה\"א אחרונה. ולכן אמר לו השם יתברך \"ומלכים מחלציך יצאו\" (שם פסוק יא) רמז לו על משה רבנו עליו השלום דכתיב ביה \"ויהי בישורון מלך\" (דברים לג ה), ועל דוד המלך עליו השלום שהוא ראש המלכים שזכה ונטל המלכות. ונרמזו שלשתם בשם ישראל כי צריך לחבר אותיות ו\"ה תמיד ביחד שלא יתפרדו חס ושלום. ולכן ישראל שיצאו נשמותיהם מן חיבור בחינת ו\"ה גם כן זכו לשם זה של ישראל שנקראו בו."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Vayishlach, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Vayishlach%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ויאמר אלוקים אל יעקב קום עלה בית-אל וכו', ועשה שם מזבח לאל הנראה אליך (בראשית לה, א). הנה נודע דקבלו רבותינו ז\"ל (ב\"ר פ\"א, א-ב), שאמר לו הקדוש-ברוך-הוא בזה ליעקב אבינו ע\"ה, שכל הצער הבא לו בעניין דינה היה בעבור דאחר נדרו ונתעכב בדרך ללא צורך, ועל-כן אמר לו שימהר לעלות בית-אל לקיים נדרו. ומזה ייקח האדם מוסר גדול לעצמו: שאם יעקב אבינו ע\"ה – בחיר שבאבות – נענש כל-כך על אחור הנדר שנדר בפיו, ולא הגנה עליו צדקתו להצילו מן העונש; כל-שכן וכל-שכן שאר אדם, שצריך להישמר ולהיזהר בעניינים אלה, שלא יקל בדבורו שיוציא מפיו בענייני הקודש. ולכן שלמה המלך ע\"ה אמר בקהלת (קהלת ה, א-ה): \"אל תבהל על פיך, ולבך אל ימהר להוציא דבר לפני האלוקים, כי האלוקים בשמים ואתה על הארץ, על כן יהיו דבריך מעטים. כאשר תדור נדר לאלוקים, אל תאחר לשלמו וכו'. אל תיתן את פיך להחטיא את בשרך, ואל תאמר לפי המלאך כי שגגה היא וכו'\". והכוונה: דאינו דומה דבורו של אדם בעניינים של קדושה לדבורו בעניינים של חול; דענייני חול שהם צרכי גופו וענייניו, אם אמר לעשות ולא עשה, אין עליו דין וחשבון; אך בעניינים של קדושה, אם אמר דבור בעלמא, צריך לקיים; וכן אמרו רבותינו ז\"ל (קדושין כח, ב) אמירתו לגבוה כמסירתו להדיוט! ועל-כן צריך לשקול היטב הדק בכל עניינים של קדושה, ואל יבהל את פיו, ולבו בל ימהר להוציא דבר לפני האלוקים. ומי לנו גדול מיעקב אבינו ע\"ה, דאף-על-פי שקיים נדרו – נענש על איחור הנדר."
+        }
+      }
+    }
+  ],
+  "vayeshev": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 37:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_37%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיֵּשֶׁב יַעֲקֹב בְּאֶרֶץ מְגוּרֵי אָבִיו</b> כִּי אָמַר שֶׁאַלּוּפֵי עֵשָׂו יָשְׁבוּ בְּאֶרֶץ אֲחֻזָּתָם, כְּלוֹמַר הָאָרֶץ שֶׁלָּקְחוּ לָהֶם לַאֲחֻזַּת עוֹלָם, אֲבָל יַעֲקֹב יָשַׁב גֵּר כְּאָבִיו בְּאֶרֶץ לֹא לָהֶם אֶלָּא לִכְנַעַן, וְהַכַּוָּנָה לְהַגִּיד כִּי הֵם בּוֹחֲרִים לָגוּר בָּאָרֶץ הַנִּבְחֶרֶת וְשֶׁנִּתְקַיֵּם בָּהֶם \"כִּי גֵר יִהְיֶה זַרְעֲךָ בְּאֶרֶץ לֹא לָהֶם\" (בראשית ט\"ו:י\"ג) וְלֹא בְּעֵשָׂו, כִּי בְּיַעֲקֹב לְבַדּוֹ יִקָּרֵא לָהֶם זָרַע:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND JACOB DWELT IN THE LAND OF HIS FATHERS. The meaning of the verse is that since Scripture had said that the chiefs of Esau dwelt <i>in the land of their possessions</i> — that is to say, the land which they took to themselves as a possession forever — it now says that Jacob, however, dwelt as his father had, as a stranger in a land which was not their own but which belonged to the Canaanites. The purport is to relate that they elected to dwell in the Chosen Land, and that G-d’s words to Abraham, <i>That thy seed shall be a stranger in a land that is not theirs</i>, were fulfilled in them but not in Esau, for Jacob alone shall be called their progeny."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 37:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_37%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וישב יעקב בארץ מגורי אביו וגו' עד ויהי בעת ההיא וירד יהודה. והנה ראיתי בפרשה הזאת ספקות הרבה אזכור מהם היות עצמיים:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 37:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_37%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>וישב.</b> הזכיר שאלופי עשו ישבו בהר שעיר ויעקב ישב בארץ הנבחרת,"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 37:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_37%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיֵּשֶׁב יַעֲקֹב וְגוֹ׳.</b> צָרִיךְ לָדַעַת לָמָּה הֻצְרַךְ לוֹמַר פָּסוּק זֶה, שֶׁהֲלֹא כְּבָר אָמַר בַּפָּרָשָׁה הַקּוֹדֶמֶת (בראשית ל״ה:כ״ז) ״וַיָּבֹא יַעֲקֹב וְגוֹ׳ הִיא חֶבְרוֹן אֲשֶׁר גָּר שָׁם אַבְרָהָם וְיִצְחָק״, וְכָל עוֹד שֶׁלֹּא יוֹדִיעַ הַכָּתוּב שֶׁיָּצָא, יוֹדֵעַ אֲנִי כִּי שָׁם קָנָה יְשִׁיבָתוֹ. עוֹד צָרִיךְ לָדַעַת לָמָּה כָּפַל לוֹמַר <b>אֶרֶץ מְגוּרֵי אָבִיו בְּאֶרֶץ כְּנָעַן</b>, וְאִם לְיַחֵד הַמָּקוֹם הָיָה לוֹ לוֹמַר בְּחֶבְרוֹן, וְאִם לְהוֹדִיעַ כִּי הוּא אֶרֶץ מְגוּרֵי אָבִיו הֲלֹא כְּבָר אָמַר בַּפָּרָשָׁה הַקּוֹדֶמֶת ״אֲשֶׁר גָּר שָׁם אַבְרָהָם וְיִצְחָק״?"
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> וישב יעקב בארץ מגורי אביו בארץ כנען. Jacob settled down in the land where his father sojourned, the land of Canaan.</b> At first glance the entire verse seems superfluous seeing we have read in 35,27 that Jacob returned to Kiryat Arba the town where his father and grandfather had lived. As long as Jacob did not leave that town again, why did the fact that Jacob had settled there have to be repeated? Besides, why did the Torah have to say both: a) in the land his father sojourned, and b) the land of Canaan? If the Torah only wanted to pinpoint the place all that was necessary was the word \"in Chevron.\" We already know that both Abraham and Isaac had lived there."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Vayeshev, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Vayeshev%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ויהי ה' את יוסף ויט אליו חסד\" (בראשית לט, כא), נראה לי בסיעתא דשמיא דידוע שיש לאדם ארבעה כחות קדושה שהם נפש, רוח, נשמה, ונשמה-לנשמה (שהיא הנקראת חיה). [ ואף על פי שיש עוד בחינה חמישית הנקראת יחידה, הנה מחמת ההעלם שלה לפעמים אין מזכירים אותה בחשבון וכמו שכתב רבינו ז\"ל בשער הכונות דרוש קריאת שמע דף ל\"ג וזה לשונו \"ודע כי יש לאדם התחתון ארבע בחינות והם: נשמה-לנשמה מצד חכמה, ונשמה מצד בינה, ורוח מצד תפארת, ונפש מצד מלכות\" עיין שם. ] וידוע כי ארבע בחינות הנזכרות רמוזים בארבע אותיות שם הוי\"ה ברוך הוא, והיינו: נשמה לנשמה ביו\"ד, ונשמה בה\"א ראשונה, ורוח בוא\"ו, ונפש בה\"א אחרונה."
+        }
+      }
+    }
+  ],
+  "miketz": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 41:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_41%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>עַל הַיְאוֹר</b> כָּל שְׁאָר נְהָרוֹת אֵינָם קְרוּיִים יְאוֹרִים חוּץ מִנִּילוּס, מִפְּנֵי שֶׁכָּל הָאָרֶץ עֲשׂוּיָה יְאוֹרִים יְאוֹרִים בִּידֵי אָדָם וְנִילוּס עוֹלֶה בְּתוֹכָם, לְשׁוֹן רַשִׁ\"י (רש\"י על בראשית מ\"א:א'). אֲבָל אוּנְקְלוֹס (תרגום אונקלוס על בראשית מ\"א:א') תִּרְגֵּם יְאוֹר – \"נַהֲרָא\", רַק תִּרְגֵּם \"עַל יְאוֹרֵיהֶם\" (שמות ז יט) עַל \"אֲרִיתֵּיהוֹן\" כִּי הֻצְרַךְ שָׁם לְהַבְדִּיל בֵּינֵיהֶם מִפְּנֵי שֶׁהִזְכִּיר \"עַל נַהֲרוֹתָם וְעַל יְאוֹרֵיהֶם\", וְהִנֵּה כֻּלָּם יִקָּרְאוּ לְדַעְתּוֹ יְאוֹרִים, הַגְּדוֹלִים נִקְרָאִים נְהָרוֹת וִיאוֹרִים, וְאֵלּוּ הָעֲשׂוּיִים חֲפִירוֹת אֲרֻכּוֹת בִּידֵי אָדָם גַּם הֵם יִקָּרְאוּ יְאוֹרִים. וּמָצִינוּ כִּי חִדֶּקֶל נִקְרָא יְאוֹר, כְּמוֹ שֶׁכָּתוּב (דניאל י ד) \"וַאֲנִי הָיִיתִי עַל יַד הַנָּהָר הַגָּדוֹל הוּא חִדָּקֶל וְהִנֵּה אִישׁ אֶחָד לָבוּשׁ הַבַּדִּים\", וּכְתִיב (שם יב ה) \"וְהִנֵּה שְׁנַיִם אֲחֵרִים עֹמְדִים אֶחָד הֵנָּה לִשְׂפַת הַיְאֹר וְאֶחָד הֵנָּה לִשְׂפַת הַיְאֹר וַיֹּאמֶר לָאִישׁ לְבוּשׁ הַבַּדִּים אֲשֶׁר מִמַּעַל לְמֵימֵי הַיְאֹר\". וּלְדַעְתִּי כְּדִבְרֵי אוּנְקְלוֹס כֵּן הוּא, כִּי יְאוֹר וְנָהָר לְשׁוֹן אֶחָד וּשְׁנֵיהֶם לְשׁוֹן אוֹרָה, וְכֵן הַגֶּשֶׁם נִקְרָא אוֹר, שֶׁנֶּאֱמַר (איוב לו ל) \"הֵן פָּרַשׂ עָלָיו אוֹרוֹ יָפִיץ עֲנַן אוֹרוֹ\" (שם לז יא), וּכְמוֹ שֶׁאָמַר רַבִּי יוֹחָנָן (ב\"ר כו ז), כָּל אוֹרָה הָאֲמוּרָה בֶּאֱלִיהוּא בִּירִידַת גְּשָׁמִים הַכָּתוּב מְדַבֵּר. וְאוּלַי בַּעֲבוּר שֶׁהַגְּשָׁמִים בְּסִבַּת הַמְּאוֹרוֹת, וְהַנְּהָרוֹת יֵעָשׂוּ מֵהֶם, יִתְיַחֲסוּ אֶל הָאָבוֹת:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "BY THE ‘YE’OR’ (RIVER). With the exception of the Nile, none of the other rivers is called <i>ye’or</i>, a word signifying “canal,” because the entire country consists of artificially constructed canals, and the waters of the Nile flow into them. This is the language of Rashi.<br>Onkelos however did translate the word <i>ye’or</i> here as “river,” but in the book of Exodus he translated <i>al ye’oreihem</i> as “on their canals,” as he had to distinguish between <i>nahar</i> and <i>ye’or</i> since they are both mentioned in the same verse: <i>‘al naharotham ve’al ye’oreihem’ (on their rivers and on their canals)</i>. Thus, according to Onkelos, all rivers are called <i>ye’orim</i>, with the large ones being called both <i>n’haroth</i> and <i>ye’orim</i> while those canals constructed by man are also called <i>ye’orim</i>. Thus we find that the Tigris, besides being called <i>nahar</i>, is also called <i>ye’or</i>, as it is written, <i>I was by the side of the great ‘nahar’ (river), which is Tigris… and behold a man clothed in linen</i>, and it is further written there: <i>And, behold, there stood other two, the one on the bank of the ‘ye’or’ (river) on this side, and the other on the bank of the ‘ye’or’ on that side. And one said to the man clothed in linen, who was above the waters of the ‘ye’or’ (river)</i>. In my opinion the fact is as Onkelos said, as both <i>ye’or</i> and <i>nahar</i> convey the same concept, both being an expression for <i>orah</i> (light). The rain, likewise, is called <i>or</i> (light), as it is said: <i>He spreadeth ‘oro’ (His light) upon it;</i> <i>He spreadeth abroad the cloud of ‘oro’ (His lighting);</i> and as Rabbi Yochanan said, “All verses in Elihu’s speech in the book of Job containing the word <i>orah</i> refer to the coming down of rain.” Perhaps this is because the rains are influenced by the luminaries, and the rivers which are formed by the rains are thus related to their first cause, the luminaries."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 41:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_41%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "בעבור שמסדר הפרשיות לא עשה הבדל בסדר הזה לתהקשרו' הספור אמרתי להקל פירוש הזה לחלק זה הסדר לג' חלקים. האחד בספור חלום פרעה ומה שפתר לו יוסף ואיך העלה אותו לגדולה ומה שעשה בשבע שנות השבע במצרים תחלתו ויהי מקץ עד ותחלנה שבע שני הרעב לבא. ואחר כך בספור שני הרעב וביאת אחי יוסף לפניו לשבור אוכל ומה שקר' לו עמהם תחלתו ותחלנה שבע שני הרעב עד ויקחו האנשים את המנחה. וחלק השלישי במה שקרה לאחי יוסף עמו כשהביאו את בנימן תחלתו ויקחו האנשים את המנחה וגו' עד סוף הסדר. והנני מתחיל בחלק הראשון ואעיר על הספקות והשאלות אשר יפלו בו כדרכי. ומפני שעקר הספור הזה הוא בחלומות ופתרוני' ראיתי להעיר בזה הדרוש ראשונה שאלות כוללות ואחר כך בפסוקים שאלות פרטיות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 41:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_41%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>ויהי מקץ.</b> לא פירש הכתוב תחלת זה החשבון וכן \"ויהי מקץ ארבעים שנה\" (ש\"ב טו ז) וכן \"ובעוד ששים וחמש שנה\" (ישעי' ז ח), וכן \"ויהי בשלשים שנה\" (יחז' א א), ויתכן להיות שזה החשבון ליציאת שר המשקים מבית הסהר או לשבת יוסף שם"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 41:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_41%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיְהִי מִקֵּץ.</b> טַעַם אָמְרוֹ לְשׁוֹן צַעַר, כִּי עַתָּה יַתְחִיל לְסוֹבֵב סִבַּת גָּלוּת מִצְרַיִם. וַהֲגַם שֶׁהַגָּלוּת כְּבָר נִגְזְרָה גְּזֵרָתוֹ מִשָּׁנִים קַדְמוֹנִיּוֹת, הֲלֹא אָמְרוּ רַבּוֹתֵינוּ כִּי לֹא נִגְזַר שֶׁיִּהְיֶה בְּמִצְרַיִם שֶׁהוּא כּוּר הַבַּרְזֶל, וּכְמוֹ שֶׁכָּתְבוּ הַתּוֹסָפוֹת בְּמַסֶּכֶת שַׁבָּת (י:) וּכְמוֹ שֶׁכָּתַב הָרַאבַ״ד (הִלְכוֹת תְּשׁוּבָה פֶּרֶק ו) כִּי הַמִּצְרִים הוֹסִיפוּ לְצַעֵר יוֹתֵר מִמַּה שֶׁאָמַר הַכָּתוּב ״וַעֲבָדוּם וְעִנּוּ״ וְגוֹ׳ (בראשית טו:יג)."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> ויהי מקץ שנתים ימים, It happened at the end of two years, etc.</b> The reason the Torah introduces this paragraph with the word ויהי, a word indicating an unhappy event, is that as of now the exile of the Jewish people begins to unravel. Even though this exile had been decreed almost two hundred years previously, it had not been decreed anywhere that this exile had to be in Egypt. Moreover, the exile turned out to be more cruel than necessary in order to satisfy G'd's decree as we know from <i>Tossaphot on Shabbat</i> 10 and as the ראב׳ד has written in a glossary on Maimonides's <i>Hilchot Teshuvah</i> chapter six. He explains that the Egyptians behaved in an abnormally cruel manner as indicated by Genesis 15,13."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Miketz, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Miketz%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ויאמר אליהם ישראל אביהם אם כן אפוא זאת עשו קחו מזמרת הארץ בכליכם והורידו לאיש מנחה וכו'\" (בראשית מג, יא), נראה לי בסיעתא דשמיא דידוע ה\"א ראשונה דשם הוי\"ה נקראת אם העליונה, וגם ה\"א אחרונה נקראת אם, שהיא אימא תתאה, אלא שזו נקראת בשם כן דהיא כן ומושב לכל העולמות שהיא סופא דכל דרגין כידוע, וזה שאמר \"אם כן\" קרי בה אם בצר\"י רוצה לומר אם שהיא כן, \"אפוא זאת עשו\" זאת ז' אות רמז לאותיות השם והכסא, או רמז לאותיות שדי ואותיות אדני שנפגמו בחטא אדם וחוה, \"עשו\" רוצה לומר תקנו כמו \"ובן הבקר אשר עשה\" (בראשית יח, יח), או זאת כינוי לתורה כמו שאמרו רבותינו ז\"ל במדרש רבא פרשת אחרי זאת כינוי לתורה כמה דאת אמר \"וזאת התורה\" (דברים ד, מד), עוד אמרו רבותינו ז\"ל \"זאת\" כינוי לתפלה כמו שכתוב \"ויהי ככלות שלמה להתפלל אל ה' את כל התפלה והתחנה הזאת\" (מלכים-א ח, נד), וכן בדוד הוא אומר \"על כן מצא עבדך להתפלל לפניך את התפלה הזאת\" (שמואל-ב ז, כז), והיינו רוצה לומר על ידי עסק התורה והתפלה תתקנו את ה\"א אחרונה הנקראת אם ונקראת כן, ופירש הדבר קחו מזמרת הארץ הם התפילות שיש בהם שבח וזמרה גם בהם יהיה זמר עריצים על ידי הברור של ניצוצות קדושה הנעשה על ידם, בכליכם רמז לניצוצות הקדושה שנקראים כלים כנודע סוד שבירת הכלים שאנחנו צריכין לבררם ולתקנם דבר יום ביומו על ידי התפילות עד גמירה, כי הקדוש ברוך הוא עשה זאת לזכותינו בשכל טוב לעולם הבא במה שמסר בירורם ותיקונם בידינו, וכמו שכתבתי בסיעתא דשמיא על מאמר רבי יוסי בסוף מסכת כלים אשריך כלים שנכנסת בטומאה ויצאת בטהרה, ולכן אמר בכליכם שייחס אותם להם, והורידו לאיש מנחה, לאיש רמז לאות וא\"ו דשם הוי\"ה שנקראת בשם איש, מנחה מן הבירורים האלה, או מנחה -- ח\"ן מ\"ה, שיתמלא בשם הוי\"ה דאלפין דהוא מספר מ\"ה וידוע כי תשלום מספר שם מ\"ה על ידי אות אלף דמלוי וא\"ו כמו שכתב רבינו האר\"י ז\"ל בדרוש יציאת מצרים, והתחיל להזכיר ששה מינים \"מעט צרי וכו'\", כנגד ששת ימי החול שבהם תהיה מלאכת הבירור, ולכן ראשי תבות ששה מינים אלו הוא שם קדוש צדנלב\"ש, והיינו צד\"ן לשון צידה שהבירור נקרא בשם צידה, שניצוצות קדושה נצודין ויוצאין מתוך הסיגים והקליפות, ואותיות לב\"ש שיהיו לבושין לאות וא\"ו דשם הוי\"ה ולאות ה\"א אחרונה ולכן קראו רבותינוז\"ל את התפילות דברים העומדין ברומו של עולם: ומאחר שהתפילות עניינם נורא ונשגב שנעשה בהם בירורים גדולים אשר העולמות העליונים תלויים בהם, וגם הגאולה העתידה להיות במהרה בימינו אמן תלויה בהם, לכך נכון להשתדל ולהזהר להתפלל בבית הכנסת שהיא דוגמת בית המקדש ונקראת מקדש מעט ששם השראת שכינה, ויצליח האדם בתיקון התפילות שם עשר ידות על מה שהיה מתפלל בביתו, ששם בבית הכנסת ימצא תרתי לטיבותא הן מצד קדושת המקום והן מצד ברוב עם הנמצאים שם:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Miketz, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Miketz%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ויאמר אליהם ישראל אביהם, אם כן אפוא זאת עשו, קחו מזמרת הארץ בכליכם והורידו לאיש מנחה, מעט צרי ומעט דבש נכאת ולט בוטנים ושקדים. וכסף משנה קחו בידכם וכו' (בראשית מג, יא). ונראה לי, בסייעתא דשמיא: דידוע, ברורים של שבירת כלים הם שתי בחינות: האחת הם בבחינת הא אחרונה, והאחת הם בבחינת ואו דשמא קדישא. וידוע דשני בחינות אלו ישנם בסוד היושר ובסוד העיגולים; ולזה אמר \"קחו\", בטעם שני פשטין (גרשים) רמז לבחינת היושר ובחינת העיגולים; \"מזמרת הארץ\" – הם ברורים השיכים לבחינת הא אחרונה שמכונית בשם \"ארץ\"; ועוד גם-כן \"והורידו לאיש\" – הוא בחינת ואו דשמא קדישא; \"מנחה\" – הם ברורים ששיכים לו. והזכיר שישה מינים – \"צרי ודבש וכו'\", כנגד שישה קצוות שבו. ואמר עוד: \"וכסף משנה קחו בידכם\", הכוונה: כי כל ברור מוכרח שיהיה בו ועל ידו המשכת אורות חדשים, וזהו \"וכסף משנה\", \"ואת הכסף המושב בפי אמתחותיכם תשיבו בידכם\", פרוש: \"את הכסף\" הוא הברור אשר בררתם והעליתם למעלה בגלגול הקודם אשר החזירוהו ושבו אותו מן השמים. \"בפי אמתחתיכם\" – הוא גלגול זה, \"תשיבו\" אותו עוד הפעם אל מקומו ושרשו, \"בידכם\" – על-ידי תוספת תיקון מחדש, \"אולי משגה הוא\", פרוש: שגיתם בו מקודם באיזה חסרון שנעשה בו. דלכך הושב עתה מן השמים בגוף שלכם בסוד הגלגול עוד הפעם, כדי להשלים תיקונו בתוספת מרובה; ועל-ידי שלמות תיקון הברור, אז \"את אחיכם\", הוא משיח בן יוסף \"קחו\", שלא ייהרג על-ידי ארמילוס הרשע, \"וקומו שובו אל האיש\", הוא משיח בן דוד שזוכה לשלמות החמישה שהם נפש רוח נשמה חיה יחידה, כי ייקח גם יחידה; ולזה אמר \"האיש\", דהיינו \"איש ה'\", כלומר, בעל החמישה. \"ואל שדי יתן לכם רחמים לפני האיש\", הוא משיח בן דוד הנזכר, שתזכו לרחמים גדולים בימיו, וכמו שכתוב (ישעיה נד, ז): \"וברחמים גדולים אקבצך\"; \"ושלח לכם את אחיכם אחר\", הוא אליהו זכור לטוב: \"ואת בנימין\", הוא משה רבנו עליו השלום שהוא \"בן ימין\" שהוא בקו הנצח שהוא ימין, גם היה כולו מצד החסדים בסוד (שמות ב, ב): \"ותרא אתו כי טוב הוא\". וידוע מה שאמרו רבותינו ז\"ל (שמו\"ר ב, יב): לעתיד יבוא משה רבנו ע\"ה ללמדנו תורה, ויהיה אליהו זכור לטוב מתורגמן שלו; \"ואני\" – שופרה דאדם קדמאה, \"כאשר שכלתי\" מקדם כשהייתי בגלגול אדם הראשון, \"שכלתי\" עתה לסטרא-אחרא; קרי בה: \"שכלתי\" – השין בחיריק וכף בפתח, שאעשה פעל יוצא לאחרים לנחש כאשר עשה; והאלילים כרות יכרתון לתקן עולם במלכות שדי. נמצא, על-ידי הברור שנעשה לניצוצי הקדושה של שבירת הכלים וכיוצא בהם, מוכרח שנוליד ונמשיך אורות חדשים, וכאשר בארנו במה שכתוב (בראשית מג, יב): \"וכסף משנה קחו בידכם\". ובזה פרש עטרת ראשי הרב מו\"ר אבי ז\"ל רמז מאמר רבותינו ז\"ל בגמרא בביצה (דף ב.): מאן דאית לה מוקצה, אית לה נולד; ומאן דלית לה מוקצה, לית לה נולד; כלומר: \"מאן דאית לה מקצה\", הם ניצוצי הקדושה שנפלו בקליפות שנקראים מוקצה, שהוא טורח לבררם ולהעלותם - \"אית לה נולד\" – שהוא יכול על-ידי זה להוליד נשמות חדשות ואורות חדשים; \"ומאן דלית לה מקצה\", שאינו מברר ניצוצי הקדושה המוקצים בקליפה – \"לית לה נולד\"; עד כאן דבריו, דברי פי חכם חן. ולכן צריך האדם להיזהר בהלכות מוקצה בשבת, כדי שעל-ידי-כך יהיה לו כוח לברר ניצוצי הקדושה שהם גם-כן נקראים מוקצה, ואז יהיה לו כוח ממילא בנולד, להוליד נשמות בשבת הנולדים מכוח הברור, מה שאין כן הנכשל במוקצה בשבת, לא יהיה לו כוח לברר ניצוצי הקדושה המוקצין, מידה כנגד מידה, ואז ממילא אין לו נולד."
+        }
+      }
+    }
+  ],
+  "vayigash": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 44:18:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_44%3A18%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>יְדַבֶּר נָא עַבְדְּךָ דָבָר</b> לֵאמֹר כִּי דְּבָרִים מוּעָטִים יְדַבֵּר, לֹא יִהְיוּ עָלָיו לָטֹרַח. וְהַנָּכוֹן בְּעֵינַי כִּי \"דָּבָר\" הוּא הַתְּמוּרָה אֲשֶׁר יְחַלֶּה פָּנָיו לְהַחְלִיף בִּנְיָמִין אָחִיו בּוֹ, כִּי לֹא יְבַקֵּשׁ מִמֶּנּוּ דָּבָר אַחֵר, וּשְׁאָר דְּבָרָיו פִּיּוּס וּבַקָּשָׁה לָזֶה:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "LET THY SERVANT, I PRAY THEE, SPEAK A WORD. The intent thereof is to say that he [Judah] will speak but a few words which will not burden Joseph. In my opinion, the correct interpretation is that “a word” refers to the exchange concerning which he is to plead before him, namely, that Joseph exchange him for his brother Benjamin, for he will not ask any other thing of him, and all of the rest of his words are an appeasement and a plea for this exchange."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 44:18:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_44%3A18%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "ויגש אליו יהודה וגו' עד ואת יהודה שלח לפניו אל יוסף. וראיתי להעיר בפסוקי פרשה זאת גם כן שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 44:18:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_44%3A18%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>ויגש. כי כמוך כפרעה.</b> אתה כמלך והמלך כמוך, וכן כל שני כפי\"ן שהן זה אחר זה, כמו \"כעמי כעמך\" (מ\"ב ג ז) והיא דרך קצרה:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 44:18:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_44%3A18%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיִּגַּשׁ אֵלָיו.</b> צָרִיךְ לְדַקְדֵּק לָמָּה הֻצְרַךְ לוֹמַר <b>וַיִּגַּשׁ</b> אַחַר שֶׁקָּרוֹב אֵלָיו הָיָה וּמְדַבֵּר עִמּוֹ עַד עַתָּה, וְרַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה דָּרְשׁוּ, יְעֻיַּן שָׁם דִּבְרֵיהֶם (בראשית רבה צג,ו), וְצָרִיךְ לְדַקְדֵּק פְּשַׁט הַכָּתוּב. עוֹד, לֹא הָיָה צָרִיךְ לוֹמַר תֵּבַת <b>אֵלָיו</b> וּמוּבָן הַדָּבָר. עוֹד צָרִיךְ לְדַקְדֵּק אָמְרוֹ <b>בִּי אֲדֹנִי</b> לֹא נוֹדַע הָרִצּוּי לָמָּה, וְאִם לְבַל יִחַר אַפּוֹ הָיָה לוֹ לְאָמְרוֹ סָמוּךְ לִ״וְאַל יִחַר״ וְגוֹ׳. עוֹד צָרִיךְ לְדַקְדֵּק אָמְרוֹ <b>בְּאָזְנֵי אֲדֹנִי</b>, וְרַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (שם) אָמְרוּ שֶׁיִּכָּנְסוּ דְּבָרָיו בְּאָזְנָיו, וְזֶה דֶּרֶךְ דְּרָשׁ. עוֹד צָרִיךְ לְדַקְדֵּק כַּוָּנַת אָמְרוֹ <b>כִּי כָמוֹךָ</b> כִּי לֹא נוֹדַע נְתִינַת טַעַם זֶה לְהֵיכָן חוֹזֶרֶת, וְאַדְרַבָּא לְצַד שֶׁהוּא גָּדוֹל כְּפַרְעֹה יַקְפִּיד עַל מִעוּט הַנְהָגַת כָּבוֹד וּגְדֻלָּה."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> ויגש אליו יהודה, Yehudah approached him (Joseph), etc.</b> Why does the Torah have to mention that \"Yehudah approached,\" seeing he had been standing close to Joseph during the previous part of the discussion? The word אליו also does not seem necessary. Our sages in <i>Bereshit Rabbah</i> 93,6 explained that the word ויגש refers to Yehudah girding himself for war. This is a homiletical commentary. We are concerned with the plain meaning of the verse. Why did Yehudah say בי אדוני, \"please my lord\" at this point? If these words were intended to put Joseph into a more conciliatory frame of mind he should have said these words when he said ואל יחר לאדוני, \"let my lord not become angry.\" Furthermore, what need was there for the words \"in the ears of my lord?\" We also need to understand what Yehudah meant when he said: \"you are just like Pharaoh?\""
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Vayigash, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Vayigash%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ויאמר אלהים לישראל במראות הלילה ויאמר יעקב יעקב ויאמר הנני\" (בראשית מו, ב). יש לדעת: מאחר שהזכירו בשם \"ישראל\", למה לא קראו עתה בשם \"ישראל\", אלא קראו בשם \"יעקב\"? גם, למה כפל שמו? ונראה לי בסייעתא דשמיא, דמפורש בכתוב שהיו דברים אלו אליו במראות הלילה. וידוע שהלילה הוא בחינת שם ב\"ן, והוא סוד בת שבע, ושתי פעמים יעקב עולה שס\"ד, כמניין שבע פעמים ב\"ן. לכן, כיוון שאמר לו \"במראות הלילה\", שהוא בחינת שם ב\"ן, לכך \"ויאמר יעקב יעקב\", שהוא מספר שבע פעמים ב\"ן בסוד בת שבע."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Vayigash, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Vayigash%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "והיה כי יקרא לכם פרעה ואמר מה מעשיכם. ואמרתם אנשי מקנה היו עבדיך מנעורינו ועד עתה, גם אנחנו גם אבותינו (בראשית מו, לג-לד). נראה לי, בסייעתא דשמיא, דעולם הזה דומה ליום השוק אשר אליו יתאספו מוכרים וקונים; וכמו שכתוב (קהלת יב, ד-ה): \"וסבבו בשוק הסופדים\", \"וסגרו דלתים בשוק\". ואמרו חז\"ל (שבת קנב.): דבר זה קאי על עולם הזה; וכמו שכתב הרב \"עוללות-אפרים\" ז\"ל באורך, עין שם. והנה נודע דאנשים הבאים ליומא דשוקא – יש באים כדי לקנות סחורה, ויש באים כדי למכור דווקא; וכן דרך בני אדם בעולם הזה, דהצדיקים והטובים באים לקנות דווקא, דכל אדם בא לעולם הזה כדי למלאת חסרונו מניצוצי קדושה השיכים לנפש רוח ונשמה שלו, וזו היא הסחורה היקרה שבא בעבורה בעולם הזה ויוליך אותה עמו לעולם הבא, אבל לא ימכור אפילו חלק קטן של ניצוץ קטן משלו, כי לא יחטא; מה שאין כן הרשעים באים למכור דווקא, דאין עושים מצווה אחת אשר יקנו בה איזה חלק ממחסורם, ורק עושים עברות שעל ידם מוכרים ניצוצי קדושה שיש להם. וזה שאמר: \"והיה כי יקרא לכם פרעה ואמר מה מעשיכם. ואמרתם אנשי מקנה היו עבדיך\" – \"מקנה\" לשון \"קנין\", כלומר, אנחנו פה בעולם הזה אנשים קונים ולא מוכרים; \"מנעורינו ועד עתה\" כך דרכנו, \"גם אנחנו\", לרבות הנשים, \"גם אבותינו\", לרבות גלגולים שקדמו – עסקינו בעולם הזה לקנות ניצוצי הקדושה השיכים לנו, ולכן נתברך אבינו הזקן הקדוש על-ידי מלכי-צדק (בראשית יד, יט): \"ברוך אברם לאל עליון קונה שמים וארץ\", כי אברהם אבינו ע\"ה הוא קונה ולא מוכר, הן ניצוצי הקדושה דבחינת שמים והן ניצוצי הקדושה דבחינת ארץ. ולזה אמר (משלי כג, כג): \"אמת קנה ואל תמכור\", כלומר, ניצוצי הקדושה שהם דרגא דאמת, קנה דווקא ואל תמכור; וכמו שכתוב (שם ד, ה): \"קנה חכמה קנה בינה\", וכפל הלשון להורות על הריבוי וההתמדה עד בלי די."
+        }
+      }
+    }
+  ],
+  "vayechi": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Genesis 47:28:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis_47%3A28%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיְחִי יַעֲקֹב בְּאֶרֶץ מִצְרַיִם שְׁבַע עֶשְׂרֵה שָׁנָה</b> כְּבָר הִזְכַּרְתִּי (רמב\"ן על בראשית מ\"ג:י\"ד) כִּי רֶדֶת יַעֲקֹב לְמִצְרַיִם הוּא גָּלוּתֵנוּ הַיּוֹם בְּיַד הַחַיָּה הָרְבִיעִית (דניאל ז ז) רוֹמִי הָרְשָׁעָה, כִּי בְּנֵי יַעֲקֹב הֵם עַצְמָם סִבְּבוּ רִדְתָּם שָׁם בִּמְכִירַת יוֹסֵף אֲחִיהֶם, וְיַעֲקֹב יָרַד שָׁם מִפְּנֵי הָרָעָב וְחָשַׁב לְהִנָּצֵל עִם בְּנוֹ בְּבֵית אוֹהֵב לוֹ, כִּי פַּרְעֹה אוֹהֵב אֶת יוֹסֵף וּכְבֵן לוֹ, וְהָיוּ סְבוּרִים לַעֲלוֹת מִשָּׁם כִּכְלוֹת הָרָעָב מֵאֶרֶץ כְּנַעַן, כְּמוֹ שֶׁאָמְרוּ (בראשית מ\"ז:ד') \"לָגוּר בָּאָרֶץ בָּאנוּ כִּי אֵין מִרְעֶה לַצֹּאן אֲשֶׁר לַעֲבָדֶיךָ כִּי כָבֵד הָרָעָב בְּאֶרֶץ כְּנָעַן\", וְהִנֵּה לֹא עָלוּ, אֲבָל אָרַךְ עֲלֵיהֶם הַגָּלוּת וּמֵת שָׁם וְעָלוּ עַצְמוֹתָיו, וְזִקְנֵי פַּרְעֹה וְשָׂרָיו הֶעֱלוּהוּ וְעָשׂוּ עִמּוֹ אֵבֶל כָּבֵד, וְכֵן אֲנַחְנוּ עִם רוֹמִי וֶאֱדוֹם אַחֵינוּ הֲסִבּוֹנוּ בִּיאָתֵנוּ בְּיָדָם, כִּי כָּרְתוּ בְּרִית עִם הָרוֹמִיִּים, וְאַגְרִיפַּס הַמֶּלֶךְ הָאַחֲרוֹן לְבַיִת שֵׁנִי בָּרַח אֲלֵיהֶם לְעֶזְרָה, וּמִפְּנֵי הָרָעָב נִלְכְּדוּ אַנְשֵׁי יְרוּשָׁלַיִם, וְהַגָּלוּת אָרַךְ עָלֵינוּ מְאֹד לֹא נוֹדַע קִצּוֹ כִּשְׁאָר הַגָּלֻיּוֹת, וַאֲנַחְנוּ בּוֹ כְּמֵתִים אוֹמְרִים יָבְשׁוּ עַצְמוֹתֵינוּ נִגְזַרְנוּ לָנוּ, וְיַעֲלוּ אוֹתָנוּ מִכָּל הָעַמִּים מִנְחָה לַה', וְיִהְיֶה לָהֶם אֵבֶל כָּבֵד בִּרְאוֹתָם כְּבוֹדֵנוּ, וַאֲנַחְנוּ נִרְאֶה בְּנִקְמַת ה', יְקִימֵנוּ וְנִחְיֶה לְפָנָיו:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND JACOB LIVED IN THE LAND OF EGYPT SEVENTEEN YEARS. I have already mentioned that Jacob’s descent into Egypt alludes to our present exile at the hand of the “fourth beast,” which represents Rome. [There are many parallels,] for it was Jacob’s sons themselves who, by the sale of their brother Joseph, caused their going down there. Jacob, moreover, went there on account of the famine, thinking to find relief with his son in the house of his son’s friend, for Pharaoh loved Joseph and considered him as a son. It was their hope to ascend from there as soon as the famine would cease in the land of Canaan, just as they said, <i>To sojourn in the land we have come, for thy servants have no pasture for their flocks, for the famine is heavy in the land of Canaan</i>. But then they did not come up, but instead the exile prolonged itself upon Jacob and he died there, and his bones ascended from there accompanied by all the elders and courtiers of Pharaoh, who instituted severe lamentation for him. Our relationship with our brothers Rome and Edom is similar. We ourselves have caused our falling into their clutches, as they made a covenant with the Romans, and Agrippa, the last king during the Second Temple, fled to them for help. It was due to famine that Jerusalem was captured by the Romans, and the exile has exceedingly prolonged itself over us, with its end, unlike the other exiles, being unknown. We are in it as the dead, who say, “Our bones are dried up, we are completely cut off.” But in the end they will bring us from all the nations as <i>an offering to the Eternal</i>, and they will be in deep sorrow as they will behold our glory, and we will see the vengeance of the Eternal. <i>May He raise us, that we may live in His presence</i>."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 47:28:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Genesis_47%3A28%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "ויחי יעקב בארץ מצרים וגומר עד ויקרא יעקב אל בניו. ויש בפרשה הזאת גם כן שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 47:29:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis_47%3A29%3A1",
+      "versions": {
+        "he": {
+          "title": "Piotrkow, 1907-1911",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+          "license": "Public Domain",
+          "text": "<b>ויחי שים נא ידך.</b> מפורש בדברי אליעזר גם חסד ואמת:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Genesis 47:28:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis_47%3A28%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיְחִי יַעֲקֹב.</b> טַעַם קְרִיאַת שְׁמוֹ יַעֲקֹב אַחַר אֲשֶׁר אָמַר אֵלָיו ה׳ (בראשית ל״ה:י׳) ״לֹא יִקָּרֵא״ וְגוֹ׳, ״לֹא יַעֲקֹב יֵאָמֵר עוֹד שִׁמְךָ״, כְּבָר כָּתַבְתִּי בְּפָרָשַׁת וַיִּשְׁלַח בְּפֵרוּשׁ פָּסוּק ״לֹא יִקָּרֵא״ וְגוֹ׳, כִּי לְצַד שֵׁם נַפְשׁוֹ הַקְּבוּעָה בּוֹ אֲשֶׁר שְׁמָהּ יַעֲקֹב, כַּיָּדוּעַ מִדִּבְרֵיהֶם (ברכות ז:) שֶׁפֵּרְשׁוּ בַּפָּסוּק (תהילים מ״ו:ט׳) ״אֲשֶׁר שָׂם שַׁמּוֹת בָּאָרֶץ״, וּלְצַד שֶׁעוֹדֶנָּה בְּאִבּוֹ לָזֶה לֹא יֵעָקֵר שְׁמָהּ וּשְׁנֵי שֵׁמוֹת יִקָּרְאוּ לוֹ."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=or",
+          "license": "CC-BY",
+          "text": "<b> ויחי יעקב, Jacob lived, etc.</b> Although G'd had changed Jacob's name to Israel in 35,10, this is one of numerous instances when the Torah refers to him again as Jacob. I have explained that Jacob's permanent personality (נפש) had not changed as we know from <i>Berachot</i> 7 which interprets Psalms 46,9 where the word שמות, desolation, is re-interpreted to mean also שמות, names. The name Israel was an additional name reflecting spiritual highs that Jacob attained from time to time."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Vayechi, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Vayechi%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"בנימין זאב יטרף בבוקר יאכל עד ולערב יחלק שלל\" (בראשית מט, כז), נראה לי בסיעתא דשמיא ידוע כל מגמתינו הוא להשלים השם והכסא בשלשה אותיות שתים בהשם ואחד בכסא דכתיב \"כי יד על כס יה\" (שמות יז, טז) ושלימותם ותיקונם תלוי בגמר בירור נצוצי הקדושה וכל מה שאנו מבררים ניצוצי קדושה מן הקליפות עושים בהם עילוי ומעלה ותיקון וידוע כי הצדיק יתייחס לימין וזה שאמר \"בן ימין\" הוא הצדיק \"זאב יטרף\" ז' אב כי שלשה אותיות שהם א\"ב הנזכרות שצריך לתקנם הנה הם שבעה כנגד שבעת ימי הבנין כי לכן כל תיקון מורכב ועשוי במספר שבעה, וזהו ז' פעמים אב בעבורם יטרף ניצוצי קדושה, ואז בגמר התיקון שכבר טרף הכל אז \"בבקר\" הוא זמן הגאולה הנקרא בשם \"בקר\" \"יאכל עד\", \"ולערב\" קרי ביה \"ערב\" הוא מלך המשיח \"יחלק שלל\", או יובן \"בבוקר יאכל עד\" ד' עי\"ן שעולה מספרם פ\"ר, רמז לחמשה חסדים שהם פר כמנין \"ורב חסד\" כמו שכתב רבינו ז\"ל בשער מאמרי רשב\"י בביאור האדרא רבה דף ט\"ל, \"ולערב\" ולעי\"ן ר\"ב רמז לעי\"ן רבתי דשמע ישראל שהוא סוד שבע תחתונות דבינה, והיא מאותיות גדולות שהוא סוד ע' שמהן עלאין דאילנא דחיי שהיא בינה, כמו שכתוב בשער הכונות דף כ\"א עמוד ד'. \"תחלק שלל\" מיין נוקבין מניצוצי קדושה: ומאחר דכל מגמתינו לתקן השם והכסא לכן אומרים בקדיש יתגדל ויתקדש שמיה רבה, ופירש רבינו האר\"י ז\"ל הכונה שבעוונותינו הרבים אין השם שלם וכמו שאמר הכתוב \"כי יד על כס יה\", והטעם לפי שאין אחיזה לקליפות בשני אותיות י\"ה אלא רק בשני אותיות ו\"ה, ועל כן יש להם אותו הרוחניות שהוא סוד י\"א סמני הקטורת שנמשך להם משם וכונתינו בקדיש להסיר ולסלק מהם אותו הרוחניות שהוא סוד י\"א סימנים, וזהו על ידי העלאת ו\"ה לבחינת י\"ה וכשיתחברו יתבטלו הקליפות, ולז אומרים יתגדל ויתקדש שמיה רבה פירוש שם י\"ה יהיה רבה בהתחברותו עם ו\"ה, לכן יש י\"א אותיות בשני תיבות אלו יתגדל ויתקדש וכנזכר בשער הכונות:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Vayechi, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Vayechi%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "בן פורת יוסף, בן פורת עלי עין (בראשית מט, כב). נראה לי, בסייעתא דשמיא: הנה ב\"סור מרע\" של הזנות, יש שלושה מיני תגבורת לאדם על היצר הרע: האחד במעשה, שמונע את עצמו מעשות רע; והשני במראה עיניים – כי יש גובר על יצר הרע לבלתי עשות מעשה רע, אך אינו יכול להתגבר במראה עיניו לבלתי יסתכל באישה; ולכן תגבורת זו שמתגבר גם בעיניו, שעוצם עיניו מראות ברע, היא יותר גדולה מתגבורת שמתגבר במעשה; והשלישית – גדולה מכולם – הוא אם מתגבר גם במחשבה שבמוחו לבלתי יחשוב מחשבה רעה של ניאוף; כי יש גובר במראה עיניו, אבל אינו יכול להתגבר גם במחשבה. וזה היה שבחו של יוסף הצדיק עליו השלום, שגבר על היצר הרע בדבר זה של ניאוף עם אשת פוטיפר גם במחשבה שלו. לכך אמרו רבותינו ז\"ל (ב\"ר צ, ג): יוסף, משלו נתנו לו – מחשבה שלא חשבה בעברה תקרא חכמה – \"ויקראו לפניו אברך\" (בראשית מא, מג) – אב בחכמה; וכן פרעה אמר לו (שם שם, לט): \"אין נבון וחכם כמוך\"; ולזה אמר: \"בן פורת יוסף\" במעשה, \"בן פורת\" גם \"עלי עין\", רוצה לומר, גם במחשבה שהיא במוח שהוא למעלה מן העין, שנתקדש גם בקדושת המחשבה שתגבורת שלה הוא למעלה מתגבורת העין. והנה נודע דמראה עיניים נאסר בעברה של ניאוף יותר, עד שחשבו חז\"ל (יומא עד:) מראה עיניים באישה זרה כגופה של עברה, ולכן גם המחשבה בניאוף מזקת הרבה יותר משאר עברות, והחמירו בה ביותר. ובזה פרשתי בסייעתא דשמיא רמז מאמר רבותינו ז\"ל שאמרו בגמרא (שבת סד:) כל מקום שאסרו חכמים מפני מראית העין, אפילו בחדרי חדרים אסור; רוצה לומר, כל מקום שאסרו לך להסתכל בו בעינייך בדבר ערווה, אז אפילו בחדרי חדרים אסור, רוצה לומר, גם במחשבה שהיא בחדרי חדרים, שהיא במוח שהוא בחדרי חדרים שבראש האדם, אסור לחשב שם בדבר ערווה."
+        }
+      }
+    }
+  ]
+}

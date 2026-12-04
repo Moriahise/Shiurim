@@ -37,6 +37,7 @@ TABS = [(t["key"], t["en"], t["he"]) for t in CONFIG["tabs"]]
 TITLE, BUTTON = CONFIG["title"], CONFIG["button"]
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' ; "
        "font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'")
+HIRSCH_VOLUMES = {"Genesis": 1, "Exodus": 2, "Leviticus": 3, "Numbers": 4, "Deuteronomy": 5}
 
 
 def bi(en, he, tag="span", cls=""):
@@ -71,9 +72,16 @@ def normalize(text):
 
 
 def load():
+    has_commentaries = "commentaries" in CONFIG["sources"]
+    supplementary = {}
+    if has_commentaries:
+        for path in sorted((AIDS / "commentaries").glob("*.json")):
+            supplementary.update(json.loads(path.read_text(encoding="utf-8")))
     entries = {}
     for path in sorted((AIDS / "data").glob("*.json")):
         record = json.loads(path.read_text(encoding="utf-8"))
+        if has_commentaries:
+            record["commentaries"] = supplementary[record["slug"]]
         entries[record["slug"]] = record
     return entries
 
@@ -187,9 +195,52 @@ def sichos_pane(r):
             + '<p class="pa-credit">Links only · © Chabad.org / Sichos in English · <a href="https://www.chabad.org/therebbe/article_cdo/aid/6444732/jewish/Selections-From-Likkutei-Sichos.htm" rel="noopener" target="_blank">all selections ↗</a></p>')
 
 
+def commentaries_pane(record):
+    cards = []
+    for reading in record.get("commentaries", []):
+        editions = reading["versions"]
+        if "en" in editions:
+            body = raw(editions["en"]["text"], editions["he"]["text"], cls="pa-comment-text")
+        else:
+            body = f'<p class="pa-comment-text" lang="he" dir="rtl">{editions["he"]["text"]}</p>'
+        credits = []
+        for language, edition in editions.items():
+            license_note = escape(edition["license"])
+            source = escape(edition["source"], quote=True)
+            credits.append(
+                f'{language.upper()} · <a href="{source}" rel="noopener">{escape(edition["title"])}</a>'
+                f' ({license_note})'
+            )
+        reference = f'<a href="{escape(reading["url"], quote=True)}" rel="noopener">{escape(reading["ref"])} ↗</a>'
+        label = bi(reading["en"], reading["he"])
+        if reading["kind"] == "halakhah":
+            label += bi("Related halakhah", "הלכה קשורה", cls="pa-comment-kind")
+        cards.append(
+            f'<details class="pa-comment"><summary>{label}</summary><div class="pa-comment-body">'
+            f'<p class="pa-ref">{reference}</p>{body}<p class="pa-credit">{" · ".join(credits)} · Sefaria</p>'
+            '</div></details>'
+        )
+    volume = HIRSCH_VOLUMES[record["book"]]
+    hirsch_url = f"https://archive.org/details/derpentateuch{volume:02d}hirsuoft"
+    hirsch_title = bi("Samson Raphael Hirsch · Der Pentateuch", "רש״ר הירש · פירוש לתורה")
+    introduction = ""
+    if record["slug"] == "bereshit":
+        introduction = ('<blockquote lang="de">Den biblischen Text aus sich selber zu erklären; '
+                        'diese Erklärung aus dem Wortausdruck in allen seinen Nuancen zu schöpfen</blockquote>'
+                        '<p class="pa-note" lang="de">Aus dem Vorwort, Frankfurt am Main 1867 · gemeinfrei</p>')
+    cards.append(
+        f'<details class="pa-comment"><summary>{hirsch_title}</summary><div class="pa-comment-body">'
+        f'{introduction}<p class="pa-ref"><a href="{hirsch_url}" rel="noopener">'
+        + bi("Historical German edition at Internet Archive ↗", "המהדורה הגרמנית ההיסטורית ↗")
+        + "</a></p></div></details>"
+    )
+    return "".join(cards)
+
+
 def panes(r):
     makers = {"chumash": lambda: chumash_pane(r), "zohar": lambda: zohar_pane(r),
-              "moharan": lambda: moharan_pane(r, (r["en"], r["he"])), "sichos": lambda: sichos_pane(r)}
+              "moharan": lambda: moharan_pane(r, (r["en"], r["he"])), "sichos": lambda: sichos_pane(r),
+              "commentaries": lambda: commentaries_pane(r)}
     return {key: makers[key]() for key, _, _ in TABS}
 
 

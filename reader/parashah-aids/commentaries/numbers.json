@@ -1,0 +1,1042 @@
+{
+  "bamidbar": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Numbers 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>בְּמִדְבַּר סִינַי</b> – בַּעֲבוּר שֶׁהִפְסִיק בְּמִצְוֹת הַשְּׁמִטָּה וְהַיּוֹבֵל, שֶׁהָיוּ בְּהַר סִינַי, חָזַר וְאָמַר כָּאן שֶׁהָיָה הַדִּבּוּר הַזֶּה <b>בְּאֹהֶל מוֹעֵד</b>, כְּכָל הַמִּצְווֹת אֲשֶׁר הִזְכִּיר מִתְּחִלַּת סֵפֶר וַיִּקְרָא. וְכֵן יִהְיוּ כֻּלָּם מִכָּאן וָאֵילָךְ בְּאֹהֶל מוֹעֵד. כִּי מֵעֵת שֶׁהוּקַם הַמִּשְׁכָּן וַיִּקְרָא אֵלָיו הַשֵּׁם מֵאֹהֶל מוֹעֵד, לֹא נִדְבַּר לוֹ אֶלָּא מִשָּׁם. וְהִזְכִּיר כָּאן <b>בְּמִדְבַּר סִינַי</b> לְהַגִּיד שֶׁלֹּא נָסְעוּ מִשָּׁם בְּעֵת שֶׁנִּמְנוּ, כִּי הַמִּנְיָן הַשֵּׁנִי הָיָה בְּעַרְבוֹת מוֹאָב, וְהַדִּבּוּר בְּאֹהֶל מוֹעֵד:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND THE ETERNAL SPOKE UNTO MOSES IN THE WILDERNESS OF SINAI, IN THE TENT OF MEETING. Because He had interrupted with the commandments about the Sabbatical year and the Jubilee, of which He said that they were spoken <i>in Mount Sinai</i> [in contrast to all the other commandments in the Book of Leviticus, which, as mentioned at the beginning of that book, G-d told Moses from the Tent of Meeting], He stated here again that this communication was given from the Tent of Meeting, as were all the communications which He had mentioned since the beginning of the Book of Leviticus. And all of them from now onwards [were said to Moses] from the Tent of Meeting, for since the time that the Tabernacle was set up <i>and G-d called</i> him [Moses] <i>from the Tent of Meeting</i>, He only communicated with him from there.<br>Scripture mentions here <i>in the wilderness of Sinai</i> in order to tell us that they did not travel away from there until they were counted [the first time, as described here], for the second census was taken in the plains of Moab, but the [actual] communication was in the Tent of Meeting."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Numbers 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Numbers_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וידבר ה' אל משה במדבר סיני באהל מועד עד סוף הסדר ויש לשאול בעניניו והפסוקים אשר בו שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Numbers 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Numbers_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>בשם</b> אשר פקודי רום ותחת חבר. החל לפרש על הפשט ספר וידבר <b>במדבר סיני.</b> להודיע כי לא עלה משה אל הר סיני אחר היות הכבוד באהל מועד:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Numbers 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>בְּמִדְבַּר סִינַי וְגוֹ׳.</b> רַזַ״ל דָּרְשׁוּ (במדבר רבה א:א) הֲבָנוֹת יְקָרוֹת בְּפָסוּק זֶה, וְנִשְׁאַר לְהָעִיר לָמָּה לֹא הִשְׁוָה ה׳ מִדּוֹתָיו יִתְבָּרַךְ בְּשִׁעוּר הַדְּבָרִים, כִּי כְּשֶׁהִזְכִּיר הוֹדָעַת הַמָּקוֹם הִקְדִּים מַחְבֶּרֶת הַכְּלָלוּת שֶׁהוּא מִדְבַּר סִינַי וְאַחַר כָּךְ הִזְכִּיר פְּרַט הַמָּקוֹם וְאָמַר <b>בְּאֹהֶל מוֹעֵד</b>, וּכְשֶׁהִזְכִּיר הוֹדָעַת הַזְּמַן הִקְדִּים זִכְרוֹן פְּרַט הַזְּמַן וְאָמַר <b>בְּאֶחָד לַחֹדֶשׁ הַשֵּׁנִי</b> וְאַחַר כָּךְ הִזְכִּיר מַחְבֶּרֶת כְּלָלוּת הַזְּמַן וְאָמַר <b>בַּשָּׁנָה הַשֵּׁנִית.</b>"
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> במדבר סיני, in the desert of Sinai, etc.</b> Our sages in <i>Bamidbar Rabbah</i> 1 offer many precious insights about this verse. There remains the question of why G'd did not describe what took place in a more uniform manner. At the beginning G'd first describes the general location of where He communicated with Moses, i.e. in the desert of Sinai, followed by a more specific description, i.e. the Tent of Meeting. When describing the time when this communication took place, however, the Torah first mentioned the day and the month, and only afterwards the year, i.e. the more general description of the time frame when all this took place, i.e. during the second year of the people being in the desert. Logically, the Torah should have first mentioned the year followed by the month and the day of G'd's communication to Moses."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Bamidbar, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Bamidbar%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "הלכות אלו השייכים ליום טוב דרכי לדרשם בשבת כלה, וקישור שלהם יהיה בתוך הדרשה כפי מה שיזדמן בכל שנה ושנה בעזה\"י;"
+        }
+      }
+    }
+  ],
+  "nasso": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Numbers 4:26:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers_4%3A26%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְאֵת כָּל אֲשֶׁר יֵעָשֶׂה לָהֶם</b> כְּתַרְגּוּמוֹ יָת כָּל דְּיִתְמְסַר לְהוֹן, לִבְנֵי גֵרְשׁוֹן, לְשׁוֹן רַשִׁ״י (רש״י על במדבר ד׳:כ״ו). וְאִם כֵּן יִהְיֶה <b>יֵעָשֶׂה</b> כְּמוֹ ״וְאִישׁ בְּמָעוֹן וּמַעֲשֵׂהוּ בַכַּרְמֶל״ (שמואל א כה ב), נְכָסָיו אֲשֶׁר הוּא עוֹשֶׂה בָּהֶן. וְהַנָּכוֹן יוֹתֵר כָּל אֲשֶׁר יֵעָשֶׂה לָהֶם לַמִּשְׁכָּן וְלַמִּזְבֵּחַ, כִּי כֵלִים רַבִּים לָהֶם:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "V’EITH KOL ASHER ‘YEI’ASEH’ LAHEM. “[This is to be understood] as the Targum [of Onkelos rendered it]: ‘and with whatever is handed over to them,’ that is, to the sons of Gershon [<i>so shall they serve</i>].” This is Rashi’s language. But if so [if the pronoun <i>lahem</i> refers to the Gershonites, and not to <i>all the vessels of</i> the Tabernacle and altar mentioned in the first part of the verse], then the word <i>yei’aseh</i> [does not have its usual meaning of “doing,” but is to be understood as “possessions” or “articles in a person’s control,” the sense of the verse being: “and all ‘the objects handed over’ to them — they, the Gershonites shall serve with”], as in the verse: <i>And there was a man in Maon ‘uma’aseihu’ were in Carmel</i>, which means “his possessions with which he ‘does’ [his occupation].” A more correct interpretation [of our verse] is that it means: “and with whatever [accessories] are made ‘for them’ — the Tabernacle and the altar — for they had many vessels [<i>so shall they</i> — the sons of Gershon — <i>serve</i>].”"
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Numbers 4:21:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Numbers_4%3A21%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וידבר ה' אל משה וגו' נשא את ראש וגו' עד וישלחו מן המחנה ויש לשאול בפסוקים אלה שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Numbers 4:22:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Numbers_4%3A22%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>נשא.</b> שם הפעל כמו זכור את יום השבת וטעם <b>נשא.</b> שא:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Numbers 4:21:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers_4%3A21%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיְדַבֵּר ה׳ וְגוֹ׳ נָשֹׂא.</b> הֻצְרַךְ לוֹמַר <b>וַיְדַבֵּר</b> פַּעַם שְׁנִיָּה, וְלֹא הִסְפִּיק בְּמַה שֶׁאָמַר ״וַיְדַבֵּר ה׳״ בְּמִסְפַּר בְּנֵי קְהָת הַקּוֹדֵם שֶׁבְּפָרָשַׁת בַּמִּדְבָּר, לְצַד שֶׁבָּא לוֹמַר עִנְיָן אַחֵר לְבַד הַמִּסְפָּר, וְהוּא שֶׁיְּנַשֵּׂא וִירוֹמֵם בְּנֵי גֵרְשׁוֹן לְעֵרֶךְ בְּנֵי מְרָרִי, וְעִנְיָן זֶה הוּא דָּבָר בִּפְנֵי עַצְמוֹ שֶׁאֵין נְשִׂיאוּת זֶה בְּגֶדֶר נְשִׂיאוּת בְּנֵי קְהָת שֶׁהֵם נוֹשְׂאֵי הָאָרוֹן, לָזֶה קָבַע לוֹ דִּבּוּר בִּפְנֵי עַצְמוֹ. וְלָזֶה כְּשֶׁצִּוָּה עַל מִסְפַּר בְּנֵי מְרָרִי אָמַר ״בְּנֵי מְרָרִי וְגוֹ׳ תִּפְקֹד״, לֹא קָבַע לָהֶם דִּבּוּר בִּפְנֵי עַצְמוֹ שֶׁאֵין לָהֶם מַעֲלָה אֶלָּא מִנְיָן, מִמַּה שֶׁאָמַר ״תִּפְקֹד״ וְלֹא ״תִּשָּׂא״."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b>-22. וידבר ה׳…נשא, G'd said to Moses: \"Take the sum, etc.\"</b> The Torah had to repeat the line וידבר ה׳ אל משה although it had used this introduction when telling Moses to count the Kehatites. The reason is that in this instance the Torah added the instruction to elevate the status of the clan of Gershon in relation to that of the clan of Merari. The elevation of the clan of Gershon was not of the same nature as that of the Kehatites as compared to the clan of Gershon. The former were distinguished in that they carried the Holy Ark. We would not have known that the clan of Gershon were more distinguished than the clan of Merari had the Torah not employed the term נשא in respect to their tasks. The Torah makes this even clearer when it does not preface the instruction detailing the tasks of the clan of Merari by G'd giving Moses a separate command (compare verse 29). The Torah contents itself with telling Moses to count (תפקד) the members of that clan before detailing their tasks."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Nasso, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Nasso%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ישא ה' פניו אליך וישם לך שלום (במדבר ה, כו), הנה ידוע מה שכתבתי בסה\"ק אדרת אליהו בשם רבני אשכנז ז\"ל דברכת כהנים ט\"ו תיבות, ובאצבעות האדם יש י\"ד פרקים כנגד י\"ד תיבות ואין בהם כנגד תיבת ט\"ו של שלום, ותקנו חז\"ל כוס של ברכה להשלים תיבת ט\"ו של שלום, ואנא עבדא אמרתי בששת ימי השבוע יש י\"ב סעודות אחת ביום ואחת בלילה, ורק בשבת יש שלש סעודות, וכן הוא דינו של עני ההולך ממקום למקום לתת לו שתים ביום החול ושלש בשבת וכנזכר במשנה (פאה ח, ז), ואלו ט\"ו סעודות נשפעים מן ט\"ו תיבות דברכת כהנים וסעודה שלישית היא כנגד תיבת ט\"ו של שלום, ובזה פרשתי בס\"ד הטעם שאומרים שבת שלום כי השבת גרם להשלים כנגד תיבת שלום, שאם לא היה בו סעודה שלישית לא היה סעודה כנגד תיבת שלום, והנה רבני אשכנז ז\"ל ע\"פ הקדמה הנזכרת פירשו מאמר רבותינו ז\"ל (עוקצין ג, יב): לא מצא הקב\"ה כלי מחזיק ברכה לישראל אלא השלום. פרוש כלי - הוא הכוס של ברכה - לישראל אלא השלום - כי הכוס של ברכה נתקן כנגד תיבת שלום, ובזה פרשתי בס\"ד מאמר רבותינו ז\"ל (ברכות סד.): תלמידי חכמים מרבין שלום בעולם, כי חז\"ל תקנו כוס בכמה דברים שהם קדוש שבת ויום טוב והבדלה וברכת המזון ואירוסין ונשואין ומילה וליל פסח, ובכולם נשלמה תיבת שלום דברכת כהנים, שאין באצבעות האדם פרק כנגדה, נמצא המה הרבו בעולם הרמז של תיבת שלום הנזכרת בכמה דברים הנזכרים לעיל שתקנו בהם כוס, ולזה אמר: \"תלמידי חכמים מרבין שלום בעולם\"."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Nasso, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Nasso%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "יאר ה' פניו אליך ויחנך (במדבר ו, כה). איתא במדרש (במ\"ר יא, ו): \"יאר\" זה מאור תורה, שיאיר פניך ולבך בתורה ויתן לך בני-תורה, כמה דתימא (משלי ו, כג): \"כי נר מצוה ותורה אור\". \"ויחנך\" – יחנך במשאלותיך, וכן הוא אומר (ישעיה ל, יט): \"חנון יחנך לקול זעקך\". ונראה לי, בסייעתא דשמיא על דרך מה שפרשתי בסייעתא דשמיא במאמר התנא (אבות ו, א): רבי מאיר אומר: כל העוסק בתורה לשמה, זוכה לדברים הרבה. והכוונה הוא, דהלומד לשמה, מוכרח שכל שאלות צרכיו יהיו לשם שמים, שהתכלית הוא כדי לעבוד את הבורא יתברך. ולכן, אף-על-פי שאמרו רבותינו ז\"ל: אין לאדם לשאול שתי שאלות בבת-אחת מן השמים – הנה זה יכול לשאול כמה שאלות בבת-אחת, מפני שתכלית כוונתו במשאלות אלו היא אחת, והינו כדי שיעבוד על-ידי זה את הבורא יתברך. ובזה פרשתי בסייעתא דשמיא כוונת רב בתפילתו בכל יום (ברכות טז:): יהי רצון מלפניך שתרחמנו חיים ארוכים, חיים של שלום וכו', ובסוף אומר: חיים שתמלא כל משאלותינו לטובה לעבודתך; והכוונה, כי הוא פרט עשר בקשות בחיים בשאלה זו; ואם תאמר: אין לשאול אפילו בשאלה זו; ואם תאמר: אין לשאול אפילו שתיים בבת-אחת? לכך סיים: תמלא משאלות לבנו לטובה לעבודתיך – דכל שאלות אלו אני מבקש בעבור עבודתיך, ונמצאו נעשו כולם בקשה אחת. וכמו שאמר דוד המלך עליו השלום (תהילים כז, ד): \"אחת שאלתי מאת ה' וכו'\" – ואף-על-פי שאני פורט דברים הרבה, יען כי תכלית כוונתי היא: \"לחזות בנעם ה' ולבקר בהיכלו\", שהוא עניין עבודתו יתברך. ולזה אמר: כל הלומד תורה לשמה, דודאי כוונתו בכל שאלת צרכיו הוא עניין אחד שהוא עבודה הבורא, לכך זה \"זוכה לדברים הרבה\" בתפילתו, שיוכל לפרוט בשאלותיו כמה דברים, ואין זה יוצא חוץ משורת דרך-ארץ, כי באמת הכול נחשב אחת. והנה ההפרש בין לומד לשמה ובין שלא לשמה הוא בלב; כי זה, לבו לשמים, וזה, לבו חושב און, שלמודו הוא בעבור עניינים שונים בגשמיות. ונמצא הלומד שלא לשמה, רק עיניו מאירים בתורה, שמתחכם עין שכלו, אבל לבו הולך חשכים ואין נגה לו; מה שאין כן הלומד לשמה, עיניו ולבו מאירים בתורה. וזה שאמר: יאיר עיניך ולבך בתורה, ועל-ידי כך יחנך במשאלותיך, כלומר: אפילו אתה שואל כמה שאלות בבת-אחת – יחנך ויתן לך משאלותיך, שנאמר: \"חנון יחנך לקול זעקך\" – לשון כפול – כמה חנינות לכמה בקשות בבת-אחת."
+        }
+      }
+    }
+  ],
+  "behaalotcha": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Numbers 8:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers_8%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>בְּהַעֲלֹתְךָ</b> – לָמָּה נִסְמְכָה פָּרָשַׁת מְנוֹרָה לַחֲנֻכַּת הַנְּשִׂיאִים? לְפִי שֶׁכְּשֶׁרָאָה אַהֲרֹן חֲנֻכַּת הַנְּשִׂיאִים, חָלְשָׁה דַעְתּוֹ שֶׁלֹּא הָיָה עִמָּהֶם בַּחֲנֻכָּה, לֹא הוּא וְלֹא שִׁבְטוֹ; אָמַר לוֹ הקב״ה: חַיֶּיךָ, שֶׁלְּךָ גְּדוֹלָה מִשֶּׁלָּהֶם, שֶׁאַתָּה מַדְלִיק וּמֵטִיב אֶת הַנֵּרוֹת בֹּקֶר וָעֶרֶב, לְשׁוֹן רַשִׁ״י (רש״י על במדבר ח׳:ב׳) מִמִּדְרַשׁ אַגָּדָה. וְלֹא נִתְבָּרֵר לִי לָמָּה נִחֲמוֹ בְּהַדְלָקַת הַנֵּרוֹת וְלֹא נִחֲמוֹ בִּקְטֹרֶת בֹּקֶר וָעֶרֶב, שֶׁשִּׁבְּחוֹ בּוֹ הַכָּתוּב: ״יָשִׂימוּ קְטוֹרָה בְּאַפֶּךָ״ (דברים לג י), וּבְכָל הַקָּרְבָּנוֹת, וּבְמִנְחַת חֲבִיתִין, וּבַעֲבוֹדַת יוֹם הַכִּפּוּרִים שֶׁאֵינָהּ כְּשֵׁרָה אֶלָּא בּוֹ, וְנִכְנָס לִפְנַי וְלִפְנִים, וְשֶׁהוּא קְדוֹשׁ ה' עוֹמֵד בְּהֵיכָלוֹ לְשָׁרְתוֹ וּלְבָרֵךְ בִּשְׁמוֹ, וְשִׁבְטוֹ כֻּלּוֹ מְשָׁרְתֵי אֱלֹהֵינוּ? וְעוֹד: מַה טַעַם לַחֲלִישׁוּת הַדַּעַת הַזּוֹ? וַהֲלֹא קָרְבָּנוֹ גָּדוֹל מִשֶּׁל נְשִׂיאִים, שֶׁהִקְרִיב בַּיָּמִים הָהֵם קָרְבָּנוֹת הַרְבֵּה כָּל יְמֵי הַמִּלּוּאִים! וְאִם תֹּאמַר שֶׁהָיוּ חוֹבָה וְנִצְטַוָּה בָּהֶם, וְחָלְשָׁה דַּעְתּוֹ עַל שֶׁלֹּא הִקְרִיב נְדָבָה כְּמוֹהֶם לַחֲנֻכַּת הַמִּזְבֵּחַ - גַּם הַדְלָקַת הַנֵּרוֹת שֶׁנִּחֲמוֹ בָּהּ חוֹבָה וְנִצְטַוָּה עָלֶיהָ! אֲבָל עִנְיַן הַהַגָּדָה הַזֹּאת לִדְרֹשׁ רֶמֶז מִן הַפָּרָשָׁה עַל חֲנֻכָּה שֶׁל נֵרוֹת שֶׁהָיְתָה בְּבַיִת שֵׁנִי עַל יְדֵי אַהֲרֹן וּבָנָיו, רְצוֹנִי לוֹמַר חַשְׁמוֹנַאי כֹּהֵן גָּדוֹל וּבָנָיו. וּבַלָּשׁוֹן הַזֶּה מְצָאתִיהָ בִּמְגִלַּת סְתָרִים לְרַבֵּינוּ נִסִּים, שֶׁהִזְכִּיר הָאַגָּדָה הַזּוֹ וְאָמַר: רָאִיתִי בַּמִּדְרָשׁ, כֵּיוָן שֶׁהִקְרִיבוּ שְׁנֵים עָשָׂר שְׁבָטִים וְלֹא הִקְרִיב שֵׁבֶט לֵוִי וְכוּ', אָמַר לוֹ הקב״ה לְמֹשֶׁה, דַּבֵּר אֶל אַהֲרֹן וְאָמַרְתָּ אֵלָיו, יֵשׁ חֲנֻכָּה אַחֶרֶת שֶׁיֵּשׁ בָּהּ הַדְלָקַת הַנֵּרוֹת וַאֲנִי עוֹשֶׂה בָּהּ לְיִשְׂרָאֵל עַל יְדֵי בָּנֶיךָ נִסִּים וּתְשׁוּעָה וַחֲנֻכָּה שֶׁקְּרוּיָה עַל שְׁמָם, וְהִיא חֲנֻכַּת בְּנֵי חַשְׁמוֹנַאי, וּלְפִיכָךְ הִסְמִיךְ פָּרָשָׁה זוֹ לְפָרָשַׁת חֲנֻכַּת הַמִּזְבֵּחַ, עַד כָּאן לְשׁוֹנוֹ. וְרָאִיתִי עוֹד בִּילַמְּדֵנוּ (תנחומא בהעלתך ה), וְכֵן בְּבַמִּדְבָּר רַבָּה (טו ו): אָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְמֹשֶׁה: לֵךְ אֱמוֹר לְאַהֲרֹן, אַל תִּתְיָרֵא, לִגְדוּלָּה מִזֹּאת אַתָּה מוּכָן, הַקָּרְבָּנוֹת כָּל זְמַן שֶׁבֵּית הַמִּקְדָּשׁ קַיָּם הֵן נוֹהֲגִין, אֲבָל הַנֵּרוֹת לְעוֹלָם אֶל מוּל פְּנֵי הַמְּנוֹרָה יָאִירוּ - וְכָל הַבְּרָכוֹת שֶׁנָּתַתִּי לְךָ לְבָרֵךְ אֶת בָּנַי אֵינָן בְּטֵלִין לְעוֹלָם. וְהִנֵּה דָּבָר יָדוּעַ שֶׁכְּשֶׁאֵין בֵּית הַמִּקְדָּשׁ קַיָּם וְהַקָּרְבָּנוֹת בְּטֵלִין מִפְּנֵי חֻרְבָּנוֹ אַף הַנֵּרוֹת בְּטֵלוֹת, אֲבָל לֹא רָמְזוּ אֶלָּא לְנֵרוֹת חֲנֻכַּת חַשְׁמוֹנַאי, שֶׁהִיא נוֹהֶגֶת אַף לְאַחַר הַחֻרְבָּן בְּגָלוּתֵנוּ. וְכֵן בִּרְכַּת כֹּהֲנִים הַסְּמוּכָה לַחֲנֻכַּת הַנְּשִׂיאִים נוֹהֶגֶת לְעוֹלָם, דָּרְשׁוּ סְמוּכִין לַחֲנֻכַּת הַנְּשִׂיאִים מִלְּפָנֶיהָ וּמִלְּאַחֲרֶיהָ בִּכְבוֹדוֹ שֶׁל אַהֲרֹן שֶׁלֹּא נִמְנָה עִמָּהֶם. וְר' אַבְרָהָם אָמַר (אבן עזרא על במדבר ח׳:ב׳), כִּי נִסְמְכָה זֹאת הַפָּרָשָׁה, לְהוֹדִיעַ כִּי הַדִּבּוּר יִהְיֶה גַּם בַּלַּיְלָה, כִּי שָׁם יִהְיֶה הַנֵּר דָּלוּק וְלֹא יִכְבֶּה. וְזֶה אֵינֶנּוּ כָּכָה עַל דַּעַת רַבּוֹתֵינוּ, שֶׁאָמְרוּ (מכילתא בא א), וַהֲלֹא לֹא נִדְבַּר עִמּוֹ אֶלָּא בַּיּוֹם. וְאִלּוּ יָדַע ר' אַבְרָהָם מַה בֵּין נְבוּאַת מֹשֶׁה לִנְבוּאַת שְׁאָר הַנְּבִיאִים, לֹא חָשַׁב כֵּן. וְהוּא מַה שֶׁאָמַר הַכָּתוּב: ״בַּמַּרְאָה אֵלָיו אֶתְוַדָּע בַּחֲלוֹם אֲדַבֶּר בּוֹ לֹא כֵן עַבְדִּי מֹשֶׁה״ (במדבר יב ו), שֶׁאֵין נְבוּאָתוֹ בַּחֲלוֹם, כִּי הַחֲלוֹם בַּלַּיְלָה מַמָּשׁ. אֲבָל הַסִּדּוּר בַּפָּרָשִׁיּוֹת הָאֵלֶּה הוּא כַּאֲשֶׁר פֵּרַשְׁתִּי (בתחלת הספר), כִּי בָא הַכָּתוּב בַּסֵּפֶר הַזֶּה לְהַשְׁלִים תּוֹרַת הַקָּרְבָּנוֹת וְכָל הַמְחֻיָּב לַעֲשׂוֹת בְּאֹהֶל מוֹעֵד, וְהִנֵּה אָמַר מִתְּחִלָּה: ״וְאַתָּה תְּצַוֶּה וְיִקְחוּ אֵלֶיךָ שֶׁמֶן זַיִת זָךְ לְהַעֲלֹת נֵר תָּמִיד״ (שמות כז כ), וְלֹא הִזְכִּיר שָׁם הַמְּנוֹרָה, וְהָיָה בְמַשְׁמָע שֶׁיַּדְלִיקוּ בַּמְּנוֹרָה בְּהִמָּצְאָהּ כְּמוֹ שֶׁאָמַר בַּעֲשִׂיָּתָהּ: ״וְהֶעֱלָה אֶת נֵרֹתֶיהָ וְהֵאִיר עַל עֵבֶר פָּנֶיהָ״ (שמות כה לז), אֲבָל אִם אוּלַי תֹּאבַד אוֹ תִּשָּׁבֵר יַדְלִיקוּ בִּלְתִּי מְנוֹרָה, וְאֵין הַמְּנוֹרָה מְעַכֵּב הַהַדְלָקָה, כִּי הַמִּצְוָה לְהַעֲלוֹת נֵר תָּמִיד לְעוֹלָם. וְאַחַר כֵּן הוֹסִיף וְצִוָּה מִיָּד וּלְדוֹרוֹת: ״צַו אֶת בְּנֵי יִשְׂרָאֵל וְיִקְחוּ אֵלֶיךָ שֶׁמֶן זַיִת זָךְ״ (ויקרא כד ב), וְאָמַר: ״עַל הַמְּנוֹרָה הַטְּהוֹרָה יַעֲרֹךְ אֶת הַנֵּרוֹת״, שֶׁלֹּא יַעֲרֹךְ אֶלָּא בַּמְּנוֹרָה הַטְּהוֹרָה. וּבְכָאן, כַּאֲשֶׁר הִשְׁלִים לְהַזְכִּיר הֲקָמַת הַמִּשְׁכָּן, הִשְׁלִים עוֹד כָּל דִּינֵי הַנֵּרוֹת, וְצִוָּה שֶׁיִּהְיוּ שִׁבְעַת הַנֵּרוֹת כֻּלָּן דּוֹלְקוֹת לְדוֹרוֹת אֶל מוּל פְּנֵי הַמְּנוֹרָה, כַּאֲשֶׁר הִזְכִּיר בְּמַעֲשֵׂה הַמְּנוֹרָה: ״וְהֶעֱלָה אֶת נֵרֹתֶיהָ וְהֵאִיר עַל עֵבֶר פָּנֶיהָ״, לֹא בִּלְתִּי מְנוֹרָה, וְלֹא בִּלְתִּי שֶׁיָּאִירוּ כֻּלָּם אֶל עֵבֶר פָּנֶיהָ. וְלֹא הִזְכִּיר בַּפָּרָשָׁה הַזֹּאת ״בְּאֹהֶל מוֹעֵד״ לְלַמֵּד שֶׁיִּהְיֶה גַּם כֵּן בַּמִּקְדָּשׁ, אוּלַי יַחְשֹׁב כִּי בַּעֲבוּר שֶׁאֵין חַלּוֹנוֹת בְּאֹהֶל מוֹעֵד יִצְטָרֵךְ לָאוֹרָה הַזֹּאת, אֲבָל בַּמִּקְדָּשׁ שֶׁיִּהְיוּ שָׁם ״חַלּוֹנֵי שְׁקוּפִים״ (מלכים א ו ד), לֹא יִצְטָרֵךְ כֵּן, לְפִיכָךְ לֹא הִזְכִּיר בְּכָאן ״בְּאֹהֶל מוֹעֵד״:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "WHEN THOU LIGHTEST THE LAMPS. “Why does the section dealing with the candelabrum follow [the section which tells of] the dedication-offerings of the princes? The reason is that when Aaron saw the dedication-offerings of the princes, he became disheartened because neither he nor his tribe participated with them in the dedication; whereupon the Holy One, blessed be He, said to him: ‘By thy life! Thy contribution is [of] greater [significance] than theirs, for thou wilt kindle and trim the lamps every morning and evening.’” This is Rashi’s language, from a Midrash Agadah.<br>But it is not clear to me why G-d consoled Aaron [by reminding him of his function] in lighting the lamps, rather than consoling him with the burning of the incense every morning and evening, which is [the specific function of his] with which Scripture praised him, as it is said, <i>they shall put incense before Thee</i>. Or [G-d could have reminded him of] all the offerings [performed only by his descendants], and the meal-offering of baked cakes [which is brought daily by the High Priest personally], and the Service on the Day of Atonement which is only valid if done by him [i.e., Aaron and subsequent High Priests], and [by the fact that it is] he who enters into the innermost part of the Sanctuary, and he is <i>the holy one of the Eternal</i>, standing in His Temple <i>to minister unto Him, and to bless in His Name</i>, and his entire tribe minister to our G-d! Moreover, what reason was there for Aaron’s uneasiness of mind [upon seeing the offerings of the princes]? Was not his [dedication-] offering greater than that of the [other] princes, for he offered up during those days — all the [seven] days of the initiation [of the priests] — many offerings? And if you reply that [he was disheartened because] his offerings were obligatory and he had been commanded to bring them, and therefore he was dispirited because he did not bring a <i>voluntary</i> offering for the dedication of the altar as they did — [this cannot be so] because the lighting of the lamps with which He consoled Aaron was also a duty which he had been commanded! [Therefore what consolation did Aaron derive for not sharing in the <i>voluntary</i> offerings by being given a commandment which was obligatory?]<br>But the intention of this homiletic text is to derive an allusion from this section [of the Torah] to the Chanukah (“Dedication”) of lights which occurred in the period of the Second Temple through Aaron and his sons, namely [Matithyahu] the Hasmonean, who was High Priest, and his sons. And I have found this explanation in the following text of Megillath Setharim of Rabbeinu Nissim, who mentions this tradition, saying: “I have seen in the Midrash: When [the princes of] the twelve tribes brought the dedication-offerings and the tribe of Levi did not etc., the Holy One, blessed be He, said to Moses, <i>Speak unto Aaron, and say unto him: When thou lightest the lamps</i>. There is another Dedication in which there will be lighting of the lamps, when I will perform through your sons miracles and salvation for Israel, and a Dedication which will be called by their name, namely, ‘the Chanukah of the sons of the Hasmonean.’ Therefore He put this section [dealing with the lighting of the lamps] next to the section concerning the dedication of the altar.” Thus far is his [Rabbeinu Nissim’s] language.<br>And I have further seen in Yelamdeinu and also in the Midrash Rabbah [the following text]: “The Holy One, blessed be He, said to Moses: Go and tell Aaron — ‘Fear not! You are designated for something of greater importance than this. The offerings are brought only as long as the Sancutary is in existence, but the lamps will <i>give light in front of the candelabrum</i> forever; and all the blessings that I have given you with which to bless My children will never come to an end.’” Now it is an obvious fact that when the Sanctuary is not in existence and the offerings are not brought because of its destruction, the lighting of the lamps [of the candelabrum in the Sanctuary] also ceases [so what does the Midrash mean in saying that G-d promised Aaron that the lighting of the lamps would never stop]! Therefore [we must say] that the Sages of the Midrash were alluding to the lights of the Dedication of the Hasmoneans, which applies [on the festival of Chanukah] even after the destruction of the Sanctuary, in our exile. Similarly the priestly blessing which is also juxtaposed to the dedication-offerings of the princes applies forever. Thus the Rabbis interpreted the proximity to the chapter of the dedication-offerings of the princes of both [the section] before and after it, in honor of Aaron who was not included with the princes [in those dedication-offerings].<br>Rabbi Abraham ibn Ezra explains that this section was placed next to [the verse above, stating, <i>And when Moses went into the Tent of Meeting that He might speak with him …</i>], in order “to inform us that the Divine communication [to Moses] would come at night as well, for there [in the Tent of Meeting] the lamp would be burning and would not become extinguished.” But this is not so according to the opinion of our Rabbis, who say: “Did He not speak to him [Moses] only in the daytime?” And if Rabbi Abraham ibn Ezra would have understood the difference between the prophecy [experienced by] Moses and that of the other prophets, he would not have thought so [i.e., that the Divine communication also came to Moses at night]; as Scripture states, <i>If there be a prophet among you, I the Eternal do make Myself known unto him in a vision, I do speak with him in a dream. My servant Moses is not so</i>, for his prophecy was not through a dream, since dreams take place when it is actually night. But the order of arrangement of these sections [of the Torah] is as I have explained, for Scripture’s purpose in this book is to complete the laws of the offerings and all that must be done in the Tent of Meeting. Now He had said originally, <i>And thou shalt command the children of Israel, that they bring unto thee pure olive oil beaten for the light, to cause a lamp to burn continually</i>, but He did not mention the candelabrum there, and therefore [one might have thought] that it indicates that they [only] have to kindle [the lamps] in the candelabrum when it is available, just as He said in [the section concerning] the making thereof, <i>and he shall light the lamps thereof, to give light over against it</i>. But if it were perchance lost or broken [we might have thought that] they should light the lamps without the candelabrum, and that the candelabrum is not essential for the lighting, since the commandment is <i>to cause a lamp to burn continually</i> for all time. Therefore He commanded again afterwards, [so that it would be applicable] at once and for all generations, <i>Command the children of Israel, that they bring unto thee pure olive oil</i>, stating, <i>He</i> [Aaron] <i>shall set in order the lamps upon the pure candelabrum</i>, meaning that he may only set the lamps in order <i>upon the pure candelabrum</i>. And since He completed here the account of the erection of the Tabernacle, He also finished all the laws of the lamps, and commanded that the seven lamps should always be burning for all generations <i>in front of the candelabrum</i>, just as He had mentioned at the making of the candelabrum, <i>and he shall light the lamps thereof, to give light over against it</i> — but not without the candelabrum, and not unless all the lamps <i>give light over against it</i>. He did not mention the Tent of Meeting in this section, in order to instruct [us] that this [law] applies also in the Sanctuary [at Jerusalem], for one might have thought that because there were no windows in the Tent of Meeting it was necessary to have this light, whereas in the Sanctuary [at Jerusalem] where there were <i>windows broad within, and narrow without</i> [such a light] would not be necessary, therefore He did not mention here the Tent of Meeting."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Numbers 8:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Numbers_8%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וידבר ה' אל משה בהעלותך את הנרות עד ויהי העם כמתאוננים. ויש במצוות ובספורים האלה שאלות לשאול:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Numbers 8:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Numbers_8%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>דבר אל אהרן.</b> כי הוא חייב במצות הדלקת הנר:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Numbers 8:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers_8%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>דַּבֵּר וְגוֹ׳ וְאָמַרְתָּ.</b> צָרִיךְ לָדַעַת לָמָּה כָּפַל לוֹמַר <b>דַּבֵּר וְאָמַרְתָּ</b>, גַּם בְּמִלּוֹת שׁוֹנוֹת. וְיִתְבָּאֵר עַל פִּי דִּבְרֵיהֶם זִכְרוֹנָם לִבְרָכָה (תנחומא, במדבר פרק טו) וְזֶה לְשׁוֹנָם: לָמָּה נִסְמְכָה פָּרָשַׁת מְנוֹרָה לְפָרָשַׁת נְשִׂיאִים? לְפִי שֶׁרָאָה אַהֲרֹן חֲנֻכַּת נְשִׂיאִים חָלְשָׁה דַּעְתּוֹ שֶׁלֹּא הָיָה עִמָּהֶם בַּחֲנֻכָּה לֹא הוּא וְלֹא שִׁבְטוֹ. אָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא: ״חַיֶּיךָ שֶׁלְּךָ גְּדוֹלָה מִשֶּׁלָּהֶם, שֶׁאַתָּה מַדְלִיק וּמֵטִיב אֶת הַנֵּרוֹת עֶרֶב וָבֹקֶר״ וְכוּ׳, עַד כָּאן. הִנֵּה דִּבְרֵיהֶם זִכְרוֹנָם לִבְרָכָה צְרִיכִין בֵּאוּר, מַה נֶחָמָה זוֹ עוֹשָׂה לַחֲלִישׁוּת דַּעְתּוֹ שֶׁל אַהֲרֹן עַל חֲנֻכַּת הַנְּשִׂיאִים שֶׁלֹּא הָיָה בַּכְּלָל, הֲלֹא אֵין מַעֲשֵׂה הַמְּנוֹרָה מַקְבִּיל לַחֲנֻכָּה? גַּם לָמָּה לֹא הִנִּיחַ דַּעְתּוֹ בְּכָל הַקָּרְבָּנוֹת שֶׁהוּא מַקְרִיב, תְּמִידִין, וּמוּסָפִין, וְהַקְּטֹרֶת, גַּם בְּהַקְרָבַת הַחֲנֻכָּה עַצְמָהּ שֶׁל כָּל הַנְּשִׂיאִים הֲרֵי הוּא הַמַּקְרִיב, וְלָמָּה לֹא רִצָּהוּ אֶלָּא בַּמְּנוֹרָה?"
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> דבר…ואמרת. speak…and say!</b> We need to understand why the Torah wrote both \"speak\" and \"say!\" Also, why did the Torah choose two different expressions when referring to how Moses was to communicate with Aaron? <i>Midrash Tanchuma</i> 8 and others on our verse query the reason why the instructions about lighting the candlestick are written here instead of where the construction of the candlesticks is described. The <i>Midrash</i> answers that when Aaron observed that the princes of all 12 tribes had offered inaugural offerings for the altar, all except the tribe of Levi, he became despondent over the fact that neither he nor his tribe had been allowed to participate in this inauguration. Thereupon G'd assured him that his share in the inauguration would be greater than that of the princes who had just concluded bringing their respective offerings. G'd told him that he, Aaron, would light the candlestick in the Sanctuary on a daily basis and would prepare the oil and wicks both mornings and evenings. Thus far the words of the <i>Midrash.</i> These words themselves beg for an explanation. In what way did G'd console Aaron about not having participated in the inaugration of the altar when He told him he could perform duties relating to the candlestick? How is the candlestick and its function related to the altar and its function? Besides, why didn't G'd put Aaron's mind at rest by referring to all the public offerings he would offer on the altar on an ongoing basis as opposed to the princes who performed a one-time inaugural offering? He could offer the daily תמידים, the additional offerings on the festivals, as well as the twice daily portion of incense which would be offered on the golden altar inside the Sanctuary. He even performed the rites when the bulls of the princes were placed on the altar and their blood sprinkled thereon. So why did G'd choose the matter of the candlestick as the vehicle which would appease Aaron?"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Beha'alotcha, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Beha%27alotcha%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "לא כן עבדי משה בכל ביתי נאמן הוא (במדבר יב, ז), נראה לי בס\"ד בצדיקים כתוב (ירמיה ז, ד) \"היכל ה' המה\", שהם משכן לאור שכינתו יתברך, וכתבתי במקום אחר דאין אור שכינתו יתברך שורה בכל האיברים כי אם רק בשתים שהם מוח ולב, ופרשתי הטעם כי על כל איברי האדם שורה כח השינה שהיא מן דרגא דמותא, מה שאין כן במוח ולב, כי לכן תמצא הישן חולם חלום והוא כאילו ער ממש, ומראה החלום הוא במוח, וכן הלב הוא ער גם בעת שינה וכמו שכתוב (שיר השירים ה, ב): \"אני ישנה ולבי ער\", והטעם כי מוח הוא מסוד חכמה, והלב מסוד בינה וכמו שכתוב בפתיחת אליהו זכור לטוב \"חכמה מוחא בינה לבא\". וידוע דחכמה ובינה כחדא נפקין וכחדא שריין, וכן הלב והמוח כחדא נפקין וכחדא שריין, וכשהמוח פועל פעולתו במחשבה -- הלב פועל בכונה, כי המחשבה במוח והכונה בלב כנודע. ולכן המוח והלב הם לבדם נקראים היכל ה'. ואמרתי רמז נכון על זה מוח לב עם האותיות עולה צ\"א מנין יחוד שם הוי\"ה ושם אדנ\"י הנעשה ע\"י קדושתם וטהרתם, והמה כמנין היכל עם הנקודות שהם ציר\"י ופתח. ומאחר שאין שינה שולטת בהם אצל הצדיקים כמו ששולטת בשאר איברים, לכך נבחרו להיות משכן לאור שכינתו יתברך. ועל כן כל מה שהאדם עושה קדושה וטהרה במוח ולב -- כן ישיג השגה ברוח הקודש שתשרה עליו ביותר."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Beha'alotcha, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Beha%27alotcha%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"הצאן ובקר ישחט להם ומצא להם, אם את כל דגי הים יאסף להם ומצא להם\" (במדבר יא, כב). יש להבין: וכי חס ושלום מסתפק הוא ביכלתו יתברך? חלילה שאמר כן!"
+        }
+      }
+    }
+  ],
+  "shlach": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Numbers 13:4:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers_13%3A4%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>לְמַטֵּה רְאוּבֵן וְגוֹ'</b> מָנָה הַכָּתוּב הַשְּׁבָטִים לֹא לְדִגְלֵיהֶם וְלֹא לְצִבְאוֹתָם וְלֹא כְּתוֹלְדוֹתָם, וְנִרְאֶה שֶׁרָאָה לִמְנוֹתָם הֵנָּה לְפִי מַעֲלַת הַשְּׁלוּחִים, כִּי הָיוּ רָאשִׁים וּנְשִׂיאִים בָּעָם כַּאֲשֶׁר סִפֵּר, וְאֵין מַעֲלָתָם שָׁוָה, אֲבָל יֵשׁ בָּהֶם גָּדוֹל מֵחֲבֵרוֹ בְּחָכְמָה וּבְכָבוֹד, וְהִקְדִּים הַנִּכְבָּד הַקּוֹדֵם בְּמַעֲלָה, כִּי מִמַּעֲלַת עַצְמָם מְנָאָם לֹא לְמַעֲלַת הַשֵּׁבֶט. וְכֵן בַּנְּשִׂיאִים הַחוֹלְקִים לָהֶם אֶת אֶרֶץ כְּנַעַן (להלן לד יז-כט) הִזְכִּירָם כְּפִי הַמַּעֲלָה לֹא לְתוֹלְדוֹתָם:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "OF THE TRIBE OF REUBEN etc. The verse [here] lists the tribes neither according to [the pattern of encampment of] their standards, nor according to the order of birth [of the ancestors of each tribe]. It appears that Scripture saw fit to mention them here according to the importance of the delegates [on the mission], for they <i>were heads</i> and princes of the people, as is related, but they were not all of equal standing, some of them being greater than the others in wisdom and honor; therefore Scripture mentioned first those who were most honored, who were first in status, since it named them according to their personal standing, not that of their tribe. Similarly in [citing the names of] the princes who were to divide the Land up amongst the people, He mentioned them according to their personal standing, not according to the order of birth [of the tribal ancestors]."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Numbers 13:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Numbers_13%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וידבר ה' אל משה לאמר שלח לך אנשים עד ויאמר ה' אל משה עד אנה ינאצוני ויש לשאול בכאן שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Numbers 13:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Numbers_13%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>שלח לך.</b> כתוב שהשם אמר לישראל עלה רש והם אמרו נשלחה אנשים אז אמר השם שלח לך אנשים:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Numbers 13:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers_13%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיְדַבֵּר וְגוֹ׳ לֵאמֹר.</b> צָרִיךְ לָדַעַת לָמָּה אָמַר <b>לֵאמֹר</b> כֵּיוָן שֶׁהַדִּבּוּר אֵינוֹ אֶלָּא אֶל מֹשֶׁה. וְאוּלַי שֶׁבָּא לְהַרְשׁוֹתוֹ לוֹמַר שֶׁהַדְּבָרִים נֶאֶמְרוּ לוֹ מִפִּי הַשְּׁכִינָה, שֶׁזּוּלַת זֶה הֲרֵי הוּא בְּבַל תֹּאמַר (יומא ד.). גַּם שֶׁלֹּא יַחְשְׁדוּהוּ יִשְׂרָאֵל כִּי מֹשֶׁה חָפֵץ בַּדָּבָר וְיֹאמְרוּ כִּי דַּעְתּוֹ כְּדַעְתָּם, לָזֶה יְצַוֶּה שֶׁיֹּאמַר לָהֶם כִּי כֵּן צִוָּה לוֹ הַמֶּלֶךְ. גַּם כְּדֵי שֶׁיִּשְׁמְעוּ לוֹ לִשְׁלֹחַ כְּסֵדֶר הַנִּדְבָּר אֵלָיו מֵה׳, וְלֹא יְעַכְּבוּ עַל יָדוֹ כְּשֶׁיֵּדְעוּ כִּי דְּבַר מֶלֶךְ הוּא. גַּם לְפִי דִּבְרֵי רַזַ״ל שֶׁפֵּרְשׁוּ תֵּבַת ״לְךָ״ – לְדַעְתְּךָ, שֶׁאֵין ה׳ מְצַוֶּה עַל הַדָּבָר, חָפֵץ ה׳ שֶׁיֹּאמַר לְיִשְׂרָאֵל הַדְּבָרִים כְּמוֹת שֶׁהֵם מִפִּי עֶלְיוֹן, אוּלַי יַרְגִּישׁוּ כִּי לֹא טוֹב עֲשׂוֹת וְיִבְטְחוּ בַּה׳ וְיַאֲמִינוּ בּוֹ."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> וידבר ה׳..אל משה לאמור, G'd spoke to Moses to say:</b> Why was the word לאמור needed here, seeing the instructions were given only to Moses? Perhaps the Torah wrote לאמור to indicate that Moses had permission to tell the people that he had received the instructions to despatch spies from G'd. [The author is always at pains to prove that Moses had no right to relay anything G'd had told him unless especially told to do so; he bases himself on <i>Yuma</i> 4. Ed.] The Torah may also have wanted to prevent the impression being created that Moses initiated the idea of sending out spies and that he was of the same mind as the people in this respect. By telling the people that he had been commanded to select the spies he had made it plain that he would not have done so unless G'd had commanded him. The word לאמור was especially necessary in view of our sages' interpretation of the word לך meaning לדעתך, (verse 2) \"in accordance with your understanding but not because you have to.\" In other words, G'd gave permission for the spies to go but He certainly did not command the expedition. It may have been hoped that when Moses told the people how he had been told by G'd to send the spies that they would reconsider and understand that their request to send spies revealed a lack of faith in G'd."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Sh'lach, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Sh%27lach%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ואתם אל תיראו את עם הארץ כי לחמנו הם סר צלם מעליהם וה' אתנו אל תיראום\" (במדבר יד, ט), נראה לי בס\"ד דידוע אומות העולם תגבורתם היא מכוח נצוצי הקדושה המעורבים בקליפה שלהם, כי הניצוצי הקדושה הם חיותם וכוחם ולכן צוה השם יתברך להכרית הכנענים, כמו שכתוב \"אבד תאבדון וכו'\" (דברים יב, ב) ו\"לא תחיה כל נשמה\" (דברים כ, טז), מפני שהיה בקליפה שלהם ניצוצי קדושה רבים ועצומים ואם היו ישראל מטיבין עמהם ומקיימים אותם בעולם לא היו יכולים לברר ניצוצי קדושה ההם ואדרבא היתה הקליפה מתחזקת יותר, אך ע\"י שהיו ישראל מאבדים למטה ומכריתים אותם לקיים מצות השם יתברך בזה היו יכולים לדוש ולאבד גם את הקליפה ולהוציא בלעה מפיה."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Sh'lach, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Sh%27lach%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "והיה באכלכם מלחם הארץ, תרימו תרומה לה' (במדבר טו, יט). נראה לי, בסיעתא דשמיא: הנה נודע שראוי לאדם לכון נפשו באכילתו לשם שמים, לברר ניצוצי-קדושה המערבים במאכל ההוא: וכמו שכתוב (משלי יג, כה):\"צדיק אכל לשבע נפשו\" ,והינו ברור ניצוצי-קדושה הוא שובע נפשו, ולא תהיה כונתו לתענוג גופו.ואם האדם יזכה לפשט מעליו כונה של תענוג הגוף, וישים כל כונתו בעבור שבע נפשו, שהוא הברור של ניצוצי-קדושה, בזה יהיה לו כוח גדול לברר ברור גדול מן המאכל, על חד עשר, מאם תהיה כונתו מערבת בשתיהם - בשבע נפשו ושבע חמרו. וכל מה שתהיה האכילה ערבה וחשובה יותר, אז תגדל תפארת הצדיק בה,אם יהיה כובש חמרו לדחות מעליו כונה של תאות גופו, כי אם רק ישים בלבו כונת שבע נפשו. והנה נודע כי לחם ארץ -ישראל הוא ערב לגוף עד מאד, עד שהיו אוכלים אותו בלי לפתן: וכמו שכתב רבנו מהר\"ם אלשיך ז\"ל על פסוק (דברים ח, ט): \"ארץ אשר לא במסכנת תאכל בה לחם\": ולכן צריך להם תגברת גדולה באכלם לחם ארץ ישראל הערב מאד, שיהיו משימים כל תאותם בשביל ברור ניצוצי-קדשה. וזה שאמר: \"והיה באכלכם מלחם הארץ\", שהוא ערב מאד לגוף - לא תהיה כונתכם לתאות הגוף, אלא בשביל ברור ניצוצי-קדושה, ולזה אמר \"תרימו תרומה לה'\", כלומר: כל כונתכם תהיה כדי לברר ניצוצי-קדושה מן האכילה, לרומם אותם ולהעלותם עד ה' מקור הקדושה."
+        }
+      }
+    }
+  ],
+  "korach": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Numbers 16:4:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers_16%3A4%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיִּפֹּל עַל פָּנָיו</b> – וְלֹא ״וַיִּפְּלוּ״, כִּי אַהֲרֹן בְּמוּסָרוֹ וּבִקְדֻשָּׁתוֹ לֹא עָנָה דָּבָר בְּכָל הַמַּחְלֹקֶת הַזּוֹ, וַיְהִי כְּמַחֲרִישׁ וּכְמוֹדֶה שֶׁמַּעֲלַת קֹרַח גְּדוֹלָה מִמַּעֲלָתוֹ, אֲבָל הוּא עוֹשֶׂה כִּדְבַר מֹשֶׁה וּמְקַיֵּם גְּזֵרַת מֶלֶךְ:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND WHEN MOSES HEARD IT, HE FELL UPON HIS FACE. It does not say “and <i>they</i> fell [upon their faces],” for Aaron in his modesty and holiness did not utter a word throughout this whole controversy, <i>but he was as one that held his peace</i>, and who admits that Korach’s status was greater than his own, and he only acted according to Moses’ behest, fulfilling the king’s decree."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Numbers 16:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Numbers_16%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "ויקח קרח עד וילונו כל עדת בני ישראל. וראוי לשאול בפסוקים האלו שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Numbers 16:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Numbers_16%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>ויקח קרח.</b> זה הדבר היה במדבר סיני כאשר נתחלפו הבכורים ונבדלו הלוים כי חשבו ישראל שמשה אדונינו עשה מדעתו לתת גדולה לאחיו גם לבני קהת שהם קרובים אליו ולכל בני לוי שהם ממשפחתו והלוים קשרו עליו בעבור היותם נתונים לאהרן ולבניו וקשר דתן ואבירם בעבור שהסיר הבכורה מראובן אביהם ונתנה ליוסף אולי חשדוהו בעבור יהושע משרתו גם קרח בכור היה כי כן כתוב. ודגל ראובן חונה בנגב וקרח בנגב המשכן כי הוא מבני קהת ואלה נשיאי העדה היו בכורים והם היו מקריבים את העולות על כן לקחו מחתות והראיה על זה הפירוש מופת המטה שראו כל ישראל כי השם בחר שבט לוי תחת הבכורים על כן כתוב ותכל תלונתם כי התלונה על זה היתה. גם אמר משה כי לא מלבי בעבור שחשדוהו כי מלבו עשה ועוד לא ה' שלחני בשליחות הזה כי כבר האמינו בו כל ישראל ועוד ראיה גמורה כי כל העדה כלם קדושים וזה רמז לבכורים שהם קדושים כי כן כתוב קדש לי כל בכור והם היו הכהנים הנגשים אל ה' והם עיקר כל העדה:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Numbers 16:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers_16%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיִּקַּח קֹרַח וְגוֹ׳.</b> צָרִיךְ לָדַעַת אָמְרוֹ <b>וַיִּקַּח</b>, וְרַזַ״ל אָמְרוּ (במדבר רבה פי״ח) לָקַח עַצְמוֹ לְצַד אֶחָד, וּלְדֶרֶךְ זֶה חָסֵר ״עַצְמוֹ״, כִּי זִכְרוֹן קֹרַח הוּא לוֹמַר מִי הוּא הַחוֹלֵק וְחָסֵר הַנֶּחְלָק, וְאִם כַּוָּנָתוֹ לוֹמַר כְּדִבְרֵי אוּנְקְלוֹס ״וְאִתְפְּלִיג״, אֵין שִׁעוּר תֵּבַת ״וְאִתְפְּלִיג״ כְּשִׁעוּר תֵּבַת ״וַיִּקַּח״, אֶלָּא שֶׁהַתַּרְגּוּם מְפָרֵשׁ הַמְּכֻוָּן. וַהֲגַם שֶׁדִּבְרֵיהֶם אֱמֶת עוֹד יֵשׁ לֶאֱלוֹהַּ מִלִּין לְדַיֵּק תֵּבַת ״וַיִּקַּח״ עַל נָכוֹן. ב׳ יֵשׁ לְהָעִיר עַל דְּבַר אֱמֶת לָמָּה יַזְכִּיר ה׳ זִכְרוֹן הַצַּדִּיקִים יִצְהָר קְהָת לֵוִי בְּמַעֲשֶׂה בִּלְתִּי הָגוּן כָּזֶה וּמַה צֹרֶךְ יֵשׁ בַּדָּבָר, וְרַזַ״ל אָמְרוּ (שם) שֶׁהִתְפַּלֵּל יַעֲקֹב עַל עַצְמוֹ שֶׁלֹּא יִזָּכֵר בְּמַעֲשֶׂה זֶה, מַשְׁמַע שֶׁצָּרִיךְ הָיָה לִזָּכֵר אֶלָּא שֶׁהִתְפַּלֵּל, וַאֲנִי מִתְפַּלֵּא גַּם עַל אוֹתָם שֶׁהִזְכִּיר. ג׳ יֵשׁ לָדַעַת כַּוָּנַת הַכָּתוּב בְּמַאֲמַר <b>וְדָתָן וַאֲבִירָם</b> מַה כַּוָּנַת הַכָּתוּב בְּזִכְרוֹנָם מַה מַעֲשֵׂיהֶם, אִם לוֹמַר שֶׁגַּם הֵם חָלְקוּ עַצְמָן, הָיָה לוֹ לְכָלְלָן בַּלְּקִיחָה וְיֹאמַר ״וַיִּקְחוּ קֹרַח וְגוֹ׳ וְדָתָן וַאֲבִירָם״, וְאִם כַּוָּנָתוֹ לוֹמַר שֶׁקֹּרַח לָקַח אוֹתָם הָיָה לוֹ לוֹמַר ״וַיִּקַּח קֹרַח וְגוֹ׳ דָּתָן וַאֲבִירָם״ וְגוֹ׳. ד׳ אָמְרוֹ <b>וַיָּקוּמוּ</b> לִפְנֵי מֹשֶׁה מַה יַגִּיד הַכָּתוּב בְּקִימָה זוֹ, אִם לוֹמַר שֶׁבָּאוּ לַחְלֹק, אַחֲרֵי כֵן הוּא אוֹמֵר ״וַיִּקָּהֲלוּ וְגוֹ׳ וַיֹּאמְרוּ״ וְגוֹ׳, וְאִם לוֹמַר שֶׁעָמְדוּ בְּקוֹמָה זְקוּפָה לְפָנָיו, הָיָה לוֹ לוֹמַר ״וַיָּקוּמוּ״ אַחַר ״וַיִּקָּהֲלוּ״ עַל זֶה הַדֶּרֶךְ ״וַיִּקָּהֲלוּ וְגוֹ׳ וַיָּקוּמוּ וְגוֹ׳ וַיֹּאמְרוּ״ וְגוֹ׳, וְלָמָּה הִפְסִיק בֵּין ״וַיָּקוּמוּ״ לְ״וַיִּקָּהֲלוּ״ בְּמַאֲמַר ״וַאֲנָשִׁים מִבְּנֵי יִשְׂרָאֵל״ וְגוֹ׳?"
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> ויקח קרח, Korach took, etc.</b> What did the Torah mean when it wrote ויקח, \"he took,\" without telling us what it was that Korach took? Our sages in <i>Bamidbar Rabbah</i> 18 say that he took himself to one side. This implies that he diminished himself thereby. [I have not found this quote in that chapter of the <i>Midrash Rabbah</i> Ed.] When we think of Korach, we automatically think of someone who separated himself from the main body and lost out thereby. If the <i>Midrash</i> meant the same as Onkelos who renders the word as meaning that Korach seceded or differed, this is not accurate, philologically speaking. Clearly, Onkelos did not translate the word but explained its intent. Whereas both the <i>Midrash</i> and Onkelos are correct, there is yet a way to explain the word both as philologically appropriate and as reflecting an acceptable meaning. Furthermore, why did G'd list such great men as Yitzhar, Kehat and Levi, thereby associating them with Korach, when there was no need for this? This is especially puzzling since our sages say in <i>Bamidbar Rabbah</i> 18,5 that Jacob prayed on his deathbed that his name not be associated with that of Korach? This proves that under ordinary circumstances his name should have been associated with Korach and that he was spared this only on account of his prayer. Personally, I am amazed at the list of outstanding ancestors of Korach whom the Torah did list. Thirdly, why did the Torah write ודתן ואבירם, in the same breath? What had they done to be lumped together with Korach? If the Torah meant to tell us that they too quarrelled, the Torah should have mentioned their names beside that of Korach, thus: ויקחו, \"<b>they</b> took!\" On the other hand, if the Torah meant that Korach took these men to join him in his quarrel with Moses, then their names should not have been preceded by the conjunctive letter ו. Fourthly, what did the Torah mean with the words \"they rose up in the face of Moses and Aaron?\" If it means that these people came to quarrel, the Torah has stated this already when it wrote ויקהלו על משה ואהרן, \"they assembled themselves together against Moses and Aaron?\" If the words merely mean that Datan and Aviram assumed an upright posture vis-a-vis Moses and Aaron, why did the Torah write the two verbs ויקהלו and ויקמו in separate verses and separate them from the other 250 men?"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Korach, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Korach%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ויוצא פרח ויצץ ציץ ויגמול שקדים (במדבר יז, כג), הנה נודע דשלושה נסים היו נראים על המטה: קצתו היה יוצא פרח וקצתו יציץ ציץ וקצתו יגמול שקדים, וצריך לדעת למה נראו בו שלושה נסים דדי באחד שיהיה כולו יגמול שקדים, ונראה לי בס\"ד דידוע שלשה קליפות יש בסטרא אחרא שהם רע גמור, והם רוח סערה וענן גדול ואש מתלקחת שראה יחזקאל הנביא, עליו השלום (יחזקאל א, ד), וצריכין ישראל להתפרד מהם כדי שיהיו דבקים בקדושתו יתברך, ולכן מקיימים שלושה מצות בילד הנולד ביום השמיני ללידתו שהם מילה ופריעה וטופי דמא כדי להפרידו מאחיזת שלשה קליפות הנזכרות ועיין על זה בעת חיים שער קליפת נוגה פרק ב' וג' יעוין שם, ולכן תועלת הקרבנות היא גדולה מאד לישראל שע\"י הקרבנות נדחין השלשה קליפות הנזכרות, ולכן שלימות העבודה צריכה להיות בשלושה, שהם כהנים בעבודתם ולוים בדוכנם וישראל במעמדם, וכן המינים של הקרבנות הם שלשה שהם פרים ואלים כבשים, וכן התמיד והקרב עמו הם שלשה, בשר בעלי חיים וסולת למנחה ויין לנסח רביעית ההין, ולכן אמרו רבותינו ז\"ל (תו\"כ ויקרא ג, א): הקרבנות עושין שלום בין ישראל לאביהם שבשמים, כי ע\"י הקרבנות נדחין הקליפות הנזכרות וממילא יהיה דבקות לישראל בהקב\"ה, ולכן קרח שדבק במחלוקת דבק בשלשה קליפות אלו, ובזה פירשתי מאמר רבותינו ז\"ל (סנהדרין קט:): \"ויקח קרח\" לקח מקח רע לעצמו, והיינו \"רע\" ראשי תבות \"רוח סערה ענן גדול\", ויש לכל תיבה כולל אחד בו רמוז השלישי שהוא אש מתלקחת דראשו אל\"ף וכיון דנדבק בשלשה קליפות הנזכרות נחלק על הכהונה שהיא עבודת הקרבנות שבהם נדחין שלשה קליפות הנזכרות כמו שאמרנו, ולכך כשבא עתה לעשות אות ומופת על הכהונה עשה לה אותות נסים בשלשה כנגד שלשה מדרגות שיש בעבודה שבהם מתבטלים שלשה קליפות הנזכרות."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Korach, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Korach%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ויוצא פרח ויצץ ציץ ויגמול שקדים\" (במדבר יז, כג) הנה נודע מפשט המקרא, כי באותו מטה היה חלק אחד ממנו יש בו פרחים, וחלק אחד ממנו נראה בו ציץ, ובחלק אחד ממנו נראה בו שקדים גמורים. והטעם שהיה בו שלוש חלוקות אלו נראה לי, בסיעתא דשמיא, לרמוז על קדושת כהונה של אהרן וזרעו, שנוהגת בשלושה מקומות שהם זה למעלה מזה בהדרגות, והם:"
+        }
+      }
+    }
+  ],
+  "chukat": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Numbers 19:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers_19%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>זֹאת חֻקַּת הַתּוֹרָה</b> – לְפִי שֶׁהַשָּׂטָן וְאֻמּוֹת הָעוֹלָם מוֹנִין אֶת יִשְׂרָאֵל לוֹמַר: ״מָה הַמִּצְוָה הַזֹּאת?״ לְפִיכָךְ כָּתַב בָּהּ ״חֻקָּה״, גְּזֵרָה הִיא מִלְּפָנַי וְאֵין לְךָ רְשׁוּת לְהַרְהֵר אַחֲרֶיהָ, לְשׁוֹן רַשִׁ״י (רש״י על במדבר י״ט:ב׳) מִדִּבְרֵי רַבּוֹתֵינוּ (יומא סז). וּכְבָר כָּתַבְתִּי בְּעִנְיַן שָׂעִיר הַמִּשְׁתַּלֵּחַ (ויקרא טז ח) מַה טַעַם לָאֻמּוֹת שֶׁיִּהְיוּ מוֹנִין אוֹתָנוּ בָּזֹאת יוֹתֵר מִשְּׁאָר הַקָּרְבָּנוֹת שֶׁיְּכַפְּרוּ, וְיֵשׁ מֵהֶם שֶׁיְּטַהֲרוּ כְּקָרְבָּנוֹת הַזָּב וְהַיּוֹלֶדֶת, כִּי מִפְּנֵי הֱיוֹתָהּ נַעֲשֵׂית בַּחוּץ יֵרָאֶה לָהֶם שֶׁהִיא נִזְבַּחַת לַשְּׂעִירִים עַל פְּנֵי הַשָּׂדֶה. וְהָאֱמֶת שֶׁהִיא לְהַעֲבִיר רוּחַ טֻמְאָה וּשְׂרֵפָתָהּ כְּרֵיחַ נִיחוֹחַ בַּחוּץ. וְטַעַם טֻמְאַת הַמֵּת בְּעֶטְיוֹ שֶׁל נָחָשׁ, כִּי הַנִּפְטָרִים בִּנְשִׁיקָה לֹא יְטַמְּאוּ מִן הַדִּין, וְהוּא שֶׁאָמְרוּ: ״צַדִּיקִים אֵינָן מְטַמְּאִין״. וּלְכָךְ אָמַר הַכָּתוּב ״זֹאת חֻקַּת הַתּוֹרָה״, כְּלוֹמַר הַנֶּחְקֶקֶת מִן הַתּוֹרָה וְהִיא תּוֹרָה שֶׁבְּעַל פֶּה. עַל כֵּן הִיא פָּרָה וְהִיא אֲדֻמָּה מִמִּדַּת הַדִּין, וְנִתְּנָה לְאֶלְעָזָר לְהֵעָשׂוֹת לְפָנָיו אֲפִלּוּ עַל יְדֵי זָר, אֲבָל הַסְּגָן יִרְאֶה מַעֲשֶׂיהָ כְּדֵי שֶׁתֵּעָשֶׂה עַל כַּוָּנָתוֹ שֶׁלֹּא יַחְשְׁבוּ בָּהּ מַחְשָׁבָה רָעָה כָּאֻמּוֹת וְהַשָּׂטָן. וְהַפָּרָשָׁה הַזֹּאת תַּשְׁלוּם תּוֹרַת הַכֹּהֲנִים, וְנִכְתְּבָה כָּאן אַחַר מַתְּנוֹת כְּהֻנָּה לוֹמַר שֶׁגַּם טָהֳרָתָן שֶׁל יִשְׂרָאֵל עַל יְדֵי כֹּהֵן תִּהְיֶה. וְטַעַם ״זֹאת חֻקַּת הַתּוֹרָה אֲשֶׁר צִוָּה ה'״ כְּטַעַם ״וְאֶל מֹשֶׁה אָמַר עֲלֵה אֶל ה'״ (שמות כד א), אוֹ הוּא כְּמוֹ מְסֹרָס: דַּבֵּר אֶל בְּנֵי יִשְׂרָאֵל זֹאת חֻקַּת הַתּוֹרָה אֲשֶׁר צִוָּה ה' לֵאמֹר:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "<i>This is ‘chukath’</i> (<i>the statute of</i>) <i>the law</i>. “Since Satan and the nations of the world ridicule Israel, saying, ‘What is [the meaning of] this commandment [of the Red Heifer]?’ therefore the Torah uses the term <i>chukah</i> (statute) in connection with it, [meaning]: ‘It is a decree from before Me, and you have no permission to question it.’” This is Rashi’s language, taken from the words of our Rabbis. Now I have already written in connection with the goat that is sent away [to Azazel the reason] why the nations of the world should taunt us about this [commandment] more than [they taunt us about] the rest of the offerings which effect atonement, and some of which bring about purification — such as the offerings of a man [or woman] who suffered a flux, or of a woman after childbirth. [The reason is] that since [the procedure of the Red Heifer] is performed outside [the Sanctuary], it appears to the nations that it is slaughtered <i>to the satyrs</i> which are in the open field. But the truth is that [the Red Heifer] is brought to remove the spirit of impurity, and the burning thereof outside [the Sanctuary Court] is like the <i>sweet savor</i> [of the offerings brought within the Sanctuary Court].<br>The reason for the impurity conveyed by a corpse is [due to man’s sin committed through] the instigation of the serpent, for those who die by “the Divine Kiss” do not [in fact] convey impurity according to the law, this being the [sense of the] saying of the Rabbis: “The righteous do not convey impurity [when dead].” It is for this reason that Scripture states, <i>This is ‘chukath’ of the law</i>, meaning: [this is] that which is “hollowed out” from the [Written] Torah, namely, the Oral Torah. Therefore it is a [female] heifer and must be red, [symbolic] of the attribute of justice. It is given to Eleazar inasmuch as it must be slaughtered before him, even [though it may actually be slaughtered] by a non-priest, because the deputy High Priest [i.e., Eleazar] supervises the performance thereof, so that it should be done in accordance with his intentions, and so that they should not entertain any improper thoughts about it, as do the nations [of the world] and Satan [as mentioned above].<br>Now this section [of the Red Heifer] completes the laws of the priests [and as such belongs in the Book of Leviticus]. However, it is written here after [the preceding section dealing with] the gifts to the priests, in order to declare that the purification of Israel must also be effected through the priest [just as atonement for sin is effected through the offerings which are offered on the altar by the priests].<br> THIS IS THE STATUTE OF THE LAW WHICH THE ETERNAL COMMANDED. The reason for this expression [when it should have said “that <i>I</i> commanded,” since G-d is the Speaker of these words], is similar to the verse, <i>And unto Moses He said: ‘Come up unto the Eternal’</i> [where it should likewise have said: “Come up unto Me”]. Or it may be that this verse must be re-arranged [in order to be interpreted properly], its sense being: “Speak unto the children of Israel: This is the statute of the law which the Eternal hath commanded, saying etc.”"
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Numbers 19:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Numbers_19%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וידבר ה' אל משה ואל אהרן לאמר זאת חקת התורה וגו' עד ויבואו בני ישראל כל העדה מדבר צין. ויש לשאול בכאן שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Numbers 19:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Numbers_19%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>זאת חקת.</b> גם זאת הפרשה במדבר סיני נאמרה כאשר צוה השם וישלחו מן המחנה ובפסח היו טמאי מתים. ונסמכה זאת הפרשה בעבור שהיא לכהן:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Numbers 19:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers_19%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>זֹאת חֻקַּת הַתּוֹרָה.</b> צָרִיךְ לָדַעַת לָמָּה כִּנָּה לְמִצְוָה זוֹ שֵׁם כְּלָלוּת הַתּוֹרָה, שֶׁהָיָה לוֹ לוֹמַר ״זֹאת חֻקָּה״ וְגוֹ׳, אוֹ ״זֹאת חֻקַּת הַטֻּמְאָה״ אוֹ ״חֻקַּת הַטַּהֲרָה״, כְּדֶרֶךְ אָמְרוֹ (שמות יב:מג) ״זֹאת חֻקַּת הַפָּסַח״. וְאֵין לוֹמַר שֶׁנִּתְכַּוֵּן לְהַצְרִיךְ טַהֲרַת אֵפֶר פָּרָה לַעֲסוֹק בַּתּוֹרָה, כִּי לֹא כֵן מָצִינוּ לְרַזַ״ל שֶׁאָמְרוּ (ברכות כב.) שֶׁאַדְרַבָּא אֵין דִּבְרֵי תּוֹרָה מְקַבְּלִין טֻמְאָה, וּלְכָל סְבָרוֹת רַזַ״ל (שם) אֲפִלּוּ לְהַמַּחְמִירִים בְּבַעֲלֵי קְרָיִין מִטַּעַם שֶׁצָּרִיךְ בְּאֵימָה וּבְיִרְאָה וְכוּ׳ מוֹדִים בִּטְמֵאֵי מֵת שֶׁמֻּתָּרִים בְּעֵסֶק הַתּוֹרָה."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> זאת חקת התורה, This is the statute of the Torah, etc.</b> Why did the Torah call this single commandment \"Torah?\" The Torah should have written simply: זאת חקה, וגו \"this is a statute, etc.\" Alternatively, the commandment could have commenced with the words: \"this is the law of ritual impurity, etc.\" We have such examples in Exodus 12,43 where the Torah wrote: זאת חקת הפסח וגו. We cannot answer the question we raised by saying that the Torah wanted to tell us that in order to be able to study Torah one first had to purify oneself with the ash of the red heifer. This is not only not so, but we have learned in <i>Berachot</i> 22 that \"words of Torah are not susceptible to ritual impurity at all.\" All the opinions offered in the Talmud, including the ones that are most stringent when it comes to the purification rites needed for people who have experienced seminal discharges, agree that it is permissible for people who are ritually impure due to contact with the dead to study Torah while in that state of ritual impurity."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Chukat, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Chukat%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"אז ישיר ישראל את השירה הזאת עלי באר ענו לה\" (במדבר כא, יז). נראה לי בס\"ד דידוע דאנחנו מברכים ברכת המזון לתועלת המלכות העליונה להמשיך לה אורות מוחין, וידוע כי המלכות נקראת 'באר', ותרגום \"ענו לה\" - \"שבחו לה\", וזה שאמר \"עלי באר\" - המלכות, לקבל שפע אורות מלמעלה, לכן אתם התחתונים \"ענו\" רוצה לאמר שבחו להשם יתברך בברכת המזון \"לה\", לצורכה ולתועלתה, ולא להנאתכם:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Chukat, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Chukat%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"באר חפרוה שרים כרוה נדיבי העם, במחוקק במשענתם\" (במדבר כא, יח): נראה לי, בסיעתא דשמיא: ידוע, מקום מוצא הנשמות של ישראל נקרא \"באר\", ושם הכל אחדות, לכן ישראל נקראו \"גוי\", ולכן כתיב (דברים י, כב) \"בשבעים נפש ירדו אבותיך מצרימה\", דקראם \"נפש\" ולא אמר \"נפשות\", מה שאין כן בעשו קראם \"נפשות\" לששה (בראשית לו, ו). כי אומות העולם, נפשם ממקום הפרוד."
+        }
+      }
+    }
+  ],
+  "balak": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Numbers 22:3:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers_22%3A3%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "טַעַם <b>וַיָּגָר מוֹאָב מִפְּנֵי הָעָם</b> – בַּעֲבוּר כִּי רַב הוּא, שֶׁהָיָה מוֹאָב קָטָן בַּגּוֹיִם, כִּי אֵינֶנּוּ עַם קַדְמוֹן כְּמוֹ הַכְּנַעֲנִי וְהָאֱמוֹרִי וְזוּלָתָם מִבְּנֵי נֹחַ. וַיָּגוּרוּ מְאֹד מִפְּנֵי הָעָם שֶׁהָיוּ רַבִּים מְאֹד מֵהֶם, כִּי פָּרוּ וַיִּשְׁרְצוּ וַיַּעַצְמוּ מֵהֶם. וַיָּקָץ עוֹד מִפְּנֵי בְּנֵי יִשְׂרָאֵל, שֶׁשָּׁמְעוּ הַמַּסּוֹת הַגְּדוֹלוֹת הַנַּעֲשׂוֹת לָהֶם וְלַאֲבוֹתֵיהֶם. וְהִנֵּה יָדְעוּ מוֹאָב כִּי יִשְׂרָאֵל לֹא יִלְכְּדוּ אֶת אַרְצָם מֵהֶם, כִּי שָׁלְחוּ לָהֶם כַּאֲשֶׁר שָׁלְחוּ לְסִיחוֹן: ״עַד אֲשֶׁר אֶעֱבֹר אֶת הַיַּרְדֵּן אֶל הָאָרֶץ אֲשֶׁר ה' אֱלֹהֵינוּ נוֹתֵן לָנוּ״ (דברים ב כט), אוֹ שֶׁשָּׁמְעוּ גַּם כֵּן מְנִיעַת הַשֵּׁם שֶׁאָמַר לָהֶם: ״אַל תָּצַר אֶת מוֹאָב״ (שם שם ט). וְלָכֵן אָמְרוּ לְזִקְנֵי מִדְיָן: אֲפִלּוּ שֶׁלֹּא יִלְכְּדוּ אֶת אַרְצֵנוּ, יְלַחֲכוּ בְּרֻבָּם אֶת כָּל סְבִיבוֹתֵינוּ כִּלְחֹךְ הַשּׁוֹר אֶת יֶרֶק הַשָּׂדֶה, וְיִלְכְּדוּ לָהֶם אֶת כָּל סְבִיבוֹתֵינוּ כַּאֲשֶׁר עָשׂוּ לִשְׁנֵי מַלְכֵי הָאֱמוֹרִי, וְיִתְּנוּ אוֹתָנוּ לְמַס עוֹבֵד:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND MOAB WAS SORE AFRAID OF THE PEOPLE. The meaning of this is [that Moab stood in great fear] <i>because they</i> [the Israelites] <i>were many</i>, for Moab was <i>small among the nations;</i> and it was not an ancient people, like the Canaanites, the Amorites and other [nations of the] sons of Noah. Therefore they [the Moabites] were greatly afraid <i>of the people</i> who outnumbered them exceedingly, for they <i>were fruitful, and increased abundantly, and waxed</i> greater than the Moabites. And they were furthermore <i>overcome with dread because of the children of Israel</i>, for they had heard of the great wonders that had happened to them and their fathers. Now Moab knew that Israel would not take their land from them, since they had sent to them [offering peace] just as they had sent to Sihon, [asking permission only to pass through their land], saying, <i>until I shall pass over the Jordan into the Land which the Eternal our G-d giveth us</i>. Or it is also possible that they had heard of G-d’s prohibition, when He said to the Israelites, <i>Be not at enmity with Moab</i>. Therefore they said to the elders of Midian: “Even though the Israelites will not capture our land, <i>they will lick up</i> because of their great numbers <i>all that is round about us, as the ox licketh up the grass of the field</i>, and they will capture all [the lands] that surround us, just as they did to the two Amorite kings, and they will make us <i>servants to do taskwork</i>.”"
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Numbers 22:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Numbers_22%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וירא בלק בן צפור עד סוף הסדר. ויש לשאול בספוריו שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Numbers 22:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Numbers_22%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>לאמורי.</b> בקמצות הלמ\"ד והטעם לידוע שהוא סיחון ועוג ולא הי' במלכי כנען גדולים כאלה והעד אשר כגובה ארזים גבהו:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Numbers 22:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers_22%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיַּרְא בָּלָק בֶּן צִפּוֹר וְגוֹ׳ וַיָּגָר מוֹאָב וְגוֹ׳.</b> צָרִיךְ לָדַעַת לְאֵיזֶה עִנְיָן תָּלָה הָרְאִיָּה בְּבָלָק וְלֹא בְּבַעֲלֵי הַמָּגוֹר שֶׁהֵם מוֹאָב. ב׳, לָמָּה לֹא פָּחֲדוּ אֶלָּא מוֹאָב וְלֹא מִדְיָן, וּמַה גַּם שֶׁהַמִּדְיָנִים לָהֶם יֵאוֹת הַפַּחַד כִּי הֵמָּה אָבְדוּ וְלֹא מוֹאָב, וּמַזָּלַיְיהוּ יֶחֱזֶה אֶת אֲשֶׁר יִקְרֶה לָהֶם."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b>וירא בלק בן צפור...ויגר מואב, Balak son of Tzippor saw- ..and Moav was afraid, etc.</b> Why does the Torah describe only Balak as \"seeing,\" whereas his countrymen are only described as being afraid of the Israelites? Secondly, why was only Moav afraid and not Midian? After all, Midian had much more reason to be afraid seeing that their horoscope told them they would be lost whereas there was nothing in the horoscope of the Moabites which foretold them disaster at this time?"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Balak, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Balak%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "מה טובו אוהליך יעקב משכנותיך ישראל (במדבר כד, ה), נראה לי בס\"ד דאמרו רבותינו ז\"ל (מנחות מ\"ג:): חייב אדם לברך מאה ברכות בכל יום, וזו היא תקנת דוד המלך עליו השלום ע\"י מעשה שהיה (במ\"ר יח, יז) שהיו מתים בכל יום מאה נפשות מישראל ולא היו יודעים על מה ועל מה היו מתים, עד שחקר והבין ברוח הקודש ותיקן לברך מאה ברכות בכל יום וסר המות. ורמז לדבר (שמואל ב כג, א) \"נאם הגבר הוקם על\" בגימטריה מאה."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Balak, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Balak%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "מה טובו אוהליך יעקב משכנוי ישראל וכו' נראה לי בס\"ד בלומדי תורה כתיב, \"ילכו מחיל אל חיל\" (תהילים פד, ח), כי החכם ביום יושב ולומד בבית המדרש שנקרא אוהל שהוא אהלה של תורה אך גם ביתו שיושב בו בלילה גם כן הוא מקודש בקול תורה נשמע בתוכו בלילה. וזהו \"ילכו מחיל אל חיל\" שגם - ביתו נחשב לבית המדרש עבור שעושה בו קביעות של תורה."
+        }
+      }
+    }
+  ],
+  "pinchas": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Numbers 25:11:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers_25%3A11%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>פִּינְחָס בֶּן אֶלְעָזָר</b> – הוֹדִיעַ הַקָּדוֹשׁ בָּרוּךְ הוּא לְמֹשֶׁה שֶׁיְּשַׁלֵּם שָׂכָר טוֹב לְפִינְחָס עַל קִנְאָתוֹ אֲשֶׁר קִנֵּא לֵאלֹהָיו, וְעַל הַצְּדָקָה שֶׁעָשָׂה עִם יִשְׂרָאֵל לְכַפֵּר עֲלֵיהֶם וְלֹא מֵתוּ כֻּלָּם בַּמַּגֵּפָה. וְצִוָּהוּ שֶׁיּוֹדִיעַ לְיִשְׂרָאֵל שֶׁהוּא כֹּהֵן לְעוֹלָם, וְזֶה טַעַם ״לָכֵן אֱמֹר״ שֶׁיַּגִּיד זֶה בְּיִשְׂרָאֵל. וְלֹא אָמַר הַכָּתוּב \"וְהָיְתָה לוֹ וּלְזַרְעוֹ אַחֲרָיו כְּהֻנַּת עוֹלָם\" כְּמוֹ שֶׁאָמַר בְּאַהֲרֹן (שמות כט ט), אֲבָל אָמַר \"בְּרִית כְּהֻנַּת עוֹלָם\" וְאָמַר \"אֶת בְּרִיתִי שָׁלוֹם\", שֶׁיִּתֵּן לוֹ בְּרִית עִם הַשָּׁלוֹם דָּבֵק בּוֹ, וּבְאַהֲרֹן נֶאֱמַר \"לְכָבוֹד וּלְתִפְאָרֶת\" (שמות כח ב). וּלְכָךְ אָמַר \"אֲשֶׁר קִנֵּא לֵאלֹהָיו\", וְהַמַּשְׂכִּיל יָבִין. וְהִזְכִּיר ״וְשֵׁם אִישׁ יִשְׂרָאֵל הַמֻּכֶּה״ \"וְשֵׁם הָאִשָּׁה הַמֻּכָּה\" לְהוֹדִיעַ כִּי רָאוּי הָיָה לַשָּׂכָר הַגָּדוֹל הַזֶּה, שֶׁהָרַג נָשִׂיא בְּיִשְׂרָאֵל וּבַת מֶלֶךְ גּוֹיִם וְלֹא יָרֵא מֵהֶם בְּקִנְאָתוֹ לֵאלֹהָיו. וְאַחֲרֵי שֶׁנָּתַן שְׂכָרוֹ הַטּוֹב לַצַּדִּיק, צִוָּהוּ לְהִפָּרַע מִן הָרְשָׁעִים וְאָמַר לוֹ ״צָרוֹר אֶת הַמִּדְיָנִים״, וְצִוָּהוּ שֶׁיִּמְנֶה הָעָם תְּחִלָּה. וְזֶה טַעַם ״וַיְהִי אַחֲרֵי הַמַּגֵּפָה״ (במדבר כ״ו:א׳), כִּי הַמִּנְיָן יִהְיֶה תְּחִלָּה:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "PHINEHAS, THE SON OF ELEAZAR. The Holy One, blessed be He, [here] informed Moses that He would give Phinehas a good reward for his zeal, <i>because he was zealous for his G-d</i>, and <i>for</i> the <i>righteousness</i> which he did for Israel by bringing about atonement for them, so that they did not all die in the plague. He [also] commanded Moses to tell Israel that he [Phinehas] would be <i>a priest forever</i>, and this is the sense of the phrase, <i>Therefore say</i>, that Moses was to tell this to Israel. Now Scripture does not say: “<i>and it shall be unto him, and to his seed after him ‘an everlasting priesthood, ’</i>” as He said about Aaron, but instead it says: <i>‘the covenant’ of an everlasting priesthood</i>, and it [also] says, <i>I give unto him ‘My covenant’ of peace</i>, meaning that He will give him a covenant with peace cleaving to it, whereas in the case of Aaron it says <i>for splendor and for beauty</i>. Therefore it says [here concerning Phinehas]: <i>because he was zealous for his G-d</i>. The student learned [in the mysteries of the Cabala] will understand.<br>Scripture mentions, <i>Now the name of the man of Israel that was slain;</i> <i>And the name of the Midianite woman that was slain</i>, in order to indicate that [Phinehas] deserved this great reward because he killed a prince of Israel, and the daughter of a heathen king and [nonetheless] he feared them not in his zeal <i>for his G-d</i>. And after He had requited His good reward to the righteous one [Phinehas], He commanded Moses to punish the wicked ones, and He told him, <i>Harass the Midianites</i>, but first He commanded him to count the people. This is the intent of [the phrase] <i>And it came to pass after the plague</i> [<i>that the Eternal spoke unto Moses</i> … ‘<i>Take the sum</i> etc.’], meaning that the taking of the census should be done first [before the punishment of the Midianites]."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Numbers 25:11:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Numbers_25%3A11%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "פנחס בן אלעזר וגומר עד וידבר ה' אל משה לאמר צו את בני ישראל. וראוי לשאול פה שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Numbers 25:11:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Numbers_25%3A11%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>בקנאו.</b> קל הנו\"ן להקל על הלשון והטעם כי הוא קנא כקונו וכתוב על השם כי הוא אל קנא בע\"א:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Numbers 25:10:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers_25%3A10%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>לֵאמֹר.</b> צָרִיךְ לָדַעַת לְמִי יֹאמַר, אִם לְפִנְחָס – לֹא הָיָה צָרִיךְ לוֹמַר אַחַר כָּךְ ״לָכֵן אֱמֹר״, שֶׁכְּבָר אָמַר שֶׁיֹּאמַר לוֹ הַדְּבָרִים, וְעוֹד סֵדֶר הַדְּבָרִים יַגִּיד שֶׁלֹּא כֵן הוּא."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> לאמר, to say, etc.</b> To whom was Moses to tell this? He did not have to tell Pinchas as in that case why did the Torah write in verse 12: אמר, \"say\" if he had already been told all this by Moses? Besides, the sequence of the whole chapter shows that Pinchas had not yet been told of his reward."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Pinchas, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Pinchas%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "עולת תמיד העשויה בהר סיני וגו' (במדבר כח, ו) הנה נודע מה שכתב רבינו ז\"ל בשער הכונות (תפלת השחר - דרוש ג) על פסוק זה, \"עולת תמיד\" הוא סוד שם אב\"ג ית\"ץ שהוא בגימטריא תולע, והוא סוד החסד המתגבר ומתגלה ומאיר בכל בוקר ובוקר כמבואר בזוהר (ויקרא כח:), ושם זה שרשו בגבורה שהוא שם בן מ\"ב, אלא שהוא בחינת החסד שבגבורות. והנה כדמיון סוד התולע הזה שבקדושה שהוא אור החסד דהוא השם הנזכר שמספרו תולע -- יש כנגדו תולע אחר בקליפה הסטרא אחרא וגם ההוא מתעורר בכל בקר לכלות העולם חס ושלום, והשם יתברך ברחמיו מגלה בחינת התולע שבקדושה שהוא אור החסד הנזכר בסוד \"וישכם אברהם בבקר\" (בראשית כב, ג), ובזה נכנע התולע הטמא דסטרא אחרא. וזה סוד ענין התמיד הנאמר בו \"עולת תמיד\" - דאותיות עול\"ת הם הפוך תול\"ע, ולכן היו מקריבים עולת תמיד בכל יום כדי לבטל תולע הסטרא אחרא, ולכן ישראל נקראו \"תולעת יעקב\" (ישעיה מא, יד) - על שמו של השם הנזכר שבקדושה, שהוא מספר תולע, לפי שהם מכלים את העכו\"ם בסוד הגבורה כדמיון התולעת הרך המרקיב ומכלה את העץ הקשה והחזק עד כאן דבריו ז\"ל יעוין שם: והנה יש עוד טעם אחר מה שנקראו ישראל על שם התולעת דכתיב \"אל תיראי תולעת יעקב\", היינו כמו שהתולעת כוחה בפיה כן ישראל כל כוחם הוא בפיהם, ולכך תמצא שכל הבירור אשר בו תלוי תיקון העולמות העליונים והתחתונים הוא תלוי בפה דמה שנברר בעסק התורה הוא בפה, וכן מה שנברר באכילה ושתיה הוא בפה, וכן מה שנברר ע\"י התפלות הוא בפה, ולכך קראם תולעת יעקב. ומאחר שכל כוחם ומלחמתם של ישראל עם הקליפה הוא בפה, לכך תקנו חז\"ל על כל אכילה ושתיה ברכה להקדוש ברוך הוא, יען כי היצר הרע הוא מתקנא ומתגרה בפה יותר מכל איברים של אדם כי הוא נגדי אליו, ושם האדם עורך מלחמה עם היצר הרע ואין דבר שיהיה ליצר הרע תגבורת מצידו על האדם כמו תאות אכילה ושתיה, ולכך תקנו ברכה על אכילה ושתיה כדי שלא יצא מהם נזק לאדם במלחמת היצר הרע, אלא אדרבה יחזקו כלי מלחמה של האדם שהם בפה להכניע היצר הרע, ועל כן אמרו רבותינו ז\"ל\" המזלזל בברכות הנהנין גורם רעה לעצמו להטמא בקרי בר מנן, כי תמשול בו הסטרא אחרא. ולהפך - הנזהר בברכת הנהנין הוא ימשול ביצר הרע ממשל רב ויתקן עצמו בזה תקון גדול עצום ורב. על כן ראה כמה וכמה צריך האדם להיזהר בברכות ולא יביא עצמו לידי ברכה לבטלה, ולא ישנה ויטעם הם אלא את הכל יוציא מפיו בכונה גדולה, ואז הוא טוב לו וטוב לעולם:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Pinchas, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Pinchas%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"לאלה תחלק הארץ בנחלה במספר שמות\" (במדבר כו, נג-נד) נראה לי בס\"ד על פי מה שכתב הרב מדרש תלפיות ז\"ל דמה שאמרו רבותינו ז\"ל (ספר יצירה) שיש ד' יסודות אש, רוח, מים, אדמה - זהו בכללות, אבל בפרטות הנה ד' יסודות הנזכרים כל אחד יש בו חלקים רבים במדרגות, זו למעלה מזו. וענינם הוא כי כ\"ז אותיות התורה יש מהם"
+        }
+      }
+    }
+  ],
+  "matot": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Numbers 30:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers_30%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיְדַבֵּר מֹשֶׁה אֶל רָאשֵׁי הַמַּטּוֹת</b> – לֹא הִקְדִּים הַכָּתוּב לֵאמֹר בְּכָאן ״וַיְדַבֵּר ה' אֶל מֹשֶׁה לֵּאמֹר דַּבֵּר אֶל רָאשֵׁי הַמַּטּוֹת וְאָמַרְתָּ אֲלֵיהֶם זֶה הַדָּבָר אֲשֶׁר צִוָּה ה'״ כְּמוֹ שֶׁאָמַר בְּפָרָשַׁת שְׁחוּטֵי חוּץ (ויקרא י״ז:ב') וּבִשְׁאָר פָּרָשִׁיּוֹת, אֲבָל הִזְכִּיר זֶה בְּסוֹף הַפָּרָשָׁה שֶׁאָמַר ״אֵלֶּה הַחֻקִּים אֲשֶׁר צִוָּה ה' אֶת מֹשֶׁה״ (במדבר ל':י״ז). וּבְפָרָשַׁת \"וַיְהִי בַּיּוֹם הַשְּׁמִינִי\" נֶאֱמַר ״וַיֹּאמֶר מֹשֶׁה זֶה הַדָּבָר אֲשֶׁר צִוָּה ה' תַּעֲשׂוּ״ (ויקרא ט':ו'), וְלֹא הִזְכִּיר הַצַּוָּאָה כְּלָל. וְכֵן בְּפָרָשַׁת הַמָּן ״וַיֹּאמֶר מֹשֶׁה זֶה הַדָּבָר אֲשֶׁר צִוָּה ה' מְלֹא הָעֹמֶר מִמֶּנּוּ״ וְגוֹ' (שמות ט״ז:ל״ב). וְ\"רָאשֵׁי הַמַּטּוֹת לִבְנֵי יִשְׂרָאֵל\" הֵם נְשִׂיאֵי הַדְּגָלִים שֶׁהֶעֱמִידוּ אוֹתָם הַמַּטּוֹת עַל דִּגְלֵיהֶם אַחַר שֶׁמֵּתוּ נַחְשׁוֹן בֶּן עַמִּינָדָב וַחֲבֵרָיו. וְאֶפְשָׁר שֶׁהָיוּ הַנִּזְכָּרִים בְּפָרָשַׁת הַנַּחֲלָה ״אֵלֶּה שְׁמוֹת הָאֲנָשִׁים אֲשֶׁר יִנְחֲלוּ לָכֶם אֶת הָאָרֶץ״ (במדבר ל״ד:י״ז), אוֹ שֶׁהָיוּ אֲחֵרִים, כִּי שָׁם יְדַבֵּר הַכָּתוּב עַל הֶעָתִיד, כִּי בְּעֵת חִלּוּק הָאָרֶץ יִהְיוּ הַנִּזְכָּרִים חַיִּים וְיַעַמְדוּ עֲלֵיהֶם. וְטַעַם ״וַיְדַבֵּר מֹשֶׁה אֶל רָאשֵׁי הַמַּטּוֹת״, כִּי אֵין צֹרֶךְ לְלַמֵּד לְכָל בְּנֵי יִשְׂרָאֵל שֶׁהָאָב וְהַבַּעַל יְכוֹלִין לְהָפֵר נִדְרֵי עִנּוּי נֶפֶשׁ, וְאוּלַי צָרִיךְ לְהַעֲלִים אֵלֶּה הַחֻקִּים מֵהֶם שֶׁלֹּא יִנְהֲגוּ קַלּוּת רֹאשׁ בַּנְּדָרִים, אֲבָל לְחַכְמֵי יִשְׂרָאֵל רָאשֵׁי שִׁבְטֵיהֶם לִמֵּד הַמִּשְׁפָּט. וְיִרְמֹז עוֹד לְמִדְרַשׁ רַבּוֹתֵינוּ (נדרים ע״ח) כִּי לְרָאשֵׁי הַמַּטּוֹת יָד וָשֵׁם בַּנְּדָרִים יוֹתֵר מִשְּׁאָר הָעָם, שֶׁיָּחִיד מֻמְחֶה מַתִּיר הַנֶּדֶר. וְהִנֵּה הֶתֵּר הַנְּדָרִים לֹא נִתְפָּרֵשׁ בַּתּוֹרָה, אֲבָל הוּא הֲלָכָה לְמֹשֶׁה מִסִּינַי. תְּלָאוֹ הַכָּתוּב בְּחוּט הַשַּׂעֲרָה, כְּמוֹ שֶׁאָמְרוּ (חגיגה י'): הֶתֵּר נְדָרִים פּוֹרְחִין בָּאֲוִיר וְאֵין לָהֶם עַל מַה שֶׁיִּסְמֹכוּ, אֶלָּא שֶׁרָמַז לוֹ הַכָּתוּב ״לֹא יַחֵל דְּבָרוֹ״ (במדבר ל':ג'), כְּלוֹמַר שֶׁלֹּא אָמַר ״לֹא יַעֲבֹר עַל דְּבָרוֹ״, אֲבָל צִוָּה שֶׁלֹּא יְחַלֵּל דְּבָרוֹ, שֶׁלֹּא יַעֲשֶׂה בַּנֶּדֶר חִלּוּל, כִּי בְּבוֹאוֹ לְבֵית דִּין וְיִמְצְאוּ לוֹ פֶּתַח וְנִחַם עָלָיו וְהֵם יִמְחֲלוּ לוֹ, אֵינֶנּוּ מְחַלֵּל אוֹתוֹ. וְהַטַּעַם בָּזֶה כַּאֲשֶׁר אָמַרְתִּי, שֶׁעָשָׂה הֶתֵּר הַנֶּדֶר וְהַשְּׁבוּעָה כְּסִתְרֵי הַתּוֹרָה, שֶׁלֹּא יֵאָמְרוּ אֶלָּא לָרְאוּיִים לָהֶם וְיִכָּתְבוּ בִּרְמִיזָה. וּבָאָה הַפָּרָשָׁה הַזֹּאת בְּכָאן מִפְּנֵי שֶׁהִזְכִּיר נִדְרֵי גָבוֹהַּ, \"לְבַד מִנִּדְרֵיכֶם וְנִדְבוֹתֵיכֶם לְעוֹלוֹתֵיכֶם וּלְמִנְחוֹתֵיכֶם וּלְנִסְכֵּיכֶם וּלְשַׁלְמֵיכֶם״ (במדבר כ״ט:ל״ט). אָמַר עוֹד: מִלְּבַד אֵלֶּה הַנְּדָרִים הַנִּזְכָּרִים יֵשׁ עוֹד נִדְרֵי הֶדְיוֹט, וּכְכָל הַיּוֹצֵא מִפִּיו שֶׁל אָדָם חַיָּב לְקַיֵּם וְלַעֲשׂוֹת כָּל אֲשֶׁר אָסַר עַל נַפְשׁוֹ, וּבְכֻלָּן לֹא יַחֵל דְּבָרוֹ, אֲבָל אֲחֵרִים מוֹחֲלִין לוֹ:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND MOSES SPOKE UNTO THE HEADS OF THE TRIBES. Scripture did not precede this section with [the statement]: “And the Eternal spoke unto Moses, saying: Speak unto the heads of the tribes, and say unto them: This is the thing which the Eternal hath commanded,” as He stated in the section [dealing with] slaughtering [offerings] outside the Sanctuary Court, and in other sections. Instead, He mentioned it as the <i>end</i> of this section, saying, <i>These are the statutes, which the Eternal commanded Moses</i>. And in the section of <i>Vayehi Bayom Ha’shemini</i> it says: <i>And Moses said: ‘This is the thing which the Eternal commanded that ye should do</i>,’ but did not mention the [actual] command [given by G-d to Moses] at all. Similarly, in the section about the manna [it is said], <i>And Moses said: ‘This is the thing which the Eternal hath commanded: Let an omerful of it be kept</i> etc.’ [although the Divine command about it to Moses is not expressly stated].<br>Now <i>the heads of the tribes of the children of Israel</i> are the princes of the standards, whom the tribes had appointed over their standards after Nachshon the son of Amminadab [prince of the children of Judah] and his colleagues had died. It is possible that they [<i>the heads of the tribes</i> referred to here] were those who are mentioned in the section [dealing with] the inheritance [of the Land]: <i>These are the names of the men that shall take possession of the Land for you;</i> or it may be that those [referred to here] were others, for there Scripture speaks about [the leaders of] the future [saying] that when they come to divide up the Land [in the time of Joshua] all those mentioned will be living, and they will represent them [in the apportionment of the Land].<br><i>And Moses spoke unto the heads of the tribes</i>. The reason [why he did not address this section to the entire people] is because it was not necessary to teach all the children of Israel that the father and husband [of a woman] can declare void those vows [of their daughter or wife, respectively] which involve affliction of the soul, and perhaps it is [even] necessary to conceal these [rights] from them, so that they should not treat vows lightly. But it was to the Sages of Israel, the heads of their tribes, that he taught the ordinance [of vows]. The verse also alludes to the interpretation of our Rabbis [who said] that the <i>heads of the tribes</i> have a special function and power in vows over and above the rest of the people, namely, that a single person who is an expert in the laws can release a person from a vow [and therefore, this section was addressed to the heads of the tribes, i.e., the Sages].<br>Now the [power of] release from vows [by a Sage] is not expressly stated in the Torah, but it is a law declared to Moses on Sinai, and Scripture “hung it on a hair’s-breadth,” just as the Rabbis have said: “[The rules concerning] the release from vows [by a Sage] hover in the air, and have nothing [in Scripture itself] on which they can be based.” But Scripture did allude to it [by saying]: <i>‘lo yacheil’</i> (<i>he shall not profane</i>) <i>his word</i>. For it did not say: “he shall not <i>transgress</i> his word.” but commanded that he should not make “profane” his word, meaning that he should not treat the vow as a hollow [and irreverent] thing; and when he comes to the court and they find him a cause for absolution and he regrets [having made the vow], and they release him thereof, he is not profaning it. And the reason for this [law being indicated in this manner of allusion] is as I have said [above], that Scripture treated absolution from a vow or oath as if it were one of the secrets of the Torah which are only to be revealed to those who are fit to [hear] them, and therefore they are written [in the Torah] in allusion. And this section [of vows] is placed here [in the Torah] because since [in the section above] He mentioned vows to the Sanctuary, [as it is said], <i>beside your vows, and your freewill offerings, whether they be your burnt-offerings, or your meal-offerings, or your drink-offerings, or your peace-offerings</i>, therefore He said furthermore: “Apart from these above-mentioned vows, there are also vows of a secular nature. [In the case of these vows, too], <i>according to all that proceedeth out of</i> a man’s <i>mouth</i> he is obliged to fulfill, and to do all with which he bound his soul; for in [the case of] all vows [whether of a holy or secular nature] <i>he shall not profane his word</i>, but others may absolve it for him” [by finding him a cause for absolution, as explained above]."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Numbers 31:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Numbers_31%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וידבר ה' אל משה נקום נקמת בני ישר' וגומר עד ומקנה רב היה לבני ראובן. ויש לשאול בזה הספור שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Numbers 30:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Numbers_30%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>ראשי המטות.</b> לפי דעתי שזאת הפרשה היתה אחר מלחמת מדין ע\"כ היא אחריה כמו ותדבר מרים ואהרן במשה אחר ויהיו בחצרות כאשר פירשתי והכ' אמר שבאו בני גד אל משה ואל אלעזר ואל נשיאי העדה ודברו דבריהם ואחרי כן כתוב ויצו להם משה את אלעזר הכהן ואת יהושע בן נון ואת ראשי אבות המטות הם נשיאי העדה הנזכרים ובעבור שאמר משה לבני גד ולבני ראובן והיוצא מפיכם תעשו ע\"כ כתוב וידבר משה אל ראשי המטות ושם כתוב ככל היוצא מפיו יעשה:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Numbers 30:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers_30%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֶל רָאשֵׁי הַמַּטּוֹת וְגוֹ׳.</b> צָרִיךְ לָדַעַת מַה נִשְׁתַּנֵּית מִצְוָה זוֹ שֶׁפֵּרַט בָּהּ הַכָּתוּב <b>רָאשֵׁי הַמַּטּוֹת</b>, וְרַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה בְּסִפְרֵי אָמְרוּ: לְפִי שֶׁבְּמַאֲמַר הַחֲצוֹצְרוֹת הִקְדִּים קְרִיאַת הָעֵדָה לַנְּשִׂיאִים, חָשׁ לוֹמַר שֶׁהָעֵדָה קוֹדֶמֶת לַנְּשִׂיאִים, תַּלְמוּד לוֹמַר ״אֶל רָאשֵׁי״ וְגוֹ׳ שֶׁהֵם הַקּוֹדְמִים. וּבְמָקוֹם אַחֵר (נדרים עח:, בבא בתרא קכ:) אָמְרוּ שֶׁבָּא לוֹמַר הֶתֵּר נְדָרִים בְּיָחִיד מֻמְחֶה, וְכָל זֶה דֶּרֶךְ דְּרָשׁ וְאַסְמַכְתּוֹת. עוֹד צָרִיךְ לָדַעַת לָמָּה הֻצְרַךְ לוֹמַר <b>הַמַּטּוֹת לִבְנֵי</b>, שֶׁלֹּא הָיָה לוֹ לוֹמַר אֶלָּא ״אֶל רָאשֵׁי מַטּוֹת בְּנֵי יִשְׂרָאֵל״. וְהָיָה נִרְאֶה לוֹמַר שֶׁנִּתְכַּוֵּן לְדַבֵּר בְּסֵדֶר זֶה, שֶׁלֹּא תֹּאמַר שֶׁלֹּא בָּאָה הַמִּצְוָה אֶלָּא לְרָאשֵׁי הַמַּטּוֹת יִשְׂרָאֵל לְבַד, לָזֶה אָמַר ״אֶל רָאשֵׁי הַמַּטּוֹת לִבְנֵי יִשְׂרָאֵל״, וּכְאִלּוּ אָמַר לָזֶה וְלָזֶה. וַהֲגַם שֶׁלֹּא אָמַר ״וְלִבְנֵי״, הַרְבֵּה מִקְרָאוֹת מְדַבְּרִים בְּסֵדֶר זֶה, כְּדֶרֶךְ אָמְרוֹ (שמות א:ב) ״רְאוּבֵן שִׁמְעוֹן״ וְגוֹ׳ וּכְאִלּוּ אָמַר ״וְשִׁמְעוֹן״."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> אל ראשי המטות, to the leaders of the tribes, etc.</b> What is so different about this commandment that Moses assembled the chiefs of the tribes to inform them of it and that they in turn were to tell the Israelites? <i>Sifri</i> claims that seeing in Numbers 10,3 in connection with the trumpets the congregation was mentioned before the leaders, and Moses was afraid that this would be misinterpreted to mean that the congregation at large took precedence over the princes, he made sure in 10,4 that the princes were referred to as the heads of the congregation. Moses did something similar here when he addressed the heads of the tribes first. In <i>Nedarim</i> 78 we are told that the reason the heads of the tribes are mentioned here was to hint that vows may be dissolved by a lone judge if he is an expert in the subject. All these comments are strictly allegorical. We need to understand also why the Torah writes המטות לבני ישראל. All Moses had to say was מטות בני ישראל. What is the reason for the extra letter ל? We must assume that the reason for the extra letter is to avoid a misunderstanding. Had the Torah not written לבני ישראל, we might have thought that the legislation was aimed only at the leaders of the people. By writing the extra letter ל, the Torah ensured that we would understand the legislation as applying to the leaders of the people as well as to the nation at large. The absence of the letter ו in front of לבני ישראל is not significant as the Torah has omitted that letter on frequent occasions where we would have expected it such as in Exodus 1,2 ראובן, שמעון, etc."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Matot, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Matot%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ונקרב את קרבן ה' איש אשר מצא כלי זהב אצעדה וצמיד וכו' (במדבר לא, נ), נראה לי בס\"ד הטעם שהביאו תרומה לה' מחמשת מיני תכשיטין של זהב כי כיונו בזה בתיקון ומיתוק חמשה גבורות אשר בנין המלכות שהיא סוד ה\"א אחרונה שמספרה חמשה הוא ע\"י חמשה גבורות, וידוע כי הזהב רומז לגבורה, ומטעם זה כתבו המקובלים דהמלכות נקראת כ\"ה כי בניינה ע\"י חמשה גבורות שכל אחת כלולה מחמשה הרי הם כ\"ה ולכן סיימו בדבריהם לכפר על נפשותינו לפני ה' דהנפש היא מסוד המלכות כנודע:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Matot, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Matot%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "כל דבר אשר יבא באש תעבירו באש וטהר אך במי נדה יתחטא הנה אמרו רבותינו ז\"ל הפסוק הזה מדבר בהכשר כלים מאיסורין ע\"י ליבון או ע\"י הגעלה וכתיב וטהר הוסיף לך הכתוב טהרה אחרת והיא הטבילה ומפרש הכתוב שצריך להטבילו במקוה או מעין שיש בו ארבעים סאה שראוי לנדה לטבול בו ולכן כתיב אך במי נדה יתחטא:"
+        }
+      }
+    },
+    {
+      "en": "Rambam · Mishneh Torah",
+      "he": "רמב״ם · משנה תורה",
+      "ref": "Mishneh Torah, Vows 1:1",
+      "kind": "halakhah",
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Vows_1%3A1",
+      "versions": {
+        "he": {
+          "title": "Wikisource Mishneh Torah",
+          "source": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+          "license": "CC-BY-SA",
+          "text": "הנדר נחלק לשתי מחלוקות החלק הראשון הוא שיאסור על עצמו דברים המותרים לו כגון שיאמר פירות מדינה פלונית אסורין עלי כל שלשים יום או לעולם או מין פלוני מפירות העולם או פירות אלו אסורין עלי בכל לשון שיאסור הרי זה נאסר בהן ואע\"פ שאין שם שבועה כלל ולא הזכרת שם ולא כנוי ועל זה נאמר בתורה לאסור אסר על נפשו שיאסור על עצמו דברים המותרים וכן אם אמר הרי הן עלי איסר הרי אלו אסורין וחלק זה הוא שאני קורא אותו נדרי איסר."
+        }
+      }
+    }
+  ],
+  "masei": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Numbers 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֵלֶּה מַסְעֵי</b> – אַחֲרֵי נִקְמַת מִדְיָן שֶׁאָמַר לוֹ הַקב״ה לְמֹשֶׁה ״אַחַר תֵּאָסֵף אֶל עַמֶּיךָ״ (במדבר ל״א:ב׳), וְאַחֲרֵי שֶׁחִלֵּק אֶרֶץ סִיחוֹן וְעוֹג וּבָנוּ הֶעָרִים הַנִּזְכָּרוֹת, נָתַן דַּעְתּוֹ לִכְתֹּב הַמַּסָּעוֹת. וְנִתְכַּוֵּן בָּזֶה לְהוֹדִיעַ חֲסָדָיו שֶׁל הַקב״ה עִמָּהֶם, שֶׁאַף עַל פִּי שֶׁגָּזַר עֲלֵיהֶם לְטַלְטְלָם וְלַהֲנִיעָם בַּמִּדְבָּר, לֹא תַּחְשֹׁב שֶׁהָיוּ נָעִים וּמְטֻלְטָלִין מִמָּקוֹם לְמָקוֹם תָּמִיד וְלֹא הָיְתָה לָהֶם מְנוּחָה, אֲבָל בְּכָל הַזְּמַן הַגָּדוֹל לֹא הָלְכוּ אֶלָּא אַרְבָּעִים וּשְׁנַיִם מַסָּעוֹת, כְּמוֹ שֶׁכָּתַב הָרַב רַשִׁ״י מִדִּבְרֵי רַבִּי מֹשֶׁה הַדַּרְשָׁן. וְהוֹסִיף הָרַב בְּמוֹרֶה הַנְּבוּכִים (ג נ) תּוֹעֶלֶת בִּידִיעָתָם, לוֹמַר הַצֹּרֶךְ לְהַזְכִּיר הַמַּסָּעִים גָּדוֹל מְאֹד, כִּי הַנִּסִּים וְהָאוֹתוֹת הַנַּעֲשׂוֹת הָיוּ אֲמִתִּיּוֹת לְכָל רוֹאֵיהֶם, אַךְ בֶּעָתִיד יִהְיוּ דְבָרִים בִּשְׁמוּעָה וְיַכְזִיבֵם הַשּׁוֹמֵעַ. וּמֵאוֹתוֹת הַתּוֹרָה וְנִפְלְאוֹתֶיהָ הָעֲצוּמוֹת עֲמִידַת יִשְׂרָאֵל בַּמִּדְבָּר אַרְבָּעִים שָׁנָה וּמְצִיאַת הַמָּן בְּכָל יוֹם, וְהֵם מְקוֹמוֹת רְחוֹקוֹת מִן הַיִּשּׁוּב וְאֵינָן טִבְעִיּוֹת לִבְנֵי אָדָם, לֹא מְקוֹם זֶרַע וּתְאֵנָה וְגֶפֶן וְרִמּוֹן. וְאָמְרָה הַתּוֹרָה: ״לֶחֶם לֹא אֲכַלְתֶּם וְיַיִן וְשֵׁכָר לֹא שְׁתִיתֶם״ (דברים כט ה), וְכָל אֵלֶּה אוֹתוֹת הֵם בְּמַעֲשֵׂה נֵס נִרְאוֹת לָעַיִן. וְכַאֲשֶׁר יָדַע הַבּוֹרֵא יִתְבָּרַךְ כִּי יַעֲבֹר עַל אֵלֶּה הָאוֹתוֹת מַה שֶׁיַּעֲבֹר עַל דִּבְרֵי הַיָּמִים, לֹא יַאֲמִינוּ הַשּׁוֹמְעִים בָּהֶם, וְיַחְשְׁבוּ כִּי עֲמִידָתָם בַּמִּדְבָּר הַזֶּה הָיָה קָרוֹב מִן הַיִּשּׁוּב, מָקוֹם אֲשֶׁר בְּנֵי אָדָם שָׁם, כְּמוֹ הַמִּדְבָּרוֹת אֲשֶׁר יִשְׁכְּנוּ שָׁם בְּנֵי עֲרָב הַיּוֹם, אוֹ מְקוֹמוֹת אֲשֶׁר יִהְיֶה שָׁם חָרִישׁ וְקָצִיר, אוֹ יֵשׁ שָׁם עֲשָׂבִים וּצְמָחִים לְמַאֲכַל בְּנֵי אָדָם, וְשֶׁיִּהְיֶה בַּמְּקוֹמוֹת הָהֵם בּוֹרוֹת מַיִם. עַל כֵּן הִרְחִיק מִלִּבּוֹת בְּנֵי אָדָם הַמַּחְשָׁבוֹת הָאֵלֶּה וְחִזֵּק אֵלֶּה הָאוֹתוֹת כֻּלָּם בְּזִכְרוֹן הַמַּסָּעוֹת, כְּדֵי שֶׁיִּרְאוּ אוֹתָם הַדּוֹרוֹת הַבָּאִים וְיֵדְעוּ הָאוֹתוֹת הַגְּדוֹלוֹת אֵיךְ עָמְדוּ בְּנֵי אָדָם בַּמְּקוֹמוֹת הָהֵם אַרְבָּעִים שָׁנָה. כָּל אֵלּוּ דְּבָרָיו. וְהִנֵּה מִכְתַּב הַמַּסָּעוֹת מִצְוַת הַשֵּׁם הִיא מִן הַטְּעָמִים הַנִּזְכָּרִים אוֹ מִזּוּלָתָן, עִנְיָן לֹא נִתְגַּלָּה לָנוּ סוֹדוֹ. כִּי \"עַל פִּי ה'\" דָּבֵק עִם \"וַיִּכְתֹּב מֹשֶׁה\", לֹא כְּדִבְרֵי ר״א שֶׁאָמַר שֶׁהוּא דָבֵק עִם \"לְמַסְעֵיהֶם\", שֶׁכְּבָר הוֹדִיעָנוּ זֶה: ״עַל פִּי ה' יַחֲנוּ וְעַל פִּי ה' יִסָּעוּ״ (במדבר ט׳:כ׳):"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "THESE ARE THE JOURNEYS. After the vengeance [executed] upon Midian, concerning which the Holy One, blessed be He, told Moses, <i>afterwards shalt thou be gathered unto thy people</i>, and after Moses had apportioned the land of Sihon and Og [to the tribes of Reuben, Gad, and half of the tribe of Menasheh] and they had built the [previously] mentioned cities, he set his mind to write down [the various stages of] the journeyings [in the desert]. His intention in so doing was to inform [future generations] of the loving kindnesses of the Holy One, blessed be He, towards them, for even though He had decreed upon them that they had to move about and wander around in the wilderness, you should not think that they were continually wandering and moving around from place to place without any rest; for throughout all this long [period of] time they only went on forty-two journeys as the Rabbi — Rashi — wrote, [citing] the words of Rabbi Moshe the Preacher.<br>And the Rabbi [Moshe ben Maimon] added in the Moreh Nebuchim another [explanation as to the] benefit [that we derive] from knowledge [of these stages], saying: “There was a very great necessity in mentioning the [stages of the] journeyings. For [although] the miracles and wonders that were done were [recognized as] true ones by all who saw them, in later times these events would be matters of hearsay, and those who hear about them [then] might deny them altogether. Now among the greatest miracles and wonders [related] in the Torah is Israel’s survival in the wilderness for forty years, and finding the manna every day, although these places [where they stayed] are very far from cultivated settlements, and are not natural habitat for human beings, not being a <i>place of seed, or of figs, or of vines, or of pomegranates</i>, and the Torah states, <i>Ye have not eaten bread, neither have ye drunk wine or strong drink</i>. All these [matters] are signs of events of a miraculous nature which were seen by [the human] eye. But the Creator blessed be He, knew that these wonders will be subject to the process which occurs to [all] historical events — that those who hear them will not believe them; and they will think [about these events] that the sojourn of the Israelites in the wilderness was [in a place] near the cultivated settlement, where people can live there, such as the deserts in which the Arabs live today, or [that they stayed in] places where there was plowing and harvesting, or where there were grasses and plants suitable for human consumption, and that there were wells of water in those places. Therefore in order to remove from people’s hearts all such thoughts, and to firmly establish [the truth of] all these miracles, [He recorded] as a [permanent] memorial the [stages of their] journeyings [in the wilderness], so that the future generations would see them and acknowledge the great wonders [entailed] in keeping people alive in such places for forty years.” All these are his words [i.e., the words of Rabbi Moshe ben Maimon].<br>Thus the writing down [the stages of] the journeyings was a commandment of G-d, either for the reasons mentioned above or for some other reasons, [for] a purpose the secret of which has not been revealed to us. For [the expression] <i>by the commandment of the Eternal</i> is connected with [the beginning of that verse], <i>And Moses wrote</i>, unlike the opinion of Rabbi Abraham ibn Ezra who wrote that it is connected with <i>according to their journeys</i>, for Scripture has already informed us of this [fact, saying]: <i>according to the commandment of the Eternal they remained encamped, and according to the commandment of the Eternal they journeyed</i>."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Numbers 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Numbers_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "אלה מסעי בני ישראל וגו' עד וידבר ה' אל משה בערבות מואב. ויש לשאול בפסוקי' האלה שאלות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Numbers 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Numbers_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>אלה מסעי.</b> כאשר חנו בני ישראל בערבות מואב וישבו שם חדשים עד שבנו הערים הנזכרים ולא זזו משם כי אם אחרי מות אהרן כתב משה כל המסעים:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Numbers 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֵלֶּה מַסְעֵי וְגוֹ׳.</b> רַזַ״ל (בראשית רבה יב,ג) אָמְרוּ: כָּל מָקוֹם שֶׁנֶּאֱמַר ״אֵלֶּה״ פָּסַל הַקּוֹדְמִים, וּבְמַה שֶׁלְּפָנֵינוּ לֹא רָאִינוּ שֶׁקָּדְמוּ בַּמַּאֲמָר מַסָּעוֹת זוּלָתָם לוֹמַר שֶׁנִּתְכַּוֵּן הַכָּתוּב לְפָסְלָם. וְהָיָה נִרְאֶה כִּי נִתְכַּוֵּן לִפְסֹל כָּל מַסָּעוֹת זוּלָתָם שֶׁיֶּשְׁנָם בָּעוֹלָם, הֲגַם שֶׁלֹּא הֻזְכְּרוּ. אֶלָּא שֶׁרוֹאַנִי שֶׁלֹּא הָיוּ הַמַּסָּעוֹת לְשֶׁבַח, וּלְוַאי שֶׁלֹּא הָיוּ בָּעוֹלָם, כִּי רֻבָּם הָיוּ לְיִסּוּרִין שֶׁל עֲוֹן הַמְרַגְּלִים. גַּם הַקּוֹדְמִים הָיוּ דֶּרֶךְ רְחוֹקָה לְבַל יִתְּנוּ רֹאשׁ וְיָשׁוּבוּ, דִּכְתִיב (שמות י״ג:י״ז) ״וְלֹא נָחָם אֱלֹהִים דֶּרֶךְ אֶרֶץ פְּלִשְׁתִּים״. הָא לָמַדְתָּ שֶׁלֹּא הָיָה לְרָצוֹן וּלְסֵדֶר הַנָּכוֹן לְמוֹעֲדֵי רָגֶל. גַּם אָמְרוּ רַזַ״ל (ילקוט יתרו רעג) וְזֶה לְשׁוֹנָם: ״וְכָל נְתִיבוֹתֶיהָ שָׁלוֹם״ – בִּקֵּשׁ הַקָּדוֹשׁ בָּרוּךְ הוּא לִתֵּן הַתּוֹרָה לְיִשְׂרָאֵל כְּשֶׁיָּצְאוּ מִמִּצְרַיִם, וְהָיוּ חוֹלְקִין אֵלּוּ עִם אֵלּוּ וְכוּ׳, מַה כְּתִיב ״וַיִּסְעוּ מִסֻּכּוֹת וַיַּחֲנוּ בְאֵיתָם״, הָיוּ נוֹסְעִים בִּמְרִיבָה וְחוֹנִים בִּמְרִיבָה וְכוּ׳, עַד כָּאן. וּכְפֵרוּשׁ זֶה אֵין בְּמַסָּעוֹת אֵלּוּ דָּבָר יְקַר הָעֵרֶךְ לִפְסֹל כָּל זוּלָתָם."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> אלה מסעי בני ישראל, These are the journeys of the children of Israel, etc.</b> We have been told in <i>Bereshit Rabbah</i> 12,3 that the expression אלה is used to separate what follows from something negative which had preceded it, [such as the Tohu Vavohu prior to the story of creation, and Genesis 2,4. Ed.] whereas the expression ואלה establishes a link with what preceded it. It is difficult to see in which way the journeys the Torah tells us about here are supposed to separate from a negative experience which has been described previously. Perhaps the Torah meant to draw a line of distinction between all journeys which occurred in human history, even those which have not been recorded on the one hand, and those of the Jewish people in their Exodus from Egypt on their way to the Holy Land on the other hand. This would be an acceptable reason for writing אלה if these journeys had all been a record of positive achievements. Alas, they were not, far from it! After all, most of these journeys were caused by the sins of the spies! Even a number of the journeys which occurred before the sin of the spies were due to negative rather than positive considerations such as G'd leading the Israelites on detours skirting the land of the Philistines in order to prevent a premature confrontation with the Philistines and possible tragic results (compare Exodus 13,17). G'd had been afraid that the Israelites might appoint an alternate leader and head back to Egypt rather than face the hostile Philistines. Clearly then \"journeys\" had been related to potentially negative experiences long before the incident with the spies. We also have the following comment in <i>Yalkut Shimoni</i> Yitro item 273: \"Proverbs 3,17 describing Torah as כל נתיבותיה שלום, 'all her paths are peace,' is a reference to the time of the Exodus when G'd wanted to give the Torah to the Jewish people immediately.\" This proved impossible as the people were constantly divided, a section wanting to return to Egypt. The <i>Midrash</i> lists the various places where the Israelites rested on their way to the desert of Sinai as constant sources of strife and discontent. All of this is proof that the journeys of the Jewish people were nothing to be proud of and why would the Torah review them here by introducing them with the word אלה?"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Masei, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Masei%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ויסעו ממרה ויבאו אילמה, ובאלים שתים עשרה עינות מים ושבעים תמרים ויחנו שם (במדבר, לג, ט)\""
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Masei, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Masei%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"והורשתם את כל יושבי הארץ מפניכם ואבדתם את כל משכיותם ואת כל צלמי מסכותם תאבדו ואת כל במותם תשמידו\" -- הנה הכתוב הקדים איבוד יושבי הארץ שהם בעלי העבודה זרה קודם איבוד העבודה זרה עצמה, והטעם נראה לי בס\"ד להורות לנו שהאדם צריך להתרחק ולהשמר מן המסבב הרעה, יותר מן הרעה עצמה, יען כי כל עוד שהמסבב קיים -- אע\"פ שהאדם ביטל העבודה זרה שהיא הרעה -- לא עשה כלום, שבנקל תחזור הרעה. וכן כאן ציוה אותם אל תהיו נבהלים ונחפזים בביאתכם יותר על העבודה זרה עצמה להכריתה תחלה, אלא תחילת הכל תכריתו את עובדיה כי הם המסבבים מציאותם בעולם ולכך אצוה אתכם תחלת הכל \"והורשתם את כל יושבי הארץ מפניכם\" ואח\"כ \"ואבדתם את כל משכיותם\" ותטהר הארץ ותשבו עליה לבטח:"
+        }
+      }
+    }
+  ]
+}

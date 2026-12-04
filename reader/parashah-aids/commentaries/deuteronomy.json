@@ -1,0 +1,1101 @@
+{
+  "devarim": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "אָמַר <b>אֵלֶּה הַדְּבָרִים אֲשֶׁר דִּבֶּר מֹשֶׁה אֶל כָּל יִשְׂרָאֵל</b> עַל הַמִּצְוֹת אֲשֶׁר יַזְכִּיר בְּכָל הַסֵּפֶר מִתְּחִלַּת עֲשֶׂרֶת הַדִּבְּרוֹת בְּפָרָשַׁת וָאֶתְחַנַּן כְּמוֹ שֶׁאָמַר (דברים א':ה') הוֹאִיל מֹשֶׁה בֵּאֵר אֶת הַתּוֹרָה הַזֹּאת לֵאמֹר כִּי עַל הַתּוֹרָה יְדַבֵּר וְיֶחְסַר מִפָּסוּק ה' אֱלֹהֵינוּ דִּבֶּר אֵלֵינוּ (דברים א':ו') מִלַּת אֲמִירָה, וְכָמוֹהוּ כִּי נַשַּׁנִי אֱלֹהִים אֶת כָּל עֲמָלִי כִּי הִפְרַנִי אֱלֹהִים (בראשית מא נא נב) כִּי אָמַר. וְשִׁעוּר הַכְּתוּבִים הָאֵלֶּה אֵלֶּה הַמִּצְוֹת אֲשֶׁר דִּבֶּר מֹשֶׁה אֶל כָּל יִשְׂרָאֵל בְּעֵבֶר הַיַּרְדֵּן בְּאַרְבָּעִים שָׁנָה לְצֵאתָם מִמִּצְרַיִם בְּאֶחָד לַחֹדֶשׁ הָעַשְׁתֵּי עָשָׂר כְּכָל אֲשֶׁר צִוָּה ה' אֹתוֹ אֲלֵיהֶם, וְהָיָה זֶה אַחֲרֵי הַכֹּתוֹ אֵת סִיחֹן וְעוֹג בְּאֶרֶץ מוֹאָב שָׁם הוֹאִיל מֹשֶׁה לְבָאֵר לָהֶם הַתּוֹרָה הַזֹּאת לֵאמֹר, וַיֹּאמֶר, ה' אֱלֹהֵינוּ דִּבֶּר אֵלֵינוּ בְּחֹרֵב לֵאמֹר רַב לָכֶם שֶׁבֶת וְגוֹ'. וְהַטַּעַם כִּי כַּאֲשֶׁר הוֹאִיל מֹשֶׁה לְבָאֵר לָהֶם הַמִּצְוֹת אָמַר לָהֶם בִּתְחִלַּת דְּבָרָיו ה' אֱלֹהֵינוּ דִּבֶּר אֵלֵינוּ בְּחֹרֵב אַחֲרֵי שֶׁנָּתַן לָנוּ עֲשֶׂרֶת הַדְּבָרִים שֶׁנִּכְבֹּשׁ הָאָרֶץ מִיָּד וְנַעֲבֹר אֶת הַיַּרְדֵּן, וְחַטֹּאתֵיכֶם גָּרְמוּ לָכֶם זֶה וָזֶה, וְנִמְשְׁכוּ דִּבְרֵי הַפְּתִיחָה הַזֹּאת עַד שֶׁהִשְׁלִים בָּהֶם בַּפָּסוּק וְשָׁמַרְתָּ אֶת חֻקָּיו וְאֶת מִצְוֹתָיו אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם אֲשֶׁר יִיטַב לְךָ וּלְבָנֶיךָ אַחֲרֶיךָ וּלְמַעַן תַּאֲרִיךְ יָמִים עַל הָאֲדָמָה אֲשֶׁר ה' אֱלֹהֶיךָ נֹתֵן לְךָ כָּל הַיָּמִים (דברים ד מ). אָז קָרָא מֹשֶׁה אֶל כָּל יִשְׂרָאֵל אֲשֶׁר הָיוּ לְפָנָיו וְאָמַר (דברים ה א) שְׁמַע יִשְׂרָאֵל אֶת הַחֻקִּים וְאֶת הַמִּשְׁפָּטִים אֲשֶׁר אָנֹכִי דֹּבֵר בְּאָזְנֵיכֶם הַיּוֹם, וְהִתְחִיל בְּבֵאוּר הַתּוֹרָה עֲשֶׂרֶת הַדִּבְּרוֹת שֶׁיִּשְׁמְעוּ אוֹתָם בְּבֵאוּר מִפִּי הַמְקַבֵּל אוֹתָם מִפִּיו שֶׁל הקב\"ה, וְאַחֲרֵי כֵן הוֹדִיעָם יִחוּד הַשֵּׁם שְׁמַע יִשְׂרָאֵל ה' אֱלֹהֵינוּ ה' אֶחָד (דברים ו ד) וְכָל הַמִּצְוֹת שֶׁבַּסֵּפֶר הַזֶּה, וּלְכָךְ יְפָרֵשׁ בְּכָאן <b>אֲשֶׁר דִּבֶּר מֹשֶׁה אֶל כָּל יִשְׂרָאֵל</b> וְשָׁם <b>וַיִּקְרָא מֹשֶׁה אֶל כָּל יִשְׂרָאֵל</b>, כִּי בֵּאוּר הַתּוֹרָה וְתַשְׁלוּם הַמִּצְוֹת צָרִיךְ לִהְיוֹת בְּמַעֲמַד כָּל יִשְׂרָאֵל כַּאֲשֶׁר הָיָה בְּמַתַּן הַתּוֹרָה. וּמִפְּנֵי שֶׁהֶאֱרִיךְ בְּדִבְרֵי הַפְּתִיחָה הַזֹּאת חָזַר הַכָּתוּב לַמָּקוֹם שֶׁפָּסַק בִּתְחִלַּת בֵּאוּר הַתּוֹרָה וְאָמַר (דברים ד מד מה) וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל, אֵלֶּה הָעֵדֹת הַחֻקִּים וְהַמִּשְׁפָּטִים אֲשֶׁר דִּבֶּר מֹשֶׁה אֶל בְּנֵי יִשְׂרָאֵל בְּצֵאתָם מִמִּצְרָיִם, וְהִזְכִּיר (דברים ד מו) כִּי הָיָה בְּעֵבֶר הַיַּרְדֵּן בַּגַּיְא בְּאֶרֶץ סִיחוֹן וְהִיא אֶרֶץ מוֹאָב הַנִּזְכָּר בְּכָאן, כִּי יִשְׂרָאֵל לֹא נִכְנְסוּ לְאֶרֶץ מוֹאָב רַק בְּאוֹתוֹ הַחֵלֶק שֶׁטָּהַר אֲלֵיהֶם בְּסִיחוֹן כְּמוֹ שֶׁנִּתְבָּאֵר בַּסֵּפֶר שֶׁל מַעְלָה (במדבר כא יג). וְהִנֵּה הִזְכִּיר בְּכָאן שְׁנֵי דְּבָרִים, אָמַר שֶׁדִּבֶּר מֹשֶׁה אֶל בְּנֵי יִשְׂרָאֵל כְּכֹל אֲשֶׁר צִוָּה ה' אוֹתוֹ אֲלֵיהֶם וְזֶה רֶמֶז אֶל הַמִּצְוֹת שֶׁיֹּאמַר לָהֶם בַּסֵּפֶר הַזֶּה שֶׁלֹּא נִזְכְּרוּ עַד הֵנָּה בַּתּוֹרָה, וְאָמַר שֶׁהֵם כְּכֹל אֲשֶׁר צִוָּה אֹתוֹ הַשֵּׁם לֹא הוֹסִיף וְלֹא גָּרַע עַל מָה שֶׁנִּצְטַוָּה. וְהִזְכִּיר זֶה בַּעֲבוּר שֶׁלֹּא אָמַר בָּהֶם <b>וַיְדַבֵּר ה' אֶל מֹשֶׁה</b> וְלָכֵן כָּלַל אוֹתָם עַתָּה שֶׁהֵם כֻּלָּם כְּכָל אֲשֶׁר נִצְטַוָּה מִפִּי הקב\"ה וְאָמַר עוֹד כִּי הוֹאִיל מֹשֶׁה בֵּאֵר אֶת הַתּוֹרָה וְזֶה רֶמֶז בַּמִּצְוֹת שֶׁנֶּאֶמְרוּ כְּבָר שֶׁיַּחְזֹר אוֹתָם לְבָאֵר אוֹתָם וּלְחַדֵּשׁ בָּהֶם דְּבָרִים. וְטַעַם <b>הוֹאִיל מֹשֶׁה</b> שֶׁרָצָה לְבָאֵר לָהֶם אֶת הַתּוֹרָה וְהִזְכִּיר כֵּן לְהוֹדִיעַ כִּי מֵעַצְמוֹ רָאָה לַעֲשׂוֹת כֵּן וְלֹא צִוָּהוּ הַשֵּׁם בָּזֶה מִלְּשׁוֹן הוֹאֶל נָא וְלִין (שופטים יט ו) וְלוּ הוֹאַלְנוּ וַנֵּשֶׁב (יהושע ז ז) וְכֵן רַבִּים:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "THESE ARE THE WORDS WHICH MOSES SPOKE UNTO ALL ISRAEL. [The reference is] to the commandments which he will mention in the entire book beginning with the Ten Commandments in the section of <i>Va’ethchanan</i>, as Scripture stated, <i>Moses began explaining this Law, saying</i>, clearly indicating that he is speaking of the Law [which begins with the Ten Commandments in the next section of <i>Va’ethchanan</i>]. And in that case [we must say] that in the [following] verse <i>The Eternal our G-d spoke unto us</i> an introductory expression of “saying.” is omitted. Similarly [there is an omission in the verse] <i>And Joseph called the name of the firstborn Menasheh: ‘for G-d hath made me forget all my toil’ … And the name of the second he called Ephraim: ‘for G-d hath made me fruitful.’</i> Both verses omit the expression “for he [Joseph] said” [<i>that G-d hath made me forget</i> … “for he said” <i>that G-d hath made me fruitful</i>]. And the purport of these verses here is as follows: “These are the commandments which Moses spoke to all Israel beyond the Jordan in the fortieth year from their departure from Egypt on the first day of the eleventh month <i>according to all that the Eternal had commanded him for them</i>, this being after he had smitten Sihon and Og, in the land of Moab, there Moses began to explain to them this Law, as follows. And he said: <i>The Eternal our G-d spoke unto us in Horeb, saying:</i> ‘<i>Ye have dwelt long enough</i> etc.’” And the meaning thereof is that when Moses began explaining the commandments to them, he said to them at the outset of his words: <i>The Eternal our G-d spoke unto us in Horeb</i>, after He gave us the Ten Commandments, [ordering] that we conquer the Land at once and that we cross the Jordan. But your sins caused you this and that consequence [as Moses goes on to relate]. The words of this introduction continue until he concludes with the verse, <i>And thou shalt keep His statutes, and His commandments, which I command thee this day, that it may go well with thee, and with thy children after thee, and that thou mayest prolong thy days upon the Land, which the Eternal thy G-d giveth thee, forever</i>. Then Moses called all Israel that were before him and said, <i>Hear, O Israel, the statutes and the ordinances which I speak in your ears this day</i>, and then began the explanation of the Torah with the Ten Commandments in order that they hear them with the explanation from the mouth of the one who received them from the mouth of the Holy One, blessed be He. Afterwards he informed them of the Unity of G-d, as it is said, <i>Hear, O Israel: the Eternal our G-d, the Eternal is One</i>, and all the commandments in this book. This is why Scripture explained here <i>which Moses spoke unto ‘all’ Israel</i>, and there it is stated, <i>And Moses called unto ‘all’ Israel</i> [emphasizing that <i>all</i> were present], because the explanation of the Torah and the completion of the commandments must be in the presence of “all” Israel just as was the Giving of the Torah [itself on Mount Sinai]. Now, because he [Moses] prolonged the words of this introduction, Scripture [in <i>Va’ethchanan</i> where Moses finally begins explaining “the words” with which he began this opening verse] returned to the place at which it stopped at the beginning of the explanation of the Torah and said, <i>And this is the Law which Moses set before the children of Israel; these are the testimonies, and the statutes, and the ordinances, which Moses spoke unto the children of Israel, when they came forth out of Egypt</i>, and mentioned that it was <i>beyond the Jordan, in the valley over against Beth-peor, in the land of Sihon</i>, this being <i>the land of Moab</i> mentioned here since Israel did not enter the land of Moab except what was made permissible for them by Sihon [who conquered part of Moab and became its ruler, thus removing that territory from the injunction that Israel may not wage war against Moab] as has been explained in the preceding book.<br>Thus Scripture mentioned two things here. [The first thing is:] it stated <i>that Moses spoke unto the children of Israel, according to all that the Eternal had commanded him for them</i>, this being an allusion to the commandments which he would tell them in this book that have not been mentioned thus far in the Torah. And it says that these commandments were exactly as G-d commanded him; he did not add to, or substract from what he had been commanded. It was necessary that this be stated [i.e., that Moses spoke <i>according to all that the Eternal had commanded him</i>] because Scripture does not state of them “And the Eternal spoke unto Moses;” therefore it included them now, [emphasizing] that they were all according to what he was commanded from the mouth of the Holy One, blessed be He. [The second thing is:] it further stated that <i>Moses began explaining this Law</i>, this being an allusion to the commandments which were already declared, that he would repeat them in order to clarify them further and to give additional instruction about them. And the meaning of the expression <i>ho’il Mosheh</i> is that “Moses wished” to explain the Torah to them. This is said to inform us that Moses saw fit to do so although G-d had not yet commanded him thereon [but afterwards, when He commanded him to write down the whole Torah, G-d Himself said all these words that were originally spoken by Moses; and Moses wrote them as he was commanded. Hence there is no difference between the first four books of the Torah and this fifth book, Deuteronomy, as all are equally the word of G-d]. The word <i>ho’il</i> is thus related to the expressions: <i>‘ho’el na’</i> (<i>be willing, I pray thee</i>), <i>and tarry all night;</i> <i>would that ‘ho’alnu’</i> (<i>we had been willing</i>) <i>and dwelt beyond the Jordan</i>, and so also many similar expressions."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "אלה הדברי' וגו' עד באר את התורה הזאת למה שעייננו בפסוקי' האלה מצאנו ראינו כי הנה אמרו אלה הדברי' אשר דבר משה אין ראוי שנפרשהו על המצות. כי אלה לא יקראו דברי משה. כי הם דברי הקב\"ה. כאמרו את הדברי' האלה דבר ה' אל כל קהלכם אבל הדברים אשר דבר משה הם הספורי' והתוכחות הטענות אשר עשה מעצמו הקדמה לביאור המצות. כי משה מעצמו דבר אותם וראתה החכמה האלהית יתברך לצוות שיכתבו על ספר כשאר חלקי התורה. והוא למה שמצינו בפסוק הראשון הזה. עבר הירדן. ובמדבר. ובערבה. וסוף. ופארן. וחצרות. וכלם שמות המקומו' אשר עברו בהם ישראל ראוי שנגזר שתופל ולבן. ודי זהב. הם ג\"כ מקומות. עם היות שבמסעות לא נזכרו באותן השמות כי מאשר באו תופל ודי זהב בתוך שמות מקומות ידועים. ראוי שילמד הסתום מן המפורש ויהיו כלם מקומות כדברי הראב\"ע ז\"ל. ואתה תדע ממה שהבאתי בהקדמת הספר שזה דברי משה אשר מפאת עצמו לעם. ולכן באו בלשון מדבר בעדו. והנה ג\"כ באו בתוך דבריו דברים בלשון נסתר כשלישי המדבר. כמו הפסוקים האלה שבאו בהקדמת הספר הזה. אלה הדברי' וגו'. אחד עשר וגו'. ויהי בעשתי עשר וגו'. עד הואיל משה באר את התורה הזאת. שהם עדות התורה האלהית המעידה על דברי משה ועל דברי העם כיתר הדברים שבשאר הספרים שנאמרו ג\"כ בלשון נסתר. וכמוהו בפרשת ואתחנן אז יבדיל משה. וזאת הברכה ויתר הפסוקי' שבסוף התורה שכלם הם דברי הגבור'. שאמר למשה כן דרך עדות ואמות מה שהיה:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>יש</b> אומרים כי טעם אחד עשר יום מחורב דרך הר שעיר והנה הם הלכו במדבר ארבעים שנה וזה פי' ויהי בארבעים שנה. ואלה טעו כי עד קדש ברנע באו בשנה השנית רק ויהי בארבעים שנה דבק עם דבר משה והישר בעיני שפירושו אלה הדברים שהם דברי המצות הכתובים בפרשת ראה אנכי ושופטים וכי תצא והיה כי תבא כבר אמר אותם כאשר היו במדבר ויהי' דבר משה מושך עצמו ואחר עמו וכן הוא דבר משה במדבר בערבה מול סוף מיום שנסעו מסיני:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֵלֶּה הַדְּבָרִים וְגוֹ׳.</b> ״אֵלֶּה״ מִעֵט הַקּוֹדֵם, פֵּרוּשׁ, לְפִי שֶׁאָמַר ״אֲשֶׁר דִּבֶּר מֹשֶׁה״ שֶׁהֵם דִּבְרֵי עַצְמוֹ, שֶׁכָּל הַסֵּפֶר תּוֹכָחוֹת הֵם וּמוּסָר מִמֹּשֶׁה לָעוֹבֵר פִּי ה׳, וְאָמְרוּ זִכְרוֹנָם לִבְרָכָה (מגילה לא:) קְלָלוֹת שֶׁבְּמִשְׁנֵה תּוֹרָה מֹשֶׁה מִפִּי עַצְמוֹ אֲמָרָן, וַאֲפִלּוּ מַה שֶׁחָזַר וּפֵרֵשׁ מַאַמְרֵי ה׳ הַקּוֹדְמִין לֹא נִצְטַוָּה עֲשׂוֹת כֵּן אֶלָּא מֵעַצְמוֹ חָזַר הַדְּבָרִים, וְחָשׁ הַכָּתוּב לוֹמַר כִּי כְּדֶרֶךְ שֶׁאָמַר מֹשֶׁה מִפִּי עַצְמוֹ דְּבָרִים כָּאֵלֶּה, כְּמוֹ כֵן בַּמַּאֲמָרִים הַקּוֹדְמִין אָמַר מֹשֶׁה מִפִּי עַצְמוֹ אֵיזֶה דָּבָר, לָזֶה אָמַר <b>אֵלֶּה הַדְּבָרִים</b> פֵּרוּשׁ, אֵלֶּה לְבַד הֵם הַדְּבָרִים אֲשֶׁר דִּבֶּר מֹשֶׁה דִּבְרֵי עַצְמוֹ, אֲבָל כָּל הַקּוֹדֵם בְּאַרְבַּעַת חוּמָּשִׁים לֹא אָמַר אֲפִלּוּ אוֹת אַחַת מֵעַצְמוֹ, אֶלָּא הַדְּבָרִים שֶׁיָּצְאוּ מִפִּי הַמְּצַוֶּה כְּצוּרָתָן בְּלֹא שׁוּם שִׁנּוּי אֲפִלּוּ אוֹת אַחַת יְתֵרָה אוֹ חֲסֵרָה."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> אלה הדברים, These are the words, etc.</b> The word אלה is restrictive, especially in regard to what has been written previously. Seeing Moses recorded in this Book only words which he had spoken on his own initiative, the Torah wishes to emphasise that only the words of admonition recorded in this Book were spoken by Moses on his own initiative. We are told in <i>Megillah</i> 31 that Moses personally composed the curses recorded in this Book, and that even legislation which Moses repeated in this Book he had not been commanded to repeat but did so of his own volition. The Torah was concerned that we might conclude that just as Moses had felt free to say things of his own volition in this Book he might have done so in the previous four Books. This is why this Book commences with the words אלה הדברים, \"only these are the words Moses spoke of his own volition, none other.\""
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Devarim, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Devarim%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"אתם עוברים בגבול אחיכם בני עשו היושבים בשעיר וייראו מכם ונשמרתם מאד, אל תתגרו בם כי לא אתן לכם מארצם עד מדרך כף רגל וכו'\", נראה לי בס\"ד על פי הקדמה ידועה שכתבו המפרשים בשם חז\"ל דיעקב אבינו ע\"ה לקח חלקו ניסן אייר סיון, ועשו תמוז אב אלול, אך נתגבר יעקב אבינו ע\"ה עליו וחטף ממנו את אלול ונשאר בידו תמוז ואב בלבד ולכך שלט בהם בזמן החרבן והרע לישראל בהם. אך לעתיד גם שתים אלו יקחו ממנו וישלטו בהם ישראל ויהיו שני חדשים אלו ימים טובים לישראל עד כאן דבריהם. גם ידוע מה שכתבו המקובלים ז\"ל דקליפת עשו תפול בזמן שיקח ממנו יעקב אבינו ע\"ה אות וא\"ו שהיא בסוף שמו וישאר בו עש ואז יתקיים בו (ישעיהו נ, ט) \"עש יאכלם\". גם ידוע מה שאמרו רבותינו ז\"ל במדרש רבא \"מאד - זה היצר הרע\"."
+        }
+      }
+    }
+  ],
+  "vaetchanan": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 3:23:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_3%3A23%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וָאֶתְחַנַּן אֶל ה' בָּעֵת הַהִוא לֵאמֹר</b>, כַּאֲשֶׁר הִזְכִּיר כִּבּוּשׁ אֶרֶץ סִיחוֹן וְעוֹג וְאָמַר (דברים ג':כ\"א) וְאֶת יְהוֹשׁוּעַ צִוֵּיתִי בָּעֵת הַהִיא, הִזְכִּיר כִּי אֲנִי לֹא אֶעֱבֹר שָׁם, כִּי הִתְחַנַּנְתִּי אֶל הַשֵּׁם הַנִּכְבָּד וְלֹא שָׁמַע אֵלַי, וְצִוָּה אוֹתִי לְחַזֵּק אֶת יְהוֹשֻׁעַ כִּי הוּא יַעֲבֹר. וְטַעַם בָּעֵת הַהִיא, רֶמֶז לְעֵת הַגְּזֵרָה שֶׁהִזְכִּיר (דברים א':ל\"ז) גַּם בִּי הִתְאַנַּף ה', וְלֹא נִזְכְּרָה שָׁם הַתְּחִנָּה בְּיוֹם הַמַּעֲשֶׂה. וְהַנָּכוֹן כִּי <b>בָּעֵת הַהִיא</b> בָּעֵת הַנִּזְכֶּרֶת שֶׁכָּבַשְׁתִּי סִיחוֹן וְעוֹג וְהִתְחַלְתִּי לְהִלָּחֵם בָּעֲמָמִין שֶׁנִּתְּנוּ לְיִשְׂרָאֵל וְחִלַּקְתִּי הָאָרֶץ לִשְׁנֵי הַשְּׁבָטִים, וְהָיָה זֶה כַּאֲשֶׁר נֶאֱמַר לוֹ (במדבר כז יב) עֲלֵה אֶל הַר הָעֲבָרִים הַזֶּה, כִּי אָז בִּקֵּשׁ רַחֲמִים עַל הַדָּבָר וְהִתְחַנֵּן הַתְּחִנָּה הַזֹּאת, וְכַאֲשֶׁר לֹא שָׁמַע הַשֵּׁם בְּקוֹלוֹ חָזַר וְהִתְפַּלֵּל, יִפְקֹד ה' אֱלֹהֵי הָרוּחֹת לְכָל בָּשָׂר אִישׁ עַל הָעֵדָה, כְּמוֹ שֶׁנִּזְכַּר שָׁם (דברים ג':ט\"ז), וְזֶהוּ וְצַו אֶת יְהוֹשֻׁעַ (דברים ג':כ\"ח). אֲבָל הִזְכִּיר שָׁם הַתְּפִלָּה אֲשֶׁר נַעֲנָה עָלֶיהָ, וְכָאן הִזְכִּיר זֶה לְהוֹדִיעַ כִּי הָאָרֶץ הָיְתָה חֲבִיבָה עָלָיו מְאֹד וְלֹא זָכָה אֵלֶיהָ בַּעֲבוּרָם, וְכָל זֶה מִתּוֹכְחוֹתָיו:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND I BESOUGHT THE ETERNAL AT THAT TIME, SAYING. [The time referred to, is] when Moses mentioned the conquest of the lands of Sihon and Og. He said, <i>And I commanded Joshua at that time</i>, intimating, that “I [Moses] will not go over there, for I besought <i>the Glorious Name</i> [to rescind the decree forbidding me to enter the Land], but He hearkened not to me and He commanded me to charge Joshua, <i>for he shall go over before this people.”</i><br>The purport of the expression <i>at that time</i> is that it alludes to the time of the decree that he mentioned, <i>Also the Eternal was angry with me</i> [<i>for your sakes, saying: ‘Thou shalt not go in thither</i>’], though [Moses’] supplication is not mentioned there on the day of that event. The correct interpretation, however, is that the expression <i>at that time</i> refers to the time mentioned: “when I conquered Sihon and Og and I began to war against the nations given to Israel and I allocated the land to the two tribes [Reuben and Gad].” In that case, this supplication [referred to here] was offered when it was said to Moses, <i>Get thee up into this mountain of A barim</i>, for it was then that he sought mercy in the matter and entreated this supplication. And when G-d did not hearken to his voice, he again prayed, <i>Let the Eternal, the G-d of the spirits of all flesh, set a man over the congregation</i>, as is mentioned there. It is this verse, <i>And charge Joshua</i> [that constitutes the answer to Moses’ second request]. Now, there [in the Book of Numbers] Scripture mentioned the <i>prayer</i> on which he was affirmatively answered [namely, the appointment of a successor] and here he mentioned this [unsuccessful prayer] in order to inform the people that, although the Land was beloved to him, he did not merit [to enter] it because of them. All this was part of his reproof."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 4:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_4%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "ועתה ישראל שמע אל החקים וגו' עד רק השמר לך ואחר שמשה רבינו עליו השלום ברצותו לבאר את התורה ואת המצות רצה להקדים לביאורם הספורים אשר קדמו מהסבה אשר זכרתי. התחיל עתה לדבר מהמצות ושלמותם וענשם באמרו ועתה ישראל שמע אל החקים. ר\"ל ועתה ישראל אחרי שכבר הסירותי מלבך המחשבות הכוזבות שהיה אפשר שיעלו בדעתך על שכר המצות והוכחתי היות ירושת הארץ דבר מצרן סגוליי בכם ראוי שתשמע אל החקים והמשפטים אשר אנכי מלמד אתכם לעשות. ר\"ל שאין הלמוד תכלית הידיעה בהם כי אם לתכלית המעשה. וכל זה כדי שתחיו ובאתם וירשתם את הארץ אשר ה' אלהיכם נותן לכם. ולא תהיו כדור המדבר שמתו בו ולא נכנסו לארץ. ולפי שאמר אשר אנכי מלמד אתכם. אמר אליהם שלא יחשבו שהמצות ההם אשר ילמדם הם אנושיות מדעתו ולכן כל חכם לב יגבר בלבו להוסיף עליהם או לגרוע. וזהו לא תוסיפו כל הדבר אשר אנכי מצוה אתכם ולא תגרעו ממנו. ונתן הסבה בזה לשמור את מצות ה' אלהיכם. רוצה לומר שהמצות הן אלהיות שהן מה' עם היותו ע\"ה הוא השליח בהן והביא ראיה בדבר מענין בעל פעור שראו בעיניהם והוא שכל האיש אשר הלך אחרי בעל פעור השמידו השם יתברך. ואמר זה כנגד זמרי בן סלוא שאמר למרע\"ה בהקריבו לפניו את המדינית זו אסורה או מותרת א\"ת שהיא אסורה בת יתרו מי התירה לך כבמדבר רבה פ' כ' לפי שהיה הרשע ההוא מספק במצות וחושב שהיו אנושיות מדעת מרע\"ה לא אלהיות. ולכן השמידו השם יתברך. אמנם אותם ששמרו כל אשר צוה אליהם מרע\"ה שבעבור זה היו דבקים בה' אלהיהם ולא גרעו ולא הוסיפו מן המצות היו חיים עד היום הזה. והוא ממה שיורה שדברי מרע\"ה ומצותיו כלם היו אלהיות ולזה אמר כדרך תולדה היוצאת מן הדברים ראה למדתי אתכם חקים ומשפטים כאשר צוני ה' אלהי. רוצה לומר ראה א\"כ ישראל מהנסיון הזה אשר ראיתם בבעל פעור שהחקים והמשפטים אשר למדתי אתכם אינם מדעתי אבל היו כאשר צוני ה' אלהי ולכן ראוי שתשמרו ועשיתם אותם מבלי תוספת וחסרון. והנה אמר חקים ומשפטים בלבד לפי שהמצות יש להם שמות מתחלפות מבחינות שונות. כי פעמים נקראים מצות לפי שצוה השם יתברך בהם. ופעמים נקראים תורה לפי שהם הוראת הדרך הישר להצלחתנו. ופעמים נקראים עדות להיותם זכר ועדות לחדוש העולם וליציאת מצרים ושאר האמתיות שהעידה התורה עליהם. האמנם כבר יוכללו כל המצות בהיות טעמם נעלם בלתי נודע. או נגלה ונודע. והם החקים שאין טעמם מושג אצלנו. והמשפטים שהם המצות שטעמם נודע. ולפי שאין אמצעי בין החיוב והשלילה לא היו חקים ומשפטים כוללים אל המצות. והנה אמר ושמרתם ועשיתם כי היא חכמתכם ובינתכם. להגיד כי המצות מצד עצמם ראוי שישמרו אותם לשלמותם כ\"ש כאשר יצטרף לזה שלמות המצוה ית'. והוא אמרו ושמרתם ועשיתם כי היא חכמתכם ובינתכם לעיני העמים. רוצה לומר שבשמירת המצוה תחשבו חכמים ונבונים בעיניהם. ולפי שזה יקשה בענין החקים. שיחשב הפועל אותם מאיש שוגה ומפתי וחסר דעת. אחרי היותו עושה דבר שאין לו טעם שכלי. לכן ראה להוכיח הדבר בהם. שעם היות שהחקים אין להם טעם הנה העמים אשר ישמעון את החקים האלה יאמרו בלי ספק רק עם חכם ונבון הגוי הגדול הזה. לפי שיראו התועלת הנמשך מפועל החוקים ההם היותו גדול ועצום בקנין הדבקות האלהי. וזהו אמרו ומי גוי גדול אשר לו אלהים קרובים אליו כה' אלהינו בכל קראנו אליו. וענין זה הוא כי כל פעל שיעשה האדם. ויהיה זה בלתי נוהג לדרך ההקש. הנה יהיה מיוחס בעיני רואיו באחד מב' פנים. אם שיוחס לשוטה וסכל. אם לא יראה ממנו תועלת מבואר. ואם שיחשב לחכם מופלג אם יראה שמאותו פועל ימשך טובה גדולה ותועלת עצום גם כי הפועל ההוא בלתי מסכים אל השכל כי כמו שהרופא המרפא החולי המסוכן בדבר קל בלתי מתיחס אליו יחשב לרב חכמתו ועמקה. כן בראות העמים שישראל בעשיית החוקים שאין להם טעם ידבקו באלהי ית' ויהיו קרובים אליו. יגזרו אומר שבלי ספק החקים ההם עם היות טעמם נעלם מעיניהם הנה יש בהם חכמה מופלגת וטעמים גדולים יורה עליו עוצם התועלת ההוא היוצא מהם. והנה אמר הגוי הגדול הזה כי מי גוי גדול. כי לא תמצא החכמה כי אם במתי מעט אנשים רשומים. וכמאמר המשורר (תהלים פ\"ז) אזכיר רהב ובבל ליודעי הנה פלשת וצור עם כוש זה יולד שם. רוצה לומר שהנולדים בהם אנשי חכמה היו אנשים מועטים. וכ\"ש הדבקות עם הנבדל כי לא יזכה אליו כי אם אחד מעיר ושנים ממשפחה. אמנם באומה הזאת עם היותו גוי גדול. יהיה מהתימה היותו כלו חכם ונבון ובהיותו גדול אחד כי כלם דבקים באלהיהם בכל קראם אליו. זהו מאמר המשורר (תהלים פ\"ז ה') ולציון יאמר איש ואיש יולד בה. רוצה לומר שהיו נולדים בה אנשים רבים מהחכמים מה שלא היה בשאר האומות. והנה נתן עוד טענה אחרת להוכיח שלמות החקים באמרו ומי גוי גדול אשר לו חקים ומשפטים צדיקים ככל התורה הזאת. רוצה לומר שהאומות לא ילעיגו אל החקים אחרי ראותם שהמשפטים שטעמם ידוע הם צדיקיים ומפני זה יחשבו שהחקים הם צדיקים גם כן אע\"פ שלא ישיגו את טעמם כי כמו שהאדם בעשותו פעולות רבות כפי התבונה והשכל כשיראו אותו עושה מעשה שאין טעמו נודע ראוי לחשוב שזה גם הוא לפי שכלו עם היות ענינו וטעמו נעלם. ככה בענין המצות בראות האומות שהמשפטים הם כלם צדיקים יגזרו אומר שגם החוקים המעורבים עמהם הם צדיקים אם לא שצדקתם וטעמם נעלם ובלתי ידוע. וכמו שכתב הרב רבינו ניסים. ולזה צרף בכתוב הזה חקים ומשפטים כאלו אמר ומי גוי גדול שיש לו חקים שיש להם גם כן משפטים שאותם המשפטים הם צדיקים ככל התורה אשר אנכי נותן לפניכם היום רוצה לומר אותם אשר אנכי מלמד אתכם בבחינות עצמם לא עדיין בבחינת היותם אליו יתברך. שזהו בלי ספק רוצה לומר צדקת המשפטים יורה על צדקת החקים ויושרם הנה אם כן צוה להם ראשונה שישמרו החקים והמשפטים שהם כוללים כל המצות לפי שהמצות מפאת עצמם הם שלמות ורבי החכמה והתבונה ואף החקים שאין טעמם נודע יורו על החכמה כפי התועלת היוצא מהם וכפי צדקת המשפטים המעורבים עמהם. ואחרי שהוכיח שלמות המצות מצד עצמם מהטענות האלה. הוכיח שלמותם מצד הבורא יתברך המצוה אותם. והוא אמרו רק השמר לך ושמור נפשך מאד וגו' יום אשר עמדת לפני ה' אלהיך בחורב וכמו שנפרש. והותרו בזה הספק הז' בקשור עיניכם הרואות עם מה שהזהיר לא תוסיף על הדבר. וגם הספק הח' למה בתחלה זכר חקים ומשפטים ואחר כך אמר חקים בלבד. אשר ישמעון את כל החקים האלה ובסוף חזר לומר חקים ומשפטים צדיקים:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 3:23:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_3%3A23%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>ואתחנן.</b> הטעם וכבר התחננתי כי כאשר הזכיר יהושע ואמר צויתיו בעבור כי אינני עובר עמכם כי התחננתי לשם לעבור עמכם בעבור כי לגדולת השם אין חקר וחדשים לבקרים רבה אמונתך:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 3:23:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_3%3A23%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וָאֶתְחַנַּן אֶל ה׳ בָּעֵת הַהִוא לֵאמֹר.</b> צָרִיךְ לָדַעַת אָמְרוֹ <b>בָּעֵת הַהִוא.</b> וְרַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה אָמְרוּ (ספרי דברים כו) כְּשֶׁרָאָה שֶׁנָּפַל סִיחוֹן וְעוֹג לְפָנָיו וְכוּ׳, לְדִבְרֵיהֶם חוֹזֵר לְמַה שֶׁלְּפָנָיו שֶׁהִיא מִלְחֶמֶת סִיחוֹן וְעוֹג, וּלְפִי זֶה טַעַם הַמַּאֲמָר לוֹמַר שֶׁזּוּלַת מַה שֶׁהָיָה בָּעֵת הַהִיא לֹא הָיִיתִי מִתְפַּלֵּל כִּי הַגְּזֵרָה כְּבָר נִגְזְרָה."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> ואתחנן אל ה׳ בעת ההיא לאמור, \"I pleaded with G'd at that time, saying, etc.\"</b> Why did Moses have to say \"at that time?\" <i>Sifri</i> writes that when Moses saw how Sichon and Og had fallen, he believed that the fact that he had lived to see this was proof that G'd had relented in His decree against him and that this was an opportune time to plead to be allowed to enter the West Bank. If we accept this interpretation the words בעת ההיא refer to the time of the wars with Sichon and Og. Moses excused himself saying that had it not been for what he had been allowed to witness at that time he would not have pleaded for G'd to rescind His decision seeing he was aware that the decree was final."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Vaetchanan, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Vaetchanan%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "ושמרת את המצוה ואת החוקים ואת המשפטים אשר אנכי מצוך היום לעשותם (דברים ז, יא), נראה לי בס\"ד דידוע תרי\"ג מצות הם שלשה מינים יש נקראים חוקים שאין להם טעם ואין השכל מחייב אותם, ויש נקראים מצות בסתם שיש להם טעם, אך אין השכל מחייב אותם שאם לא ציונו השם יתברך לא היינו עושים אותם מדעתינו, ויש נקראים משפטים שיש להם טעם והשכל מחייב אותם שגם אם לא היינו מצווים מאת השם יתברך היינו מחויבים לקיימם מדעתנו וידוע דאי אפשר לאדם אחד לקיים כל התרי\"ג מצות בפועל אך ע\"י המחשבה שהוא יושב ומצפה אימתי תבוא לידי מצוה זו ואקיימנה או הלואי שהייתי שייך במצוה זו ואקיימנה נחשב לו בזה כאלו קיים כולם ולפי זה אפשר שביום אחד יקיים האדם כל תרי\"ג מצות אם יהיה מחשב על כל מצוה בפני עצמה וזה שכתוב \"ושמרת את המצוה\" מלשון \"ואביו שמר את הדבר\" (בראשית לז, יא) שתהיה מצפה למין הנקרא בשם מצוה בסתם ולמין הנקרא בשם חוקים ולמין הנקרא בשם משפטים דאלו הם כללות כל תרי\"ג מצות הנה בזה תרויח אפילו היום הזה כלומר ביום אחד בלבד נחשב לך כאלו עשיתם בפועל:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Vaetchanan, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Vaetchanan%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ויצונו ה' לעשות את כל החוקים האלה ליראה את ה' אלהינו לטוב לנו כל הימים לחיותנו כהיום הזה וצדקה תהיה לנו וכו'\" נראה לי בס\"ד אמרו רבותינו ז\"ל \"השמש נקראת יום\". גם ידוע מה שאמרו חכמי הטבע כי מהלך השמש ממזרח למערב הוא נגדיי אליה ורק היא הולכת לקיים רצון הבורא שגזר עליה מהלך זה ואע\"פ שהוא נגדיי לטבעה, וכתבו כן הוא דרכן ומהלכן של צדיקים במעשה המצות שאע\"פ שהם נגדיים אל טבע חומר האנושי עם כל זה הם עושים בשמחה המצות כדי לעשות רצון הבורא ונמצא הם דוגמת השמש. ולכך כתיב \"ואוהביו כצאת השמש בגבורתו\". וזה שאמר \"ויצונו ה' לעושת את כל החוקים וכו'\" בשביל \"לטוב לנו כל הימים לחיותנו\" חיות הנפש וטובת הנפש. ועסקינו בהם מצד הגוף דומה \"כהיום הזה\" הוא השמש הנקרא יום שהוא מהלכו ועסקו נגדיי אל טבעו, כן גופינו בעסק זה של החוקים הוא נגדיי אל טבעו ומחמת כן \"וצדקה לנו\" רוצה לומר קבלת שכר הנקרא בשם צדקה יהיה לנו על המצות מאחר שאנחנו עוסקים בדבר שהוא נגדיי אל טבעינו על כן יש לנו יתרון שראוי לקבל שכר:"
+        }
+      }
+    },
+    {
+      "en": "Rambam · Mishneh Torah",
+      "he": "רמב״ם · משנה תורה",
+      "ref": "Mishneh Torah, Reading the Shema 1:1",
+      "kind": "halakhah",
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Reading_the_Shema_1%3A1",
+      "versions": {
+        "he": {
+          "title": "Wikisource Mishneh Torah",
+          "source": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+          "license": "CC-BY-SA",
+          "text": "פעמים בכל יום קוראין ק\"ש בערב ובבקר שנאמר ובשכבך ובקומך בשעה שדרך בני אדם שוכבין וזה הוא לילה ובשעה שדרך בני אדם עומדין וזה הוא יום."
+        }
+      }
+    }
+  ],
+  "eikev": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 7:12:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_7%3A12%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "טַעַם <b>עֵקֶב</b>, כְּמוֹ בַּעֲבוּר, וְכֵן עֵקֶב אֲשֶׁר שָׁמַע אַבְרָהָם בְּקֹלִי (בראשית כו ה), וְכָתַב רַשִׁ\"י (רש\"י על דברים ז':י\"ב) אִם הַמִּצְוֹת הַקַּלּוֹת שֶׁאָדָם דָּשׁ בַּעֲקֵבָיו תִּשְׁמָעוּן יִשְׁמֹר לְךָ הַשֵּׁם הַבְטָחָתוֹ. וְהִזְכִּיר הַכָּתוּב הַמִּשְׁפָּטִים, אוּלַי יַזְהִיר בַּמִּשְׁפָּטִים הַקַּלִּים כְּדִינֵי מָמוֹנוֹת שֶׁלֹּא יִבְזוּ אוֹתָם. וְהַמְּפָרְשִׁים אָמְרוּ כִּי טַעַם <b>עֵקֶב</b> שָׂכָר בָּאַחֲרִית, וְכֵן בְּשָׁמְרָם עֵקֶב רָב (תהלים יט יב), יֹאמַר וְהָיָה אַחֲרִית תִּשְׁמְעוּן הַמִּשְׁפָּטִים וְתִשְׁמְרוּ אוֹתָם שֶׁיִּשְׁמֹר הַשֵּׁם לְךָ אֶת הַבְּרִית וְהַחֶסֶד, וַאֲהֵבְךָ. וְנָכוֹן הוּא, כִּי יִקְרְאוּ בִּלְשׁוֹן הַקֹּדֶשׁ תְּחִלַּת כָּל דָּבָר בִּלְשׁוֹן <b>רֹאשׁ</b>, כְּעִנְיַן רֹאשׁ דְּבָרְךָ אֱמֶת (שם קיט קס), וְכֵן גְּדוֹל הַדּוֹר רֹאשׁ הָעָם (במדבר כה ד), וְהַמְּשֻׁבָּח רֹאשׁ בְּשָׂמִים (שיר השירים ד יד), וְכֵן יִקְרְאוּ אַחֲרִית כָּל דָּבָר <b>עֵקֶב</b>, כִּי הַלָּשׁוֹן יִתְפֹּס דִּמְיוֹנוֹ בְּאָדָם, וְהָרֹאשׁ תְּחִלָּה וְהֶעָקֵב בּוֹ אַחֲרִית וָסוֹף. וְכֵן יֹאמַר הַכָּתוּב (להלן כח יג מד) לְרֹאשׁ וּלְזָנָב, לְדִמְיוֹן גּוּף בְּהֵמָה. וְאוּנְקְלוֹס (תרגום אונקלוס על דברים ז':י\"ב) תִּרְגֵּם חֲלָף, כְּמוֹ חֵלֶף עֲבֹדַתְכֶם (במדבר יח לא), עֲשָׂאוֹ לְשׁוֹן סִבּוּב, נִגְזַר מִן וְהָיָה הֶעָקֹב לְמִישׁוֹר (ישעיהו מ ד), הַדֶּרֶךְ הַמְּעֻקָּל הַהֹלֵךְ סָבִיב סָבִיב, וְכֵן עֲקֻבָּה מִדָּם (הושע ו ח), מְסֻבֶּבֶת וּמֻקֶּפֶת, יֹאמַר וְהָיָה סִבַּת שִׁמְעֲכֶם הַמִּשְׁפָּטִים וַעֲשׂוֹתְכֶם אוֹתָם שֶׁיִּשְׁמֹר הַשֵּׁם לָכֶם בְּרִיתוֹ. וְיָפֶה פֵּרֵשׁ, וְדוֹמֶה לָזֶה בִּגְלַל הַדָּבָר הַזֶּה (דברים ט\"ו:י'), בְּסִבָּתוֹ, מִלְּשׁוֹן וְגָלְלוּ אֶת הָאֶבֶן (בראשית כט ג). וְכֵן עַל דַּעְתִּי כָּל לְשׁוֹן עֲקִיבָה גִּלְגּוּל וְסִבּוּב, עָקוֹב הַלֵּב (ירמיהו יז ט), וַיַּעְקְבֵנִי זֶה פַעֲמַיִם (בראשית כז לו), וְיֵהוּא עָשָׂה בְּעָקְבָּה (מלכים ב י יט), עִנְיַן גִּלְגּוּלִין וְסִבּוֹת, וְלָכֵן יִקְרְאוּ יַעֲקֹב <b>יְשֻׁרוּן</b>, כִּי הֵפֶךְ הֶעָקֹב מִישׁוֹר. וְכֵן אֲחוֹרֵי הָרֶגֶל שֶׁנִּקְרָא עֵקֶב, וְיָדוֹ אֹחֶזֶת בַּעֲקֵב עֵשָׂו (בראשית כה כו), יִקְרָאֶנּוּ כֵן בַּעֲבוּר הֱיוֹתוֹ מְעֻגָּל, כַּאֲשֶׁר יִקְרָא הַלָּשׁוֹן אֶמְצַע הַיָּד וְהָרֶגֶל <b>כַּפּוֹת</b>, בַּעֲבוּר הֱיוֹתָם כְּמוֹ כַּפּוֹת הַזָּהָב. וּמֻרְגָּל הוּא בַּלָּשׁוֹן, כְּמוֹ שֶׁאָמְרוּ בְּסִפְרֵי (ברכה ב) מִימִינוֹ אֵשׁ דָּת לָמוֹ (דברים ל\"ג:ב'), כְּשֶׁהָיָה יוֹצֵא הַדִּבּוּר מִפִּי הקב\"ה הָיָה יוֹצֵא דֶּרֶךְ יְמִינוֹ שֶׁל קֹדֶשׁ לִשְׂמֹאלָן שֶׁל יִשְׂרָאֵל, וְעוֹקֵב אֶת מַחֲנֵה יִשְׂרָאֵל שְׁנֵים עָשָׂר מִיל עַל שְׁנֵים עָשָׂר מִיל, כְּלוֹמַר מַקִּיף. וְכֵן לְשׁוֹנָם (ב\"ק קיג) בָּאִים עָלָיו בַּעֲקִיפִין, בְּסִבּוֹת וְגִלְגּוּלִין, כְּמוֹ עֲקִיבִין, שֶׁשְּׁתֵּי הָאוֹתִיּוֹת הָאֵלֶּה שָׁווֹת לָהֶן כַּאֲשֶׁר פֵּרַשְׁתִּי כְּבָר (ויקרא יט כ). וְהִזְכִּיר אֶת הַמִּשְׁפָּטִים הָאֵלֶּה, לְהַזְהִיר מְאֹד בַּמִּשְׁפָּטִים, כִּי לֹא יִהְיֶה עַם רַב כֻּלּוֹ נִזְהָר בַּמִּצְוֹת כֻּלָּן שֶׁלֹּא יֶחֶטְאוּ בָּהֶן כְּלָל, רַק בַּמִּשְׁפָּטִים יַעֲמִידוּ הַתּוֹרָה, כְּמוֹ שֶׁנֶּאֱמַר בָּהֶן (דברים כ\"א:כ\"א) וְכָל יִשְׂרָאֵל יִשְׁמְעוּ וְיִרָאוּ. וְעוֹד כִּי רַבִּים יְרַחֲמוּ מִלִּסְקֹל הָאִישׁ וְלִשְׂרֹף אוֹתוֹ אַחֲרֵי שֶׁנַּעֲשֵׂית הָעֲבֵרָה, כְּמוֹ שֶׁנֶּאֱמַר (דברים י\"ט:י\"ג) לֹא תָחוֹס עֵינְךָ, וְעוֹד שֶׁיִּירְאוּ מִן הַתַּקִּיפִים וּמִן הַמַּטְעִים, כְּמוֹ שֶׁאָמַר (דברים א':י\"ז) לֹא תָגוּרוּ מִפְּנֵי אִישׁ כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא, וְאָמַר בִּנְבִיא הַשֶּׁקֶר (דברים י\"ח:כ\"ב) לֹא תָגוּר מִמֶּנּוּ, וְהִזְכִּיר כָּל אֵלֶּה בַּמֵּסִית (דברים י\"ג:ט'), לֹא תֹאבֶה לוֹ וְלֹא תִשְׁמַע אֵלָיו וְלֹא תָחוֹס עֵינְךָ עָלָיו וְלֹא תַחְמֹל וְלֹא תְכַסֶּה עָלָיו, וְיַזְהִיר לֹא תִשְׁמַע אֵלָיו מִפְּנֵי הַטְעָאָתוֹ, וְלֹא תָחוֹס עֵינְךָ מִפְּנֵי הָרַחְמָנוּת שֶׁיְּרַחֲמוּ רַכֵּי הַלֵּבָב עַל הַנִּדּוֹנִים, וְלֹא תְכַסֶּה שֶׁלֹּא תִּשְׁתּוֹק בַּעֲבוּר תָּקְפּוֹ וְיִרְאַת בְּנֵי מִשְׁפַּחְתּוֹ:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND IT SHALL COME TO PASS ‘EIKEV’ YE HEARKEN. <i>Eikev</i> means “because.” So also, <i>‘eikev’</i> (<i>because</i>) <i>that Abraham hearkened to My voice</i>. And Rashi wrote: “If you will hearken even to the lighter commandments which a person usually treads upon with his ‘heels’ [i.e., those commandments which a person is inclined to treat lightly] then G-d will keep His promise to you.” Now Scripture mentions <i>the ordinances</i> [<i>And it shall come to pass ‘eikev’ ye hearken to these ‘ordinances’</i>] perhaps because he admonishes them not to be disdainful of the lightly-esteemed ordinances such as the laws pertaining to monetary matters.<br>And the commentators have said that the meaning of the word <i>eikev</i> is that “in the end” there will be reward. Similarly, <i>in keeping them</i> [the ordinances of G-d] <i>‘eikev rav’</i> (<i>there is</i> [in the end] <i>great reward</i>). The verse here is thus stating: “and the end [the ultimate consequence] of your hearkening to the ordinances and your observing them is that G-d shall keep the covenant and the mercy, <i>and He will love thee</i>. ” This is correct, for in the Sacred Language the beginning of anything is called <i>rosh</i> [literally: “head”], as it is said, <i>‘rosh’</i> (<i>the beginning of</i>) <i>Thy word is truth</i>. So also is the leader of the generation called “the head of the people,” and the best of spices is called <i>rosh</i>. Similarly, the conclusion of any matter is called <i>akeiv</i> (heel) as the Sacred Language adopts these figurative expressions from the human body; and thus “the head” is the beginning while “the heel” is the conclusion and end of the body. Scripture also speaks of <i>the head</i> and <i>the tail</i> [with reference to people], figuratively using the body of the animal.<br>And Onkelos rendered the word <i>eikev</i> as <i>chalaf</i> (“in exchange for”), like <i>‘cheilef’</i> (<i>in return for</i>) <i>your service</i>. Onkelos thus made it an expression of “roundabout” [the end result of a series of events], derived from the verse, <i>and ‘he’akov</i> (<i>the crooked</i>) <i>shall be made straight</i> — that is, the circuitous road which goes roundabout [will become a straight, level path]. So also <i>‘akubah’ of blood</i> means “it is surrounded and encircled” [with blood]. The verse here is thus stating [according to Onkelos]: “and it shall come to pass that the effect caused by your hearkening to the ordinances and your performing them will be that G-d will keep His covenant with you.” He has explained it well. A similar expression is <i>‘biglal’</i> (<i>for the sake of</i>) <i>this thing</i> which means “on account of,” from the word <i>‘v’gal’lu’</i> (<i>and they roll</i>) <i>the stone</i>. Similarly it is my opinion that every expression of <i>akeivah</i> is a term denoting “circle” or “circuit.” Thus: <i>‘akov haleiv’</i> (<i>the heart is deceitful</i>); <i>‘vaya’akveini’</i> (<i>and he hath gotten the better of me</i>) <i>these two times;</i> <i>but Jehu did it ‘b’akbah’</i> (<i>in subtlety</i>) — all these being expressions of “rolling” and “circling.” Therefore they called Jacob “Jeshurun” [from the root <i>yashar</i> (straight and upright)] because the opposite of “the deceitful one” is he who is “upright” [as indicated by the name “Jeshurun”]. Similarly, the end-part of the foot, called <i>akeiv</i> — as it is said, <i>and his hand seizing ‘ba’akeiv</i> (<i>the heel</i>) <i>of Esau</i> — is so called because of its roundness, just as the [Sacred] Language calls the middle part [palm and sole] of the hand and foot <i>kapoth</i>, because of their being shaped like golden <i>kapoth</i> (spoons). This usage [of the term <i>akeiv</i>] is common in the [Sacred] Language, just as the Rabbis have said in the Sifre: “<i>At His right hand was a fiery law unto them</i>. When the word came forth from the mouth of the Holy One, blessed be He, it would go by way of the right hand of the Holy One to the left of Israel, <i>v’okeiv</i> (and it encircled) the camp of Israel twelve miles by twelve miles.” So also is the expression: “they come upon him <i>ba’akifin</i>,” meaning “with circuitous and subtle arguments,” like the word <i>akeivin</i> as these two letters [the <i>veth</i> and the <i>fei</i>] were considered by the Sages to be interchangeable, as I have already explained.<br>He mentioned <i>these ordinances</i> in order to warn exceedingly concerning the ordinances [i.e., judgments], for it is impossible that of a large nation, everyone be heedful of all commandments so as not to transgress any of them, and it is only through the judgments [of the court] that they establish [the firm authority of] the Torah, just as it says of them, <i>and all Israel shall hear, and fear</i>. Moreover, many people will have pity [and refrain from] stoning a man or burning him after the transgression had been committed, as it is said, <i>Thine eye shall not pity him</i>. Then also they might fear the mighty ones as well as those who lead astray, as it is said, <i>ye shall not be afraid of the face of any man, for the judgment is G-d’s</i>, and in the case of the false prophet it says, <i>thou shalt not be afraid of him</i>. He mentioned all these in the case of an inciter [to worship idols] saying, <i>thou shalt not consent unto him, nor hearken unto him; neither shalt thine eye pity him, neither shalt thou spare, neither shalt thou conceal him</i>, warning <i>nor hearken unto him</i> because of his misleading [you], <i>neither shalt thine eye pity him</i> because of the pity that compassionate people show towards the condemned, and <i>neither shalt thou conceal him</i> by remaining silent [and not presenting testimony against him] because of his might and fear of members of his family."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 7:12:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_7%3A12%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "והיה עקב תשמעון עד כי תאמר בלבבך. כפי סדר הדברים ואמתת' הכתובי' האלה קשורים ונסמכים זה בזה עם מה שלמעלה מהם. ואם כי סדרו חכמינו ז\"ל התחלת הסדר הזה בזה המקום הוא כדי שיתחיל בשכר המצות. ולפי שכלל כאן כל מיני הטובות ואחר כך יפרש אותם בפרטיות אחד אל אחד והיו אם כן הכתובים האלה ראש ויסוד לשאר הפרשיות הבאות אחריהם. וזה טעם היות פה התחלת הסדר הזה ואמנם למה אמר משפטים ולא חקים ולא עדות. אחשוב אני בו אחד משני דברים:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 7:12:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_7%3A12%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>עקב.</b> כמו לעולם עקב שכר באחרונה וטעם הפסוק הראשון שומר הברית ששמר ברית אברהם ואתם אם תהיו מאוהביו ישמור עוד הברית ואם היית מאוהביו ואהבך וברכך והרבך זה פירוש הברית והחסד:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 7:12:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_7%3A12%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְהָיָה עֵקֶב תִּשְׁמְעוּן וְגוֹ׳.</b> צָרִיךְ לָדַעַת אָמְרוֹ <b>וְהָיָה</b> מַה יִהְיֶה, אִם הַשְּׁמִירָה שֶׁהוּא אוֹמֵר בְּסָמוּךְ, לֹא הָיָה צָרִיךְ לוֹמַר אֶלָּא עֵקֶב תִּשְׁמְעוּן וְשָׁמַר, וּמַה צֹרֶךְ בְּתֵיבַת וְהָיָה? עוֹד צָרִיךְ לָדַעַת אָמְרוֹ <b>עֵקֶב</b> וְלֹא אָמַר אִם תִּשְׁמְעוּן כְּדֶרֶךְ אָמְרוֹ (ויקרא כו:ג) ״אִם בְּחֻקֹּתַי״. וְרַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה דָּרְשׁוּ (תנחומא) אִם מִצְווֹת שֶׁהָאָדָם דָּשׁ בַּעֲקֵבָיו תִּשְׁמְעוּן, וְזֶה דֶּרֶךְ דְּרָשׁ."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> והיה עקב תשמעון, \"It will be because you hearken, etc.\"</b> Why did the Torah have to write the word והיה? If the word refers to G'd keeping His covenant with us, i.e. ושמר …את הברית, it would have sufficed for the Torah to write עקב תשמעון without the word והיה as introduction. Another problem is the use of the word עקב instead of simply אם \"if.\" In a simliar situation in Leviticus 26,3 the Torah wrote אם בחוקותי תלכו, \"if you walk in My statutes.\" <i>Tanchuma</i> on our verse writes that the word עקב heel, is an allusion to the kind of commandments people ignore, i.e. step on with their heels because they consider them as inconsequential. This is a purely homiletical comment, of course."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Eikev, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Eikev%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "וזכרת את ה' אלהיך כי הוא הנותן לך כח לעשות חיל (דברים ח, יח), הנה נודע דאין אומרים לאדם \"תזכור\" אלא אם יש דבר שמשכיחו וכמו שאמרו רבותינו ז\"ל (ביצה טו:) על הפסוק (שמות כ, ח): זכור את יום השבת לקדשו זוכרהו מדבר אחר שבא להשכיחו, ופירש מורינו הרב ישראל איסרלין ז\"ל הכונה כי הטבע והמנהג של האדם הוא מחייב שכחה לאדם בהלכות שבת מפני שהאדם בכל ימי החול הוא עוסק במלאכה שנאסרת בט\"ל מיני מלאכות ביום שבת, ומאחר שהוא מורגל בכך בכל ימי השבוע הנה הטבע וההרגל ודאי יביאנו לידי שיכחה ביום השביעי, ולכך צריך לעורר בקרבו כח הזכרון להיות זוכר את השבת ופורש:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Eikev, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Eikev%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"וזכרת את ה' אלהיך כי הוא הנותן לך כח לעשות חיל\" (דברים ח, יח). נראה לי בס\"ד דהכתוב לימד אותנו הדבר הזה שהוא יסוד קיום העולם כולו, שיהיה האדם חושב תמיד על כל הטובה אשר ישיג בעולם הזה, שאינו משיגה בכחו ועוצם ידו אלא הכל הוא מגיע ובא לו מאתו יתברך, ואם יהיה האדם כפוי טובה לייחס הטובה לכחו ועוצם ידו הרי זה מאבד עצמו, וכאשר האריך רבינו מהר\"ם אלשי\"ך ז\"ל בענין זה בראש פרשת כי תבא במצות הבאת ביכורים יעוין שם, ולהיות שטבע החומר שבאדם מושך לבו לחשוב תהפוכות שמראה לעיניו שכוחו ועוצם ידו עשה לו כל החיל הזה, לכן ניתנו לנו שלשה מצוות שהם מעידים ומגידים שכל קנייני עולם הזה הם שלו יתברך שאז יוצא הוכחה בקיומם הפך מחשבה רעה זו, שבאלה המצוות יהיה לאדם מזכרת לזכור את הדבר הגדול הזה תמיד לחשוב ולהאמין כי ה' אלהינו הוא הנותן לנו כח לעשות חיל כי הכל שלו וממנו אנחנו נשפעים תמיד: והם א' מצות השמטה, שבשנה השביעית יעזוב ויטוש האדם כרמו ושדהו לזרים כאלו אינם שלו כאשר גזר השי\"ת בתורה, ובזה מוכח שהאדמה אינה של האדם אלא היא של השי\"ת, דאם היא של האדם לא יעזבנה ויטשנה, וזאת המצוה תהיה מזכרת לאדם שיזכור תמיד שהוא יתברך נותן לו כח לעשות חיל. והשניה - מצוה שניתנה בפרי האדמה, שאין האדם רשאי ליהנות מפירותיה הן באכילה הן בריח אלא עד שיברך להשי\"ת ומזה נפיק הוכחה דהכל שלו כי משלו אנחנו אוכלים ולכך אליו אנחנו מודים ומברכין, ואז מצוה זו של הברכה תהיה מזכרת לאדם לזכור כי הוא יתברך הנותן לנו כח לעשות חיל. והשלישית מצוה שניתנה בממון ונכסים והיא מצות הריבית שצוה השי\"ת שלא ילוה האדם לחבירו מעות או כל דבר שוה כסף בנשך ומרבית אלא ילוהו בחנם, ומזה עולה הוכחה דהממון שבידינו הוא שלו יתברך לכך גזר עלינו להלותו בחנם, דאם הוא של האדם למה ילוה ויהנה לאיש זר בחנם בלתי שום הנאה, ואז מצוה זו גם כן תהיה מזכרת לאדם לזכור תמיד כי הוא יתברך נותן לנו כח לעשות חיל:"
+        }
+      }
+    }
+  ],
+  "reeh": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 11:29:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_11%3A29%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְנָתַתָּה אֶת הַבְּרָכָה עַל הַר גְּרִזִים</b>, כְּתַרְגּוּמוֹ יָת מְבָרְכַיָּא, אֶת הַמְבָרְכִים, עַל הַר גְּרִזִים, כְּלַפֵּי הַר גְּרִיזִים, לְשׁוֹן רַשִׁ\"י (רש\"י על דברים י\"א:כ\"ט). וְאֵינֶנּוּ נָכוֹן כְּפִי פְּשׁוּטוֹ, כִּי עֲדַיִן לֹא צִוָּה בַּמְּבָרְכִים. אֶלָּא פֵּרוּשׁוֹ כִּי אֲנִי נוֹתֵן לִפְנֵיכֶם דֶּרֶךְ בְּרָכָה וְדֶרֶךְ קְלָלָה, וְטַעַם <b>לִפְנֵיכֶם</b> שֶׁתְּבָרְרוּ לָכֶם מֵהֶן מָה שֶׁתִּרְצוּ, וְאוֹדִיעַ שֶׁתִּהְיֶה לָכֶם הַבְּרָכָה כַּאֲשֶׁר תַּעֲשׂוּ הַמִּצְוֹת וְהַקְּלָלָה אִם לֹא תְּקַיְּמוּ אוֹתָן. וְזֶה כַּאֲשֶׁר אָמַר עוֹד (דברים ל':ט\"ו), רְאֵה נָתַתִּי לְפָנֶיךָ הַיּוֹם אֶת הַחַיִּים וְאֶת הַטּוֹב וְאֶת הַמָּוֶת וְאֶת הָרָע וְגוֹ'. וְאַחַר כֵּן אָמַר בְּכָאן שֶׁיִּתְּנוּ הַבְּרָכָה הַזֹּאת אֲשֶׁר הוּא אוֹמֵר לָהֶם עַל הַר גְּרִיזִים וְהַקְּלָלָה עַל הַר עֵיבָל, וְהִנֵּה הִיא נְתוּנָה בַּפֶּה, וְכֵן וְנָתַן אֹתָם עַל רֹאשׁ הַשָּׂעִיר (ויקרא טז כא), כְּדִבְרֵי ר\"א (אבן עזרא על דברים י\"א:כ\"ט). וְהִנֵּה אָמַר בְּכָאן בְּדֶרֶךְ הָאַזְהָרָה שֶׁיִּתְּנוּ אֶת הַבְּרָכָה עַל הַר גְּרִזִים, לְבָרֵךְ אֶת הָעָם אִם יִשְׁמְעוּ אֶל מִצְוֹת ה', וְהַקְּלָלָה עַל הַר עֵיבָל, לֵאמֹר אָרוּר אֲשֶׁר לֹא יִשְׁמַע אֶל הַמִּצְוֹת וְיָסוּר מִן הַדֶּרֶךְ אֲשֶׁר צִוָּה ה', וְהָיָה אֶפְשָׁר שֶׁיִּתְּנוּ כָּל הַשְּׁבָטִים הַבְּרָכָה וְכֻלָּם הַקְּלָלָה, אוֹ שֶׁיֹּאמְרוּ הַלְוִיִּם הַכֹּל אוֹ אִישׁ אֶחָד מַשְׁמִיעַ לְכֻלָּם, וְאַחֲרֵי כֵן שָׁב לְבָאֵר שָׁם (להלן כז יב-יד) וְאֵלֶּה יַעַמְדוּ לְבָרֵךְ אֶת הָעָם עַל הַר גְּרִזִים וְאֵלֶּה יַעַמְדוּ עַל הַקְּלָלָה, וְאָמַר וְעָנוּ הַלְוִיִּם, וּפֵרֵשׁ כָּל הָעִנְיָן כִּי בְּכָאן מִפְּנֵי אַזְהָרָתוֹ אֲשֶׁר אָמַר רְאֵה אָנֹכִי נוֹתֵן וְגוֹ', הִזְכִּיר מִקְצַת הַמִּצְוָה וְחָזַר לְבָאֵר אוֹתָהּ בִּמְקוֹמָהּ. וְיִתָּכֵן שֶׁהָיָה הַר גְּרִיזִים לַדָּרוֹם שֶׁהוּא הַיָּמִין וְהַר עֵיבָל מִצָּפוֹן, שֶׁנֶּאֱמַר (ירמיהו א יד) מִצָּפוֹן תִּפָּתַח הָרָעָה:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND THOU SHALT PUT ‘ETH HABRACHAH’ UPON MOUNT GERIZIM. “This is to be understood as the Targum [Onkelos] rendered it: <i>yath m’vorchaya</i> — ‘the blessers’ [i.e., those who will pronounce the blessings]. <i>Upon Mount Gerizim</i> — toward Mount Gerizim.” This is Rashi’s language, but it is not correct according to the plain meaning of Scripture, for he has not yet instructed concerning [the identity of] those who were to pronounce the blessing [which is only mentioned further on, in Chapter 27:11-14; hence the verse here could not refer to them with the definite article — <i>habrachah</i> which implies that their identity was already known]. Rather, the meaning of the verses is as follows: “I have <i>set ‘before you’ a</i> way [to attain] <i>blessing and a</i> way [to attain] <i>curse</i>. And the expression <i>before you</i> signifies that you are to choose for yourselves what you desire, and I inform you that the blessing will be yours when you perform the commandments, and the curse if you do not fulfill them.” This is similar to what he further said. <i>See, I have set before thee this day the life and the good, the death and the evil</i> etc. [This verse clearly does not pertain to the setting at Mount Gerizim and Mount Ebal, thus disproving Rashi’s interpretation that <i>the blessing</i> refers to “those who will pronounce the blessings.”] Then he stated here [in the verse before us], that they were to bestow this blessing of which he speaks, upon them [i.e., the tribes] on Mount Gerizim and the curse on Mount Ebal, this [“bestowal”] being by word of mouth [rather than by some physical act of placing the blessers there, as Rashi rendered it]. In a similar way is the interpretation of Rabbi Abraham ibn Ezra, on this verse, <i>and he shall ‘put’ them upon the head of the goat</i> [meaning that the High Priest, by confessing the sins of the people, “puts” them upon the head of the goat that was to be sent to Azazel]. Thus he is saying here by way of admonition that they are to “put” [or pronounce] the blessing on Mount Gerizim, blessing the people if they will hearken to the commandments of G-d; and the curse on Mount Ebal, saying, “Cursed be he that will not hearken to the commandments and will turn aside from the way which G-d has commanded.” Now it would have been possible [in accordance with the plain meaning of this verse] that all the tribes utter the blessing and all of them [utter] the curse, or that the Levites pronounce them all, or that one individual proclaim them all. Hence he later reverted to explain there, <i>These shall stand upon Mount Gerizim to bless the people</i>, <i>And these shall stand for the curse</i>, and he further declared, <i>And the Levites shall speak</i>, and he explained the whole subject. For here, because of his admonition which he stated, <i>Behold, I set before you</i> etc., he mentioned part of the commandment and then he reverted to explain it [fully] in its proper place. It is possible that Mount Gerizim is to the south which is “the right” [side of a person who turns eastward facing the sunrise, in which case his right hand is to the south], and Mount Ebal is to the north, as it is said, <i>Out of the north the evil shall break forth</i>."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 12:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_12%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "אלה החקים והמשפטי' אשר תשמרון וגו' עד לא תעשון ככל וגו'. אחרי שעשה ההקדמה הזאת לביאור המצות מהברכ' והקללה שיש בהם. התחיל לספר אותם וכלל אותם בשם חקי' ומשפטים. לפי שהמצות כמו שזכרתי או יהיה טעמם נעלם ונסתר. והם א\"כ חקים או יהיה טעמם נודע ונגלה ויהיו משפטים. ולפי שאין אמצעי בין החיוב והשלילה. והם כוללים כל החמרי' היו שני השמות האלה כוללי' המצות כלם. ולא זכר עדות לפי שענינם הספורי' שכבר השלי' בג' הפרשיות אשר עברו ואמר כל הימי' אשר אתם חיים על האדמה. להודיעם שכמו שהכרם המשובח יצטרך לג' דרכי' עצמיים בשלמותו:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 11:26:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_11%3A26%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>ראה.</b> לכל אחד ידבר:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 11:26:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_11%3A26%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>רְאֵה אָנֹכִי נוֹתֵן וְגוֹ׳.</b> צָרִיךְ לָדַעַת לָמָּה אָמַר לְשׁוֹן רְאִיָּה עַל הַדְּבָרִים. עוֹד אָמְרוֹ <b>אָנֹכִי.</b> עוֹד לָמָּה אָמַר לְשׁוֹן יָחִיד כֵּיוָן שֶׁכָּל הַפָּרָשָׁה כֻּלָּהּ בִּלְשׁוֹן רַבִּים נֶאֶמְרָה."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> ראה אנכי נתן היום, \"Behold, I have given this day, etc.\"</b> Why did Moses employ the term \"seeing,\" in connection with words, i.e. the words of a blessing? Furthermore, why did he describe himself as אנכי? Moreover, why does Moses address the people in the singular i.e. ראה instead of ראו, although during the whole passage he addresses them in the plural [with the exception of verse 29, Ed.]?"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Re'eh, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Re%27eh%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"שבעת ימים תחג לה' אלהיך במקום אשר יבחר ה' כי יברכך ה' אלהיך בכל תבואתך ובכל מעשה ידיך והיית אך שמח\" (דברים טז, טו), הנה אנחנו רואין נחית קרא להזהיר אותנו במועדים במצות השמחה בפרטות, מפני שיש בני אדם אשר ימי המועדים יהיו להם לעצבון הן מחמת ביטולם ממלאכתם ועסקיהם שבעת ימים שלמים רצופים, והן מחמת רבוי ההוצאה שיהיה להם עתה יותר משאר הימים, ולכך הוצרך הכתוב להיות מצווה על השמחה בימים אלו בפרטות, ואמר אע\"ג דודאי \"שבעת ימים תחג לה' אלהיך במקום אשר יבחר ה'\" שתקיים מצות החג כהלכתו, הן בביטול עסק ומלאכה, הן בהוצאה של אכילה ושתיה ומלבוש יען \"כי יברכך ה' אלהיך בכל תבואתך ובכל מעשי ידיך\" ולכן בעל כרחך תשמור את החג ותקיים אותו כהלכתו, הנה אנכי מצוך שתהי' \"אך שמח\" שלא ימשוך היצר את לבבך לעצבון בראותך בטל מעסק תבואתך ומעשה ידיך, ולא עוד אלא שאתה מרבה בהוצאות, כי באמת יברכך ה' בכל זה ואין אתה מפסיד כלום לא מחמת הבטלה ולא מחמת רבוי ההוצאות:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Re'eh, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Re%27eh%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"נתון תתן לו ואל ירע לבבך בתתך לו כי בגלל הדבר הזה יברכך וכו'\" נראה לי בס\"ד על פי מה שכתב רבותינו ז\"ל (קנים א, א) מה בין נדר לנדבה? נדר - \"הרי עלי\", נדבה - \"הרי זה\". וידוע דאין הקב\"ה חפץ אלא בנדבה שאומר \"הרי זה\" שהוא ניתן במזומן תכף ומיד אבל הנודר שאומר \"הרי עלי ליתן כך וכך\", אע\"פ שמקיים אח\"כ, נקרא חוטא. והנה נמצא הנדבה שאומר \"הרי זה\" עושה שתי נתינות בבת אחת בזו אחר זו תכף, כי נותן בפיו שאומר \"הרי זה צדקה\" ונותן בידו לגבאי או לעני תכף. מב שאין כן הנודר נדר בפיו שעה זו ובשעה אחרת נותן בידו שאין נתינת היד סמוכה לנתינת הפה. ואמרתי בס\"ד לכן הצדקה נקראת \"פדיון\", כי צרוף \"פה\" עם \"יד\" יהיה אותיות פדיה או יפדה לרמז עיקר הצדקה הראויה להיות בה פדיה לנפש על ידה, שהאדם יפדה נפשו בה צריך שתהיה נתינת היד סמוכה לנתינת הפה שיהיו מחוברים יחד שאז יהיה מהם צירוף 'פדיה' או צירוף 'יפדה'."
+        }
+      }
+    }
+  ],
+  "shoftim": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 16:18:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_16%3A18%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "צִוָּה בַּתּוֹרָה עַד הָאֱלֹהִים יָבֹא דְּבַר שְׁנֵיהֶם (שמות כב ח), וְנָתַן בִּפְלִילִים (שם כא כב), אִם כֵּן מִצְוָה שֶׁיִּהְיוּ לְיִשְׂרָאֵל פְּלִילִים. וּבֵאֵר בְּכָאן שֶׁיָּשִׂימוּ הַשּׁוֹפְטִים בְּכָל עָרֵיהֶם כַּאֲשֶׁר יִתֵּן לָהֶם הַשֵּׁם אֶת הָאָרֶץ, כִּי בְּחוּצָה לָאָרֶץ אֵינָם חַיָּבִים לְמַנּוֹת לָהֶם ב\"ד, אֲבָל כַּאֲשֶׁר יִצְעַק הַמְעֻוָּת יַעַמְדוּ עָלָיו הָרְאוּיִים לִשְׁפֹּט וּבְמִשְׁפְּטֵיהֶם יִשְׁפְּטוּהוּ, אוֹ יַעֲלֶה לָאָרֶץ בִּזְמַנָּהּ וְשָׁם יִשְׁפְּטוּהוּ בִּמְקוֹם הַמִּשְׁפָּט. וְהוֹסִיף בְּכָאן שׁוֹטְרִים, וְהֵם שֶׁיִּהְיוּ נוֹגְשִׂים בִּדְבַר הַמִּשְׁפָּט, וּלְפִי זֶה אֵין יִשְׂרָאֵל שֶׁבְּחוּצָה לָאָרֶץ מְצֻוִּים לְמַנּוֹת לָהֶם דַּיָּנִין בָּעֲיָרוֹת, וְכֵן כָּתַב הָרַב ר' מֹשֶׁה (הל' סנהדרין פ\"א ה\"ב). אֲבָל בְּמַסֶּכֶת מַכּוֹת (מכות ז') שָׁנוּ, וְהָיוּ אֵלֶּה לָכֶם לְחֻקַּת מִשְׁפָּט לְדֹרֹתֵיכֶם בְּכֹל מוֹשְׁבֹתֵיכֶם, מְלַמֵּד שֶׁסַּנְהֶדְרִין נוֹהֶגֶת בָּאָרֶץ וּבְחוּצָה לָאָרֶץ. אִם כֵּן לָמָּה נֶאֱמַר שֹׁפְטִים וְשֹׁטְרִים תִּתֶּן לְךָ בְּכָל שְׁעָרֶיךָ, אֶלָּא בָּאָרֶץ אַתָּה מוֹשִׁיב בְּכָל פֶּלֶךְ וָפֶלֶךְ וּבְכָל עִיר וָעִיר, בְּחוּצָה לָאָרֶץ אַתָּה מוֹשִׁיב בְּכָל פֶּלֶךְ וָפֶלֶךְ וְאִי אַתָּה מוֹשִׁיב בְּכָל עִיר וָעִיר. וְנִרְאֶה מִזֶּה שֶׁחַיָּבִין לִמְנוֹת סַנְהֶדְרִין בְּחוּצָה לָאָרֶץ, וְלֹא בְּכָל עִיר וָעִיר כְּאֶרֶץ יִשְׂרָאֵל אֶלָּא פְּלָכִים פְּלָכִים, אִם כֵּן הַמִּצְוָה הַזֹּאת נוֹהֶגֶת בְּכָל זְמַן בְּדִינֵי מָמוֹנוֹת וּבִדְבָרִים הַנִּדּוֹנִין בְּחוּצָה לָאָרֶץ. אֲבָל בַּזְּמַן הַזֶּה לְאַחַר שֶׁבָּטְלָה הַסְּמִיכָה, כֵּיוָן שֶׁכָּל הַמִּשְׁפָּטִים בְּטֵלִים מִן הַתּוֹרָה, דִּכְתִיב לִפְנֵיהֶם וְלֹא לִפְנֵי הֶדְיוֹטוֹת, וַאֲנַן הֶדְיוֹטוֹת אֲנַן, וְאֵין דַּיָּנִין בְּחוּצָה לָאָרֶץ אֶלָּא תַּקָּנָה דִּשְׁלִיחוּתַיְהוּ עָבְדִינַן (גיטין פח), אֵין אָנוּ חַיָּבִים בְּמִצְוַת מִנּוּי שׁוֹפְטִים מִן הַתּוֹרָה כְּלָל:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "JUDGES ‘V’SHOTRIM’ SHALT THOU MAKE THEE IN ALL THY GATES WHICH THE ETERNAL THY G-D GIVETH THEE. He has commanded in the Torah, <i>the word of both parties shall come before ha’elohim</i> (<i>the judges</i>); <i>and he shall pay as the judges determine</i>. If so, He commanded [by implication] that Israel is to have judges, and here he [Moses] explained that they are to appoint judges in all their cities when G-d will give them the Land. For outside of the Land they are not required to appoint a court for themselves; rather, when an aggrieved party complains, people qualified to judge are to arise for him and <i>according to</i> their <i>ordinances shall they judge it</i>. Or the parties are to go up to the Land in the proper time [i.e., when there are courts of ordained judges functioning in the Land of Israel], and there, they will adjudicate it in the place of righteousness. He added here [that it is obligatory to appoint] <i>shotrim</i>, who are the ones that execute the judgment.<br>Accordingly, Israelites living outside of the Land are not commanded to appoint for themselves judges in the cities. And so wrote Harav Rabbi Moshe ben Maimon. But in Tractate Makkoth the Rabbis have taught: “<i>And these things shall be for a statute of judgment unto you throughout your generations in all your dwellings</i>. This teaches that the laws of Sanhedrin are binding both within and without the Land. If so, why is it stated <i>Judges and officers shalt thou make thee in all thy gates? In</i> the Land you are to appoint [judges] in every district and in every city; <i>outside</i> the Land you are to appoint [judges] in every district, but you are not obligated to do so in every city.” From this text it would appear that we are required to appoint a Sanhedrin outside the Land — not in every city as in the Land of Israel, but in every district. If so, this commandment is binding at all times in civil cases and in matters that may be adjudicated outside the Land. Nowadays, however, that ordination has ceased, since, according to Torah-law, all judicial functions are void — for it is written, “[<i>And these are the ordinances which thou shalt set</i>] <i>before them</i>, and not before commoners ” and we [not being ordained,] are commoners, and would not be empowered to adjudicate outside the Land except for the Rabbinical ordinance that we “carry out the commission of the former ones [who had received ordination]” — we are not at all bound, according to Torah-law, by the commandment to appoint judges."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 16:18:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_16%3A18%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "שופטים ושוטרים תתן לך וגו'. עד כי ימצא בקרבך נביא וגו'. להיות סדר הידיעה מן הדברים הכוללים אל הענינים הפרטיים. לכן ראה אדון הנביאים בזכרון המצות וביאורן לזכור ראשונה המצות הכוללות ואחרי כן המצות הפרטיות. והנה המצות הכוללת באו בשני סדרים. כי הנה באו המצות המתיחסות לבית הבחירה ולכל ישראל בסדר ראה אנכי כמו שפירשתי. ואחריה' באו המצות המתיחסות להנהגת העם הכוללת בזה הסדר. וידוע שהנהגת האומה היתה בשני מינים מן ההנהגה האנושית ונמצאו בה מדרגות תחתיים שניים ושלשיים. כי הנה ימצא בה בית דין הקטן שהיא בכל עיר ועיר שהיא המדרגה היותר קטנה. וב\"ד הגדול שהיה בירושלים בלשכת הגזית שהיא מדרגה עליונה ממנה. והמלך שעליהם שהיא המדרגה הגדולה על כלם. הנה סדר שלשת המנהיגים האלה רוצה לומר בית דין קטן ובית דין גדול ומלך הם כלם כפי ההנהגה האנושית. והיה בהם גם כן מן ההנהגה הרוחנית ובה ימצאו גם כן מדרגות תחתיים שניים ושלישיים בקרבתם אל האלהים. כי הנה היו הלוים המדרגה הראשונה מזה המין והכהנים היו בקדושה ורוחניות במדרגה למעלה מהם בעבודת בית המקדש וקרבתם אל האלהים. והנביא היה למעלה מהם ברוחניות וקרבה וקדושה אל הש\"י. הרי לך שהיו שתי מיני ההנהגות האלה בישראל. אנושיית ורוחניית אלהית ובהם ובמשפטים המתיחסי' אליהם נכלל הסדר כלו כמו שנבאר להיות הידיעות האלה כוללות. ובסדר כי תצא באו המצות הפרטיות וכמו שיבא ביאורם בג\"ה. הנה זהו קשור הסדרים ופרשיותיהם ומלבד זה היה נסמך השופטים והבית דין הגדול לעליית הרגלים. לפי שבעלותם שמה היו שואלים את פי הסנהדרין על המופלא מהם בענין הדינין וכמו שזכרתי. ולכן התחיל כאן במינוי המדרגה הראשונה מההנהגה האנושית שהם השופטים שהיו בכל עיר ועיר. וראוי שנדע שבכל עיר ועיר שהיו בה ק\"כ מישראל היה בית דין של כ\"ג לשפוט דיני נפשות. ובית דין של שלש לשפוט דיני ממונות ובירושלים היו שני בתי דינים של כ\"ג. ועוד היה שם בית דין הגדול של ע\"א שהיה יושב תמיד בלשכת הגזית ובערים הקטנים שלא היו בהם ק\"כ איש לא היה בית דין של כ\"ג אבל היו שמה שלשה שופטים בלבד ועל הבתי דינים שהיו בכל עיר ועיר שהיא המדרגה הראשונה מהנהגת העם האנושית, אמר שופטים ושוטרים תתן לך בכל שעריך, שהשופטים הם הדיינים הפוסקים את הדינים אם בדיני נפשות בית דין של כ\"ג, ואם בדיני ממונות בית דין של שלשה, או שלשה שופטים בלבד בעיירות הקטנות כמו שזכרתי, והשוטרים הם הרודים בעם העושים במלאכה להכריח את האנשים שיקיימו המשפט הפסוק מהשופטים. ואמנם אמרו אחרי זה אשר ה' אלהיך נותן לך לשבטיך פירשו בו חז\"ל בהוריות ופר' דיני ממונות ובספרי שמלבד השופטים שהיו ממונים בכל עיר ועיר, עוד היה בית דין אחר כולל לכל השבט, והיו אם כן שם שופטים פרטיים בכל עיר ועיר ושופטים כוללים בכל שבט שהיו יכולים לכוף כל אנשי שבטו ואם נסתפק דבר לבית דין העיר ילך לפני בית דין השבט שלו לשאלו, ואם הוצרכו לתקן ולגזור דבר על כל השבט שלהם גוזרים ומתקנים, והנה סמכו זה לאמרו לשבטיך, ובית דין הגדול שבירושלים היה למעלה מכלם וכולל לכל השבטים כמו שכתב הרמב\"ן, אבל לפי הפשט אין לנו כי אם בתי דינין של הערים ובית דין הגדול אשר בירושלים, ואם היה ב\"ד אחר כולל לכל שבט היה ראוי גם כן שיאמר שופטי' ושוטרים תתן לך לשבטיך ויצוה שילכו לשאול בדבר המופלא את פי ב\"ד השבט, אבל זה כלו לא נמצא בכתוב כי אם שני הבתי דינים בלבד, אם הבית דין הראשון אשר בשערים באמרו שופטים ושוטרים תתן לך בכל שעריך, והבית דין הגדול אשר בירושלים, ואמנם למה אמר נותן לך לשבטיך, אחרי שאמר שופטים ושוטרים תתן לך בכל שעריך אשר ה' אלהיך נותן לך. וזהו להעיד על שתי כונות:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 16:18:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_16%3A18%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "אע״‎פ שכל מצוה ומצוה עומדת בפני עצמה יש כדמות דרש להדבק הפרשיות. וטעם <b>שופטים.</b> אע״‎פ שאתה חייב ללכת שלשה פעמים למקום הכהנים משרתי המקדש ושם תשאל מהחקים והמשפטים זה לא יספיק לך עד שיהיו לך שופטים בכל שעריך:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 16:18:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_16%3A18%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>שׁוֹפְטִים וְגוֹ׳.</b> סָמַךְ מִצְוָה זוֹ לְמִצְוַת ״שָׁלֹשׁ פְּעָמִים״ וְגוֹ׳ שֶׁלְּפָנֶיהָ, לְהָעִיר שֶׁהֲגַם שֶׁמְּצַוְּךָ לַעֲלוֹת שָׁלֹשׁ פְּעָמִים בַּשָּׁנָה לֵרָאוֹת אֶת פְּנֵי ה׳ וְשָׁם הִיא עוֹמֶדֶת סַנְהֶדְרֵי גְּדוֹלָה קְבוּעָה, אַף עַל פִּי כֵן צָרִיךְ לְמַנּוֹת שׁוֹפְטִים וְכוּ׳, וְלֹא יִסְמְכוּ עַל בֵּית דִּין שֶׁלִּפְנֵי ה׳ בְּלִשְׁכַּת הַגָּזִית לְבַד. וְהַטַּעַם כְּדֵי שֶׁלֹּא תְּעַנֶּה הַדִּין עַד עֲלוֹת אֶל הַמָּקוֹם."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> שופטים ושוטרים, \"Judges and law enforcers, etc.\"</b> The Torah positions this commandment adjacent to the commandment to make a pilgrimage to the Holy Temple three times a year to teach us that although there is a Supreme Court in Jerusalem situated at the entrance to the Temple precincts, we must not merely rely on that court but must appoint a nation-wide judiciary. The reason is that judgment should not be delayed until the time of the respective pilgrimages."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Shoftim, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Shoftim%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"כי תקרב אל עיר להלחם עליה וקראת אליה לשלום\" (דברים כ, י), נראה לי בס\"ד דהאדם נקרא (נדרים לב:) \"עיר קטנה ואנשים בה מעט\" וכמו שכתוב בקהלת (ט, יד), והדבר ידוע שיצהר הרע יתגרה וילחם באדם באיסור עריות יותר מכל איסורים. ואפילו חכם וצדיק שעוסק בתורה ימים ולילות אינו יכול להכניע היצהר הרע אלא עד שישא אשה. פוק חזי מה שכתוב בגמרא (קדושין כט:): כשבא רב המנונא לפני רב הונא וראה דלא פריס סודרא ושאלו מאי טעמא?, ואמר לה משום דלא נסיבנא, ואהדרנהו רב הונא לאפיה מיניה, ואמר לו חזי דלא חזית לאפאי עד דנסבת, ואמרו בגמרא משום דסבר רב הונא כל מי שלא נשא יהיה בהרהורי עבירה כל ימיו. ולכן הרוצה להלחם ביצרו אינו יכול לו עד שישא אשה, וזה שכתוב \"כי תקרב אל עיר\" הוא הגוף שלך שנקרא בשם עיר, \"להלחם\" עם היצר הרע, \"עליה\" רוצה לאמר בשבילה, שלא יחריבנה היצר הרע, אז תחלת הכל צריך שתקרב \"אליה לשלום\" -- היא מצות הנשואין, שיהיה לה עזר במצוה זו יותר מכל המצות, דידוע מה שאמרו רבותינו ז\"ל (יבמות סב:) \"כל השרוי בלא אשה שרוי בלא שלום, שנאמר וידעת כי שלום אהליך וכו'\" וכנזכר בגמרא דיבמות דף ס\"ב, ובזה פרשתי בס\"ד (תהלים לח, ד) \"אין שלום בעצמי מפני חטאתי\" - לשון חסרון, כי איש בלא אשה הוא פלג גופא, נמצא חסר חצי גוף:"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Shoftim, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Shoftim%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"תכין לך הדרך ושלשת את גבול ארצך\" נראה לי בס\"ד על פי מה שכתב רבינו האר\"י ז\"ל בפסוק \"בכל דרכיך דעהו והוא יישר אורחותיך\" כי דרך באתגלייא ואורח באתכסייא, ואם האדם ישמור עצמו בעניינים הגלויים אליו שנקראים דרך אז הקב\"ה ישמור אותו בענינים הנסתרים שנקראים אורח. זה שנאמר \"בכל דרכיך דעהו\" -- שאתה בעצמך תזדרז לשמור דתו יתברך בענינים הגלויים, ואז \"והוא יישר אורחותיך\" -- המה עניינים המכוסים. עד כאן דבריו ז\"ל."
+        }
+      }
+    }
+  ],
+  "ki-teitzei": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 21:11:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_21%3A11%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֵשֶׁת יְפַת תֹּאַר</b>, דִּבֵּר הַכָּתוּב בַּהוֹוֶה. וּבְסִפְרֵי (תצא ה), מִנַּיִן אֲפִלּוּ כְּעוּרָה, ת\"ל וְחָשַׁקְתָּ בָהּ אע\"פ שֶׁאֵינָהּ יְפַת תֹּאַר. ור\"א אָמַר (אבן עזרא על דברים כ\"א:י\"א), יְפַת תֹּאַר, בְּעֵינָיו. וְהִנֵּה הוּא דָּבֵק עִם וְרָאִיתָ. וְהִזְכִּיר הַכָּתוּב וְחָשַׁקְתָּ בָהּ, שֶׁלֹּא יַתִּירֶנָּה לוֹ רַק מִפְּנֵי הַחֵשֶׁק בִּהְיוֹת יִצְרוֹ מִתְגַּבֵּר עָלָיו, אֲבָל אִם מוֹצֵא בְּעַצְמוֹ שֶׁאֵין לוֹ חֵשֶׁק בִּבְעִילָתָהּ אֶלָּא שֶׁהוּא רוֹצֶה לָקַחַת לוֹ אִשָּׁה, לֹא יִשָּׂא לָזוֹ. וְכָךְ אָמְרוּ בְּסִפְרֵי (שם), וְלָקַחְתָּ לְךָ לְאִשָּׁה, שֶׁלֹּא תֹּאמַר הֲרֵי זוֹ לְאַבָּא הֲרֵי זוֹ לְאָחִי. וּבַגְּמָרָא (קידושין כב א), שֶׁלֹּא יִקַּח שְׁתֵּי נָשִׁים, אַחַת לִבְנוֹ וְאַחַת לוֹ, אַחַת לְאָבִיו וְאַחַת לוֹ. וְהָאִסּוּר בְּאוֹתָהּ שֶׁל בְּנוֹ אֲפִלּוּ לְבַדָּהּ:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "A BEAUTIFUL WOMAN. Scripture speaks of the common case. And in the Sifre it is stated: “Whence do we know that [the same law applies] even if she be ugly? From what Scripture states, <i>and thou desirest her</i> — even though she is not beautiful.” And Rabbi Abraham ibn Ezra commented: “<i>A beautiful woman</i> — in his eyes.” Thus the expression [<i>a beautiful woman</i>] is connected with [the first word in the verse] <i>‘v’ra’itha’</i> (<i>and thou seest</i>). Scripture mentions <i>and thou desirest her</i>, denoting that he is not to permit her to himself except because of lust — when his impulse overpowers him. However, if he discovers within himself that he has no lust for cohabitation with her, but he wants just to take a wife, he should not marry her. Thus the Rabbis have said in the Sifre: “<i>And thou wouldest take her to thee to wife</i>. You are not to say, ‘This one is for [my] father, that one for my brother.’” And in the Gemara we find that he is not to take two women — one for his son and one for himself, or one for his father and one for himself. Now the prohibition against taking one for his son [or for his father] applies even to her alone [i.e., if he has not taken one for himself]."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 21:15:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_21%3A15%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "כי תהיין לאיש שתי נשים וגו'. עד כי יהיה לאיש בן סורר ומורה וגו'. המצוה הזאת גם כן בכאן אינה מחודשת. כי כבר בא בפרשת ויחי יעקב ענין בכורת ראובן ושנטלה ממנו ונתנה ליוסף וכמו שאמר ואני נתתי לך שכם אחד על אחיך שהיא הבכורה פי שנים כמו שכתב הרמב\"ן. וגם בא זכרונה בפרשת פנחס בסדר הנחלות ושם נאמר כן בנות צלפחד דוברות נתון תתן להם אחזת נחלה בתוך אחי אביהן והעברת את נחלת אביהן להן. וכבר פי' רש\"י בפירושו למסכת בתרא פרק יש נוחלין. נתון תתן להם אחוזת נחלה בתוך אחי אביהן זהו החלק פשוט שהיה יורש צלפחד בן אחיו. והעברת את נחלת אביהן להן זהו חלק הבכורה שהיה ראוי לצלפחד להיותו הבכור מבני חפר. הנה אם כן בענין בנות צלפחד צוה הש\"י שיירשו את נחלת אביהן אם חלק הפשוט ואם חלק הבכורה. ובא עתה לבאר שלא די שכאשר יהיו הבנים כלם בני אשה אחת שהבכור מהם יירש פי שנים. אבל גם שיהיו משתי נשים האחת אהובה והאחת שנואה והיה הבן הבכור לשנואה. שיחשוב חושב שיהיה הרשות ביד האדם לתת מממונו למי שירצה מהם ולא יתן קנינו לאשר שנאה נפשו. לכן הודיעו שלא יוכל כפי הדין ולא יהיה רשאי לבכר את בן האהובה על פני בן השנואה הבכור. אבל את הבכור בן השנואה יכיר לתת לו פי שנים רוצה לומר שיכיר אותו ויודה שהוא בכור. ולא יאמר על הבן הקטן שהוא בכור גם לא יוכל להעביר ממנו ירושת הבכורה אבל יתננה לו בהכרח והוא אמרו לתת לו פי שנים. וגלתה לנו התורה האלהית בזה שגם כן כאשר תהיין לאיש שתי נשים שתמיד יהיה הבן הבכור לשנואה כי ההשגחה האלהית תביט תמיד אל השנואה ויתן לה הבכור כמו שאמר (פ' ויצא) וירא ה' כי שנואה לאה ויפתח את רחמה. והנה באה המצוה הזאת כדי שימנע האדם בעבור זה לקחת אשה במלחמה לפחדו פן יהיה בנו בכורו ממנה ויקשה עליו שבן נעות המרדות יירש פי שנים בנכסיו. ולכן שמה התורה האלהית ענין הדין בב' נשים האחת אהובה והאחת שנואה בהיות המשפט שוה ככל בכור עם אחיו עם היותם בני אשה אחת אבל דבר הכתוב בהוה כי לא יפול הספק הזה כי אם בהיות שם בנים מב' נשים ולאהבת האחת מהן על האחרת ירצה האדם להעביר הבכורה מבן השנואה ולתתה לבן האהובה. ואפשר לומר עוד שתלה התורה דין הבכור בשתי נשים האחת אהובה והאחת שנואה לפי שמצינו ביעקב שעשה זה בנטלו את הבכורה מבכורו ראובן בן השנואה ונתנה ליוסף בן האהובה. אלא שהיה זה מפי הגבורה ועל אשר חלל יצועי אביו וכמו שאמר (ד\"ה א' ה') ובחללו יצועי אביו נטלה בכורתו ונתנה ליוסף. וגם לא היה בקנינים שהוא היה מוחזק בהם אבל בראוי ואין אדם יורש בראוי כבמוחזק. ואמנם גדר הבכור ומעלותיו ולמה יאותו אליו כל המעלות הנה זהו כפי מה שאומר:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 21:10:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_21%3A10%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>כי תצא.</b> זו הפרשה דבקה עם כי תצור אל עיר ונכנסה ביניהם פרשת עגלה ערופה בעבור החלל הנמצא בא״‎י. ולא כן חוצה לארץ. ואף כי במלחמה:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 21:10:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_21%3A10%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>כִּי תֵצֵא לַמִּלְחָמָה עַל אוֹיְבֶיךָ וְגוֹ׳.</b> צָרִיךְ לָדַעַת לָמָּה הֻצְרַךְ לוֹמַר כָּל זֶה, שֶׁלֹּא הָיָה צָרִיךְ לוֹמַר אֶלָּא ״כִּי תִרְאֶה בַּשִּׁבְיָה אֵשֶׁת״ וְגוֹ׳? עוֹד, אַחַר שֶׁאָמַר ״כִּי תֵצֵא לַמִּלְחָמָה״ לֹא הָיָה צָרִיךְ לוֹמַר ״עַל אוֹיְבֶיךָ״. וְאוּלַי כִּי לְפִי שֶׁבָּא הַכָּתוּב לְהַתִּיר יְפַת תֹּאַר שֶׁאֲסוּרָה שֶׁלֹּא בִּשְׁעַת מִלְחָמָה, גַּם לְהַתִּיר קַדְלֵי דַּחֲזִירֵי (חולין יז.) וּשְׁאָר אִסּוּרִין, חָשׁ הַכָּתוּב שֶׁבִּיצִיאַת יִשְׂרָאֵל לַמִּלְחָמָה רַגְלֵיהֶם לָרַע יָרוּצוּ כְּדֵי שֶׁיֵּהָנוּ מִדְּבַר אִסּוּר. לָזֶה בָּא הַכָּתוּב וְהִתְנָה וְאָמַר <b>כִּי תֵצֵא</b> – תִּהְיֶה יְצִיאָתְךָ לַמִּלְחָמָה לְהִנָּקֵם מֵאוֹיְבֶיךָ שֶׁהֵם אוֹיְבֵי ה׳, עַל דֶּרֶךְ אָמְרוֹ (תהילים קלט:כא) ״הֲלֹא מְשַׂנְאֶיךָ ה׳ אֶשְׂנָא וְגוֹ׳ לְאוֹיְבִים הָיוּ לִי״. לְטַעַם זֶה תִּהְיֶה יְצִיאָתְךָ, וְאִם תַּעֲשֶׂה כֵן – ״וּנְתָנוֹ ה׳ אֱלֹהֶיךָ בְּיָדֶךָ וְשָׁבִיתָ שִׁבְיוֹ״. וּמִזֶּה אַתָּה לָמֵד שֶׁזּוּלַת כֵּן, אִם תִּהְיֶה יְצִיאָתְךָ לְטַעַם אַחֵר וְהַטַּעַם מוּבָן מִמַּה שֶׁאָמַר בָּעִנְיָן, אֵינוֹ מֻבְטָח שֶׁיִּתְּנֵהוּ ה׳ בְּיָדוֹ."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> כי תצא למלחמה על איביך, When you go to war against your enemies, etc.</b> Why did the Torah need to write this whole introduction when it would have sufficed to write: \"when you see an attractive woman amongst the prisoners, etc.\" The whole of verse one seems extraneous to the subject matter under discussion! Furthermore, seeing the Torah did decide to write: \"when you go out to war against your enemies, etc.,\" why did we need the words \"against your enemies?\" Against whom does one go to war if not against one's enemies? Perhaps the reason is to be found in halachic relaxations which apply to troops in wartime. A woman such as the attractive woman prisoner mentioned here would be totally out of bounds if not for the fact that she was captured in war; the same applies to other relaxations of the halachah such as the prohibition of eating the hind parts of a pig, etc, (compare <i>Chulin</i> 17). This gave rise to the Torah using a different style in this instance. Seeing that the Jewish soldier was aware of the halachic relaxations which are applicable even to Torah law under conditions of war, the Torah was concerned lest some of the soldiers would actually look forward to the battle in order to avail themselves of these relaxations of Torah law. The Torah was keenly aware of this and reminded the soldier that when he goes to war his only purpose should be to avenge himself on the enemies of the Jewish people, not in order to have an excuse to indulge in things which are normally forbidden. The words כי תצא, \"when you go out,\" are a reminder that although you depart from the normal rules of halachic restrictions when your life is at stake, למלחמה, your mind must concentrate only on the war, on the battle, not on what you consider the fringe benefits. The reason the Torah adds the words על איביך, \"against your enemies,\" is to remind you that your enemies are G'd's enemies as we have been told by David in Psalms 139,21: \"O Lord, You know I hate those who hate You, and I loathe Your adversaries.\" Your entire reason for going to war must be for this sole purpose. If that will be the case, then the Torah's assurance: \"and the Lord your G'd will deliver them into your hand\" will be fulfilled. From our verse (verse 1) you may deduce therefore that unless your motivation is the one the Torah expects of you, your success will not be assured."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Ki Teitzei, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Ki_Teitzei%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"לא יהיה לך בכיסך אבן ואבן גדולה וקטנה, לא יהיה לך בביתך איפה ואיפה גדולה וקטנה\" (דברים כה, יג-יד). נראה לי בס\"ד עיין מה שכתבתי במקום אחר (עיין לעיל בהקדמה לפרשת לך לך), דבחטא אדם הראשון נעשה ל\"ט קללות, וישראל ע\"י תיקון שעושין בג' פעמים אהבה (שהם אהבה במעשה, אהבה בדיבור, אהבה במחשבה) שהם מספר ט\"ל, וגם עוד שלוש פעמים אהבה הכתובה בפרשת \"ואהבת את ה' אלהיך בכל לבבך ובכל נפשך ובכל מאודך\" (שהם אהבה בשני יצריך ובנפש ובממון) -- הרי ג' פעמים אהבה גימטריה ט\"ל, בזה מהפכים ל\"ט שהוא לשון ארירה לצירוף ט\"ל, ובזה ממשיכים חיים ושפע מן ט\"ל אותיות של ע\"ב ס\"ג מ\"ה ב\"ן. ולכן יש בשבת אזהרה בט\"ל מלאכות."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Ki Teitzei, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Ki_Teitzei%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"שלח תשלח את האם ואת הבנים תקח לך למען ייטב לך והארכת ימים\" (דברים כב,ז). נראה לי, בסיעתא דשמיא דידוע התורה נקראת אם דכתיב \"\"כי אם לבינה תקרא\" אל תקרא אם בחיר\"ק אלא אם בציר\"י\" (ברכות נז.), וידוע דהלומד תורה לשמה יוכל לעשות בה בירור נצוצי קדושה, אבל בתורה שלא לשמה לא יוכל לעשות בירור נצוצי קדושה כיון דחסרה מצד המחשבה דהבירור בה. גם ידוע מה שכתב התנא (אבות ו, ז) \"גדולה תורה שהיא נותנת חיים לעושיה בעולם הזה ובעולם הבא\" ופרשו דזה איירי בתורה לשמה ולא בתורה שלא לשמה. גם ההפרש בין לשמה ובין שלא לשמה הוא בלב, כי תורה לשמה יוצאה מן הפה ומן הלב דהכונה היא בלב, אבל שלא לשמה היא שלמה בפה דוקא ואינה בלב."
+        }
+      }
+    }
+  ],
+  "ki-tavo": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 26:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_26%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "טַעַם <b>וְלָקַחְתָּ מֵרֵאשִׁית כָּל פְּרִי הָאֲדָמָה אֲשֶׁר תָּבִיא מֵאַרְצְךָ</b>, שֶׁתִּקַּח מֵרֵאשִׁית כָּל הַפְּרִי אֲשֶׁר תָּבִיא אֶל הַבַּיִת, מֵאַרְצְךָ אֲשֶׁר ה' אֱלֹהֶיךָ נֹתֵן לָךְ, יְצַוֶּה שֶׁיַּפְרִישׁ הַפְּרִי בַּשָּׂדֶה וְיִקְרָא עָלָיו שֵׁם, וִיבִיאֶנּוּ לְבֵיתוֹ וְיָשִׂים אוֹתוֹ בִּכְלִי רָאוּי לְהוֹלִיכוֹ לְבֵית הַבְּחִירָה. וְלֹא נָתַן הַכָּתוּב שִׁעוּר בָּהֶם אֶלָּא אֲפִלּוּ גַּרְגִּיר אֶחָד מִכָּל הַמִּין הַהוּא פּוֹטֵר כָּל הַשָּׂדֶה, כְּדִין תְּרוּמָה שֶׁחִטָּה אַחַת פּוֹטֶרֶת אֶת הַכְּרִי:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "THEN THOU SHALT TAKE OF THE FIRST OF ALL THE FRUIT OF THE GROUND, WHICH THOU SHALT BRING IN FROM THY LAND. [The meaning thereof is] that you shall take of the first of all the fruit which you will bring into the house from your Land, which the Eternal your G-d gives you. He commands that one should set aside that fruit in the field and designate it as first-fruit and then bring it into his house and put it in a vessel fit to be taken to the Sanctuary [in Jerusalem]. Now, Scripture did not prescribe an amount for the first-fruits, instead, even one grain [or berry] of that species exempts the entire field, similar to the law of <i>terumah</i> (the heave-offering) where one grain exempts the whole pile of grain."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 26:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_26%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "והיה כי תבא אל הארץ וגומר עד ובאת אל הכהן אשר יהיה וגו'. אחרי שזכר בפרשה של מעלה שיזכרו רשעת עמלק ואשר הרע עמהם כדי להשיב גמולו בראשו. זכר כאן שגם כן יזכרו הטובות שקבלו המה מהשם יתברך כעל כל אשר גמלם ורב טוב לבית ישראל. ולהודות לשמו עליו יביאו לבית מקדשו הבכורים כמו שיזכור. וכדי להבדיל בין האור ובין החשך ראה מסדר הסדרים בתורת האלהים לעשות התחלת הסדר מהמצוה הזאת להבדילה מפרשת עמלק. ור\"א כתב בטעם הסמיכות שלפי שכתוב בענין עמלק והיה בהניח ה' אלהיך לך זכר כאן מצות שהם קודם המנוחה מהמלחמות והם הבאת הבכורים והמעשר וכתיבת התורה על האבנים ובנין המזבח הברכה והקללה על שני ההרים והמצוה הזאת כבר נזכרה בפרשת משפטים ופרשת כי תשא שנאמר ראשית בכורי אדמתך תביא בית ה' אלהיך. וגם כן בפרשת קרח נזכרו מתנות הכהונה אמר בכורי כל אשר יביאו לה' לך יהיה. וראה אדוננו משה לבאר פה במצוה הזאת מתי יתחייבו ישראל בהבאת הבכורים. ואמר שזהו אחר כבוש וחלוק. וביאר אופן ההבאה כמו שאמר ושמת בטנא והלכת אל המקום וגו' ואופן הוידוי וסדר הדברים כמ\"ש וענית ואמרת. וטעם המצוה הזאת וענינה הוא שעקר קבלת האלהות אשר הוא יסוד השלמיות כלם הוא שנאמין כי לה' הארץ ומלוא' ושהוא אדוננו ואין עוד אחר ושהוא המשגיח עליה ומשפיע כל טובותיה. ושלא יחשוב אדם שהארץ היא שלו ושכחו ועוצם ידו עשה לו את כל חילו כי זה פריקת עול ומורא שמים מעליו לכן צוה הש\"י שבכל שנה נעשה מעשה שיפרסם בו האומנות האמתיות ויודה בהם בקול רם בפיו ובשפתיו כדי שישים את לבו בהם באמונה קיימת. ולזה אמר והיה כי תבא אל הארץ. רוצה לומר אחרי שתקבל מהש\"י כלל הטובות בהביאך אל הארץ אשר לא קנית בתתו אותה אליך מתנת חנם ואחרי נצחון האויב והישיבה והחלוק בהשקט ובבטחה איש תחת גפנו ותחת תאנתו. הנה אז לפי שרבוי הטובה לא יביאך באורך הזמנים לשתשכח חסדי הש\"י הנותן לך כח לעשות חיל אנכי מצוך שתקח מפרי האדמה אשר תביא מארצך אשר ה' אלהיך נותן לך. איננו מבקש מאתך שתעבור ארחות ימים לבקש פרי עץ הדר אשר תביא לפניו ודברים זרים להביא מנחה לה' אבל שמפרי האדמה ההיא אשר תביא מארצך. רוצה לומר מאותה שאתה סבור שהיא מארצך. ואינו כן כי ה' אלהיך נותן לך ממה שתביא אל תוך ביתך לאכול לשבעה ולמכסה עתיק. מאותו פרי עצמו תביא לפניו כיון שהוא נתנו לך והסתכל אמרו ב' פעמים אשר ה' אלהיך נותן לך כי הנה העיר בזה על ב' סבות שהיו בהבאת הבכורים. לפי שמדרך עובדי האדמה כשעובדין בארץ לא להם שיעשו חלוקות בתבואות השדה חלק לבעל השדה. וחלק לבעל התבואה. מפאת הזרע ומפאת עמלו. וכמו שאמר יוסף למצרים. (פ' ויגש) הן קניתי אתכם היום ואת אדמתכם לפרעה. והיה בתבואות ונתתם חמשית לפרעה וארבע הידות יהיה לכם לזרע השדה ולאכלכם וגומר. ואחרי שלה' הארץ ומלואה והוא בעל השדה והוא הנותן התבואה והפרי גם כן. הנה ראוי היה שתהיה כל התבואה או רובה שלו כי הוא בעל השדה והוא נתן זרע לזרוע. ואנחנו עבדיו וצאן מרעיתו הוא עשה ולא אנחנו. ולכן היה ראוי שיטול כלו. אבל עם כל זה איננו חפץ כי אם בדבר מועט מהראשון שיבוכר ויהיה לה' ולכן אמר ב' פעמים אשר ה' אלהיך נותן לך. אחת כנגד הארץ שהיא שלו וראוי שתתן לבעל השדה חלקו. והשנית מפאת הפרי עצמו כי הוא הנותן אותו. ואיך לא יקח חלקו. וזהו אמרו ולקחת מראשית פרי האדמה אשר נתן לך ה' אלהיך שהבחינה תחזור לפרי שזכר. וכאלו אמר תן לו משלו שאתה ושלך שלו. כי היה ענין הבכורים דרך חק והוראת אדנות לבעל השדה ואדון הארץ מידי שנה בשנה. ולהורות גם כן שהפרי הזה נתנו השם יתברך בהשגחתו בארץ. ולא מפאת הארץ ומפאת הפרי יבאו הבכורים. ובאמרו מראשית יורה על הכמות שיהיה מועט ועל האיכות שיהי' מהמובחר וראשית הפרי ההוא. ויורה ג\"כ על הזמן שיהי' מהקודם בבכור. ולהורות על ההכנעה והעבודה לאלהותו יתברך בחר בראשיות הדברים ראשית דגן ותירוש ויצהר. ראשית עריסה. ראשית פטר רחם באדם ובבהמה ראשית בכורי האדמה. ושאר הראשיות שזכרה ובאמרו אשר תביא מארצך מורה שבשדה או בכרם ראוי שיפרישם לבכורי' באופן שכאשר יביאם מארצו אל ביתו כבר יהיו בכורים. ואמר עוד שלא יטריחהו בהביאם בכלי כסף וכלי זהב כפי מעלת האדון אשר יובאו אליו כי אם בטנא והוא הכלי הנהוג אבל עובדי האדמה אשר יביאו בו הפירות על שלחנם. ועם כל זה החסידים הראשונים היו מביאים אותם בכבוד גדול בסלים וכלים נאים עם מתנות אחרות בידיהם כמו שארז\"ל במסכת בכורים פרק ג' ובספרי עשירים מביאים אותם בקלתות של זהב וכסף ועניים בסלים של ערבה קלופה. וחז\"ל נתנו בענין הבכורים משפטים:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 26:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_26%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>והיה כי תבא.</b> בעבור שכתוב בהניח ה' אמר השם כי יש מצות הן קודם בהניח ה' רק כאשר תבא והם הבכורים והמעשר וכתיבת התורה על האבנים ובנות מזבח והברכה והקלל' על שני ההרים:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 26:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_26%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְהָיָה כִּי תָבוֹא אֶל הָאָרֶץ.</b> אָמַר <b>וְהָיָה</b> לְשׁוֹן שִׂמְחָה, לְהָעִיר שֶׁאֵין לִשְׂמוֹחַ אֶלָּא בִּישִׁיבַת הָאָרֶץ, עַל דֶּרֶךְ אָמְרוֹ (תהלים קכו:ב) ״אָז יִמָּלֵא שְׂחוֹק פִּינוּ״ וְגוֹ׳."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> והיה כי תבא, \"It will be when you come, etc.\"</b> The Torah introduces this paragraph with the word והיה, indicating a joyous event; the message is that the only true reason for being joyful is when one is privileged to live in the Holy Land. Compare what David had to say about the return to Zion, i.e. (Psalms 126,2) \"then our mouths will be filled with laughter.\""
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Ki Tavo, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Ki_Tavo%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ונתנך ה' לראש ולא לזנב והיית רק למעלה ולא תהיה למטה, כי תשמע אל מצות ה' אלהיך אשר אנכי מצוך היום לשמור ולעשות\" (דברים כח, יג), נראה לי בסיעתא דשמיא: דידוע, תואר ישראל גדול מתואר יעקב ולכן לעתיד לא יקראו אלא בשם ישראל, ובשניהם יש אות יו\"ד בראש, אך יו\"ד דשם ישראל הוא כנגד יו\"ד דשם הוי\"ה הרומזת בחינת הראש שהוא כתר וחכמה כנודע, ולכן אותיות ישראל הם י' לראש, כי יו\"ד דשם ישראל היא עומדת בראש שם הוי\"ה וגם בראש השילוב שהוא שם יאהדונה\"י. אבל יו\"ד דשם יעקב הוא כנגד יו\"ד דשם אדנ\"י שעומדת בסוף שם אדנ\"י ובסוף שם בשילוב הנזכר והיא בחינת מלכות שהיא עקב הספירות. ונרמז זה בשם יעקב שהוא אותיות י' עקב, רוצה לאמר יו\"ד העומדת בעקב, מה שאין כן בשם ישראל נרמז י' לראש שהוא רוצה לומר יו\"ד העומדת לראש. וזה שנאמר \"ונתנך ה' לראש\" שתהיו נקראים בתואר ישראל שהוא י' לראש, \"ולא לזנב\" שלא תקראו עוד בשם יעקב שהוא י' עקב כלומר זנב, \"והיית רק למעלה ולא תהיה למטה\" פירוש ההפרש שיש בין מעלה ובין מטה הוא מספר צ\"א, דאמצע אותיות מעלה הם אותיות ע\"ל ואמצע מטה אות ט', וההפרש בין מספר ע\"ל למספר ט' הוא צ\"א שהם מספר חיבור הוי\"ה אדנ\"י, והיינו כי ע\"י שהאדם מקיים תורה ומצות לשם יחוד קודשא בריך הוא ושכינתיה, שהוא חיבור אדנ\"י, אז יוסיפו לו על אות ט' של מטה מספר צ\"א ויהיה מזה אותיות ע\"ל ואז אותיות מטה יהיו אותיות מעלה. ולזה אמר \"והיית רק למעלה ולא תהיה למטה\" יען \"כי תשמע אל מצות ה' אלהיך אשר אנכי מצוך\" כלומר לשם שמים בשביל שאנכי מצוך שבזה יהי יחוד קודשא בריך הוא ושכינתיה, שהם חבור הוי\"ה אדנ\"י שמספרם צ\"א, ואז ע\"י תוספת מספר זה תתעלה מאותיות מטה להיות אותיות מעלה וכאמור."
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · Second Year",
+      "he": "בן איש חי · שנה שנייה",
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Ki Tavo, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_2nd_Year%2C_Ki_Tavo%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "וראו כל עמי הארץ כי שם ה' נקרא עליך ויראו ממך (דברים כח, י) נראה לי בס\"ד דידוע הטעם ששם אדם הוא גדול משאר שמות של איש וגבר ואנוש מפני ששם אדם מכון כנגד שם הוי\"ה במלוי אלפי\"ן שעולה מספרו כמנין אדם ולכן כתיב (לד, לא) אדם אתם ואמרו רבותינו ז\"ל (יבמות סא.) אתם קרויים אדם ואין העכו\"ם קרויין אדם ומזה השם של אדם שנתכבדו בו ישראל דוקא נודע כי רק הם מלומדים בנסים יען כי ידוע שפועל הנסים יהיה על ידי שם הוי\"ה ב\"ה אבל פעולות הטבעיות נעשים ע\"י שם אלהים לכן תמצא אלהים גימטריא הטבע וכמו שכתוב המפרשים ז\"ל ואמרתי בס\"ד רמז שהנס נעשה ע\"י שם הוי\"ה כי שם הוי\"ה ככתבו במלוי אלפ\"ין עולה מספר מ\"ה, וקריאתו בשם אדנ\"י עולה ס\"ה הרי מספר נס וזה שאמר וראו כל עמי הארץ כי שם ה' הרמוז בתואר אדם נקרא עליך בלבד ולכן ויראו ממך כי מזאת יבינו שאתם נשפעים בשפע נסים ונפלאות: והנה עוד יש לישראל שם אחד המשפיע להם דוקא והוא שם שדי כי ידוע ששם זה משפיע לבעלי ברית קודש דוקא שהם ישראל אשר ברית קודש חתום בבשרם וכאשר עושין מילה ופריעה לילד אז נשלם בו שם שדי ע\"י גילוי העטרה שהיא בסוד יו\"ד כמו שכתבו המקובלים ז\"ל ולכן רק לישראל יש אחיזה בשם שדי וידוע ששם זה הוא משדד המערכות ולכן אין מזל לישראל (שבת קנו.) יען כי ע\"י שם זה ישתנה המזל להם מרע לטוב ולכן בו מתגברים על אויביהם כמו שכתוב (איוב כב,כה) \"והיה שדי בצריך\" ובזה יובן בסיעתא דשמיא להנחיל אוהבי יש (משלי ח, כא) ראשי תיבות הוי\"ה שד\"י ששמות אלו משפיעים ומאירים לאוהבי אלו ישראל דוקא ובזה יובן הטעם ששני שמות הוי\"ה שד\"י רשומים במזוזה זה כנגד זה כי שדי מלבר הוא כנגד תיבת \"והיה\" הכתובה מלגאו שבה רמוז שם הוי\"ה. והיינו מפני ששני שמות אלו הם שומרים את ישראל ובזה יבן \"כי בשם קדשו בטחנו\" (תהילים לג, כא) דמספר הוי\"ה ושד\"י עולה \"שם\" ולכן מספרם חמשה פעמים \"חיים\" שעל ידם ישתלשל שפע חיים לחמשה חלקים נרנח\"י (נפש, רוח נשמה, חיה, יחידה) שלנו ולכן אין כותבין ונותנין מזוזה לעכו\"ם ואם ישראל דר בבית העכו\"ם חייב במזוזה אבל אם יצא מבית העכו\"ם ואין ישראל נכנס לדור באותו בית אלא העכו\"ם דר שם צריך שיטול הישראל את המזוזה כשיצא:"
+        }
+      }
+    }
+  ],
+  "nitzavim": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 29:9:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_29%3A9%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "טַעַם <b>אַתֶּם נִצָּבִים הַיּוֹם לִפְנֵי ה' אֱלֹהֵיכֶם</b>, שֶׁאַתֶּם עוֹמְדִים וּמְזֻמָּנִים לִפְנֵי הַשֵּׁם כְּדֵי לַעֲמֹד בִּבְרִיתוֹ, כִּי לְקַבֵּל הַתּוֹרָה בְּבֵאוּרָהּ נֶאֶסְפוּ אֵלָיו. אוֹ שֶׁהָיוּ עוֹמְדִים לִפְנֵי הָאָרוֹן, וְהַבְּרִית הוּא הַשְּׁבוּעָה וְהָאָלָה אֲשֶׁר יַזְכִּיר, לְעָבְרְךָ בִּבְרִית ה' אֱלֹהֶיךָ וּבְאָלָתוֹ. וְיִתָּכֵן שֶׁכָּרַת עוֹד עִמָּם בְּרִית כַּבְּרִית הָרִאשׁוֹנָה אֲשֶׁר כָּרַת אִתָּם בְּהַר סִינַי (שמות כד ה-ח), שֶׁהִקְרִיב עֲלֵיהֶם עוֹלָה וְלָקַח חֲצִי הַדָּם לִזְרֹק עַל הַמִּזְבֵּחַ וַחֲצִי הַדָּם זָרַק עַל הָעָם, אֲבָל לֹא הֻצְרַךְ לְהַזְכִּיר זֶה. וְעַל דֶּרֶךְ הָאֱמֶת כְּבָר הוֹדַעְתִּיךָ הַבְּרִית הַזֹּאת:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "YE ARE STANDING THIS DAY ALL OF YOU BEFORE THE ETERNAL YOUR G-D. The meaning thereof is that you are standing and ready before G-d to be initiated into His covenant. For, in order to accept the Torah with its interpretation, they had gathered before him [Moses], or they may have stood before the ark of G-d. The covenant was the oath and imprecation which he mentioned — <i>that thou shouldest enter into the covenant of the Eternal thy G-d, and into His oath</i>. It is possible that he made another covenant with them like the first covenant which he made with them at Mount Sinai, namely, that he offered a burnt-offering on their behalf, and took half of the blood to sprinkle upon the altar and he sprinkled half of the blood upon the people, but it was unnecessary for him to mention this. And by way of the Truth, [the mystic teachings of the Cabala], I have already informed you of [the secret of] this covenant."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 29:9:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_29%3A9%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "אתם נצבים וגו' עד כי אתם ידעתם וגו'. עם היות שכפי הדין (בגיטין ד' י\"א) וכתובו' פרק הכותב (ד' י\"א) זכין את האדם שלא בפניו ואין חבין את האדם שלא בפניו (שבועות דף מ\"ז) ושאין אדם מוריש שבועה לבניו ר\"ל לחייבם בשבועה אשר הוא עשה לבניו בימיו. אין ספק שאם אדם קבל הלואה מאחר שחייב בפרעונה הוא ובניו עד עולם. כי כמו שהבני' זוכים בירוש' נכסי אביהם. ככה הם מחוייבים לפרוע חובותיה' וחיוב האבות כשיהיה בדרך הזה רוצה לומר ממה שקבלו בדרך הלואה מוטל על הבני' אף על פי שלא היו עדיין בעולם. ומזה הצד היה העבד הכנעני ירושה על הבני' כמו שאמרה תורה (פ' בהר) והתנחלתם אותם לבניכם אחריכם לפי שהיו מקנת כספו של אדם כשאר נכסיו. וידוע שהש\"י זכה בישראל אם מפני שהוציאם מכור הברזל ממצרי' מבית עבדים והם ומקניהם וקנינם היו מאתו ומידו כמו שכתוב כי לי בני ישראל עבדים עבדי הם אשר הוצאתי אותם מארץ מצרים. ולפי שזכה בגופותיהם כעבדים כנעניי' וזכה גם כן בנפשותיה' לפי שהשלימ' שלמות נפשיי במתן תורתו לכן הכניסם בברית הראשון בהוציאו אותם ממצרי' והיה הברית ההוא בדם שזרק עליה'. להורות שגופם ונפשותם כי הדם הוא בנפש יכפר כלם היו משועבדים אליו יתברך. ולכן אמרו בעת ההכנסה באותו ברית נעשה ונשמע. ור\"ל בגופותינו נעשה ונעבוד כעבדים אל אדוניהם ובנפשותינו נשמע ונאמין כתלמידי' לרבם. ולפי שעתה רצה הש\"י לעשות עמהם חסד אחר והוא בירושת הארץ הקדושה הביא הצורך שיכנסו בברית חדשה לפי שהראשון היה על שעבוד גופם והכנעת אמונתם. והשנית היא על ירושת הארץ. והיה ענין זה הברית וכונתו שלא בחרבם יירשו ארץ. ולא הורישוה מאבותיה' אבל שהש\"י נתנה אליהם לא במתנה כי אם בתורת הלואה כמו שכתוב. והארץ לא תמכר לצמיתות כי לי הארץ. ושיתחייבו לעבוד בה את אדוני הארץ. ושלא יעבדו אלוה אחר זולתו כי יהיה זה מרד וקשר גדול אליו. הנה התבאר מזה צורך הברית הזה ותכליתו. והתבאר עם זה גם כן שהאומה הזאת היא לפניו ית' כעבדי' נרצעים עד עולם ושבניה' ובני בניהם הם כעבדי' כנעניים וככושיי' שלא יהיו חפשים בשום צד. וכמו שכתוב (עמוס ט') הלא כבני כושיים אתם לי בית ישראל. ובערך הארץ הנבחרת אשר לקחו מאתו יתברך וחייבו עצמם לשבת בה ולתת הבכורים והתרומה והמעשרות ושאר המצות התלויות בארץ הם בהכרח כגרי' ותושבי' עם אלהינו ומחוייבי' הם ובניה' עד עולם לשבת בארץ הזאת ולפרוע החוב אשר הסכימו בראשונה עם אדוני הארץ לפרעו שהם המצות שקבלו על עצמן בעת שנכנסו בעבודתו והוציא' מעבדות מצרי' ובעת שנכנסו לארץ וקבלוה על מנת כך ועל כן אמרו חכמינו ז\"ל בפרק ר' עקיבא (דף כ\"ז) שכל בר ישראל מושבע מהר סיני לפי שאז נכנסו לעבודת האל יתברך וכל זרעם היוצא מהם הוא באותו חיוב ועבדות לא יצא חפשי הרי לך שמפאת הגוף ומפאת הנפש ומפאת ארץ מגוריה' אשר גרו בה. היו הבנים מחוייבי' ונכללים בברית שקבלו אבותם. לא מצד השבועה שעשו כי עם מדין העבדות אשר קבלו בהוציאו אותם מארץ מצרים ומפאת התורה שקבלו בפקדון והארץ הנבחר' שקבלו בהלואה. ואל זה בודאי כוונו חכמינו זכרונם לברכה במדרש תנחומא בפרשה זו באמרם שהיו הנשמות כלם בשעת הברי' ובענין האכלוסא שאמרו ג\"כ לפי שהיה הברי' ההוא כולל לכל העתידים לבא בכל הדורות ולא היה פקפוק להתחדש בשום צד על שעבוד הברי'. כי אם היה הברי' ההוא כדרך שני אוהבים שעושי' זה לזה ברי' אהבה ונאמנו' היה הספק עצום וקשה ההתר' איך יחוייבו בו ובשבועתו הבנים אשר עדיין לא היו בעולם אבל להיותו ברית ושבועה חוב גמור שהיו גופותיה' חייבי' ומשועבדי' וארצות' גם כן. איך יתכן שהבאי' מהם יסורו מאותו חיוב האם יוכלו להוציא עצמם בני העבדים כנעניים מן העבדות אשר יולדו בו והורישו מאבותיה'. וזהו עקר הברי' והאלה אשר לא תופר לעולם. וזה שאמר משה רבינו עליו השלום בפרש' ואתחנן לא את אבותינו כרת ה' את הברית הזאת כי אתנו אנחנו אלה פה וגו' לפי שחיוב הברי' היה חוב הכרחי כולל לדור הראשון ולזרעו עד אלף דור. וזהו מאמר הנביא (ירמיה לא ל\"ט) כה אמר ה' נותן השמש לאור יומם חקות ירח וככבים לאור לילה רוגע הים ויהמו גליו וגו' אם ימושו החקים האלה מלפני נאם ה' גם זרע ישראל ישבתו מהיות גוי לפני כל הימי'. ויחזקאל אמר (סי' כ') והעולה על רוחכם היה לא תהיה אשר אתם אומרים נהיה כגוים וגו'. ואמר והוצאתי אתכם מן העמי' וקבצתי אתכם מכל הארצו' וגו' עד והבאתי אתכם במסור' הברי' וברותי וגו'. וענין הנבואו' האלה כלם הוא שהשם יתברך אמר לישראל אנכי הוצאתי אתכם ממצרים אני דבקתי בכם שכינתי אני נתתי לכם את ארצי כדי שתכירו אלדותי ותשמרו מצותי והיה אם לא תשמעו בקולי ותעבדו אלהים אחרי' ונסחת' מעל פני האדמה כי כמו שנתתי לכם את הארץ כן אקחנה מכם ואסלק שכינתי מביניכם. ואם תאמרו שאין לי עוד חלק ונחלה בכם ותהיו כגויי הארץ דעו שהיה לא תהיה כי עבדי אתם בגופותיכם. ולכן בחימה שפוכה אמלוך עליכם. ואם מלכי העכו\"ם יחזיקו בכם אני אקבץ אתכם והוצאתי אתכם מארצ' והבאתי אתכם במסור' הברי' שהוא הברית הראשון שכרתי אתכם על עצמכם שהוצאתי אתכם מארץ מצרי' להיות לי עבדי'. ולהיות יסוד הברית והשעבוד הנצחי כלו יציאת מצרים היה תמיד נזכר בפי השם יתברך ובפי נביאיו. והיו מועדי ה' כלם זכר ליציאת מצרים כי זה מורה על ההשתעבדו' הנצחי:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 29:9:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_29%3A9%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>אתם נצבים לפני ה' אלהיכם.</b> סביבו' הארון:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 29:9:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_29%3A9%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אַתֶּם נִצָּבִים.</b> צָרִיךְ לָדַעַת כַּוָּנַת מַאֲמָר זֶה. עוֹד לָמָּה הֻצְרַךְ לְפָרֵט <b>רָאשֵׁיכֶם</b> וְגוֹ׳ <b>טַפְּכֶם</b> וְגוֹ׳ וְלֹא הִסְפִּיק לוֹמַר בְּדֶרֶךְ כְּלָל ״כֻּלְּכֶם״. עוֹד צָרִיךְ לָדַעַת טַעַם הַבְּרִית הַזֶּה, הֲלֹא בְּסָמוּךְ אָמַר ״אֵלֶּה דִבְרֵי הַבְּרִית״ (דברים כח:סט), וְאִם רָצָה לִכְלֹל גַּם הָאָמוּר בְּפָרָשָׁה זוֹ בִּכְלַל הַבְּרִית, הָיָה לוֹ לְהַקְדִּים הַדְּבָרִים וְיֹאמַר עַל הַכֹּל ״אֵלֶּה דִבְרֵי הַבְּרִית״."
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> אתם נצבים היום, \"You are standing today, etc.\"</b> We have to analyse what these words are meant to tell us. Besides, why did Moses have to single out ראשיכם, טפכם, \"your heads and your children,\" and did not simply say כלכם, \"all of you?\" Moreover, what was the reason for this covenant? Just a few lines ago (28,69) Moses had written: \"these are the words of the covenant, etc.\" If Moses was anxious to include what is written in this portion in the covenant, he should have written this chapter sooner and everything would have been included in what are described as \"the words of the covenant in 28,69.\""
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Nitzavim, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Nitzavim%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"כי קרוב אליך הדבר מאד, בפיך ובלבבך לעשותו\" (דברים ל, יד). נראה לי בסייעתא דשמיא, על פי מה שכתב מהרי\"א אבוהב, מדברי רבותינו זכרונם לברכה, באגדת בראשית, בפסוק \"שמעו דבר ה'\" (ירמיהו ב, ד), 'אין \"דבר\" אלא שמירת שבת כמה דאמרינן, \"ממצוא חפציך ודבר דבר\" (ישעיהו מח, יג), אמר הקדוש ברוך הוא לישראל, אפילו אם עברתם על עשרת הדברות, שמרו שבת ואסלח לכם', עד כאן:"
+        }
+      }
+    },
+    {
+      "en": "Rambam · Mishneh Torah",
+      "he": "רמב״ם · משנה תורה",
+      "ref": "Mishneh Torah, Repentance 5:1",
+      "kind": "halakhah",
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Repentance_5%3A1",
+      "versions": {
+        "he": {
+          "title": "Wikisource Mishneh Torah",
+          "source": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+          "license": "CC-BY-SA",
+          "text": "רשות לכל אדם נתונה: אם רצה להטות עצמו לדרך טובה ולהיות צדיק - הרשות בידו, ואם רצה להטות עצמו לדרך רעה ולהיות רשע - הרשות בידו.הוא שכתוב בתורה: \"הן האדם היה כאחד ממנו לדעת טוב ורע\", כלומר: הן מין זה של אדם היה יחיד בעולם ואין מין שני דומה לו בזה הענין, שיהא הוא מעצמו בדעתו ובמחשבתו יודע הטוב והרע ועושה כל מה שהוא חפץ, ואין מי שיעכב בידו מלעשות הטוב או הרע. וכיון שכן הוא \"פן ישלח ידו\"."
+        }
+      }
+    }
+  ],
+  "vayeilech": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 31:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_31%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיֵּלֶךְ מֹשֶׁה</b>, כַּאֲשֶׁר הִשְׁלִים כָּל דְּבָרָיו אָז הָלְכוּ כָּל הַנִּצָּבִים לְפָנָיו וְהַטַּף וְהַנָּשִׁים אִישׁ לְאֹהָלָיו, וְלֹא הֻצְרַךְ הַכָּתוּב לְהַזְכִּיר זֶה כִּי כְּבָר אָמַר (לעיל כט ט יא), אַתֶּם נִצָּבִים הַיּוֹם כֻּלְּכֶם לִפְנֵי ה' אֱלֹהֵיכֶם וְגוֹ' לְעָבְרְךָ בִּבְרִית ה' אֱלֹהֶיךָ, וְאַחַר עָבְרָם בַּבְּרִית יֵלְכוּ מִפָּנָיו. וְיֹאמַר הַכָּתוּב עַתָּה כִּי מֹשֶׁה הָלַךְ מִמַּחֲנֵה לְוִיָּה אֶל מַחֲנֵה יִשְׂרָאֵל לְכַבְּדָם, כְּמִי שֶׁיִּרְצֶה לְהִפָּטֵר מֵחֲבֵרוֹ וּבָא לִטֹּל רְשׁוּת מִמֶּנּוּ:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND MOSES WENT. When Moses concluded his words, all who stood before him, and the young children, and the women returned to their own tents. It was not necessary for Scripture to mention this [that they returned to their tents], for it already stated, <i>Ye are standing this day all of you before the Eternal your G-d;</i> <i>that thou shouldest enter into the covenant of the Eternal thy G-d</i>, and [it is self-understood that] after having entered the covenant they would go away from him [Moses]. And so Scripture now states that Moses went from the camp of the Levites to the camp of the Israelites in order to show them honor, like someone who wishes to take leave of his friend and comes to ask permission of him."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 31:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_31%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וילך משה וידבר וגו'. עד ויכתוב משה וגו'. כבר כתבתי בהקדמת זה הספר שעד כאן ספרה התורה מה שדבר משה לישראל. ומכאן ואילך יספר מה שעשה אחרי שדבר דבריו אליהם ואומר. שאחרי שהשלים משה לקיים את דברי הברית עם כל ישראל הלכו איש לאהלו. ואח\"כ רצה משה להפטר מהם כי בא יומו. וכדי לכבדם הלך ממחנה לויה אשר היה יושב שמה כדברי הרמב\"ן אל מחנה ישראל כאדם הרוצה ללכת מן העיר אל מקום אחר והולך לבית חבירו להפטר ממנו ברשותו להיותו חביב אצלו. והלך בפרט אצל כל שבט ושבט להודיעם שהוא מת ולהפטר מהם לאהבתו אותם. וזהו אמרו וילך משה וידבר את הדברים האלה אל כל ישראל. ולא יחזור אל כל ישראל בלבד לענין הדברים כי אם שהלך אל כל ישראל ממחנה למחנה וידבר אליהם שם הדברים האלה. והותר בזה הספק הראשון:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 31:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_31%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>וילך.</b> הלך אל כל שבט ושבט להודיע שהוא מת שלא יפחדו וחזק לבם בדברי יהושע על כן כתוב אחריו ואתה תנחילנה אותם ולפי דעתי כי אז ברך השבטים ואם ברכותיהם מאוחרות במכתב:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 31:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_31%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיֵּלֶךְ מֹשֶׁה.</b> צָרִיךְ לָדַעַת לְהֵיכָן הָלַךְ, וְיוֹנָתָן תִּרְגֵּם שֶׁהָלַךְ לְמִשְׁכַּן בֵּית אוּלְפָנָא, וְהַמְּפָרְשִׁים אָמְרוּ (עיין רמב״ן ורבינו בחיי) שֶׁהָלַךְ מִמַּחֲנֵה לְוִיָּה לְמַחֲנֵה יִשְׂרָאֵל כְּאָדָם הַנִּפְטָר מֵחֲבֵירוֹ, וְהַכָּתוּב סָתוּם הוּא, וְאֵין מִמֶּנּוּ הֶכֵּר לְאֶחָד מֵהַדְּרָכִים. עוֹד צָרִיךְ לָדַעַת מִי הֵעִיר אֶת רוּחַ מֹשֶׁה לָדַעַת שֶׁמָּלְאוּ יָמָיו וּשְׁנוֹתָיו, וַהֲלֹא אָמְרוּ בַּגְּמָרָא (שבת ל.) שֶׁאֵין מוֹדִיעִין לָאָדָם יָמָיו וּשְׁנוֹתָיו, וּמִי הוֹדִיעוֹ לְמֹשֶׁה?"
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> וילך משה, \"Moses went, etc.\"</b> We need to know where Moses went. Yonathan ben Uzziel translates that Moses went to the study hall. Other commentators such as Nachmanides and Rabbeynu Bachyah say that he went from the camp of the Levites to the encampment of the Israelites much like a man who takes leave from his friends. The wording of the Torah is vague and does not provide a clue as to where Moses actually went. Another thing we are entitled to know is who told Moses that he would die on that day. Have we not been told in <i>Shabbat</i> 30 that man is not informed of precisely how long he will live? If that is correct, who told Moses that he would die on that day?"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Vayeilech, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Vayeilech%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"הקהל את העם האנשים והנשים והטף וגרך אשר בשעריך למען ישמעו ולמען ילמדו ויראו את ה' אלהיכם, ושמרו לעשות את כל דברי התורה הזאת\" (דברים לא יב), הלא זאת מודעת כי קיום מצות התורה וכל פרטי הלכות שלה לא יהיה אלא רק על ידי חכמי הדור שמקהילים קהלות ברבים ללמדם את הדרך אשר ילכו בה, ואת המעשה אשר יעשון; לפיכך משה רבנו עליו השלום תקן להם לישראל לדרוש להם מדי שנה בשנה הלכות חג בחג הלכות פסח בפסח הלכות עצרת בעצרת, ווכמו שנאמר: \"הקהל את העם וכו' למען ילמדו וכו' ושמרו לעשות את כל דברי התורה הזאת\":"
+        }
+      }
+    }
+  ],
+  "haazinu": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 32:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_32%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>הַאֲזִינוּ הַשָּׁמַיִם</b>, עַל דֶּרֶךְ הַפְּשָׁט צָדְקוּ דִּבְרֵי ר\"א, כִּי הַכְּתוּבִים יִתְּנוּ עֵדֵיהֶם בְּכָל הַדְּבָרִים שֶׁהֵם קַיָּמִים וְעוֹמְדִים, וְכֵן שִׁמְעוּ הָרִים אֶת רִיב ה' (מיכה ו ב), וְגַם אֶבֶן יְהוֹשֻׁעַ, כִּי שָׁם כְּתִיב (יהושע כד כז) כִּי הִיא שָׁמְעָה. וְעַל דֶּרֶךְ הָאֱמֶת הֵם הַשָּׁמַיִם וְהָאָרֶץ הָרִאשׁוֹנִים הַנִּזְכָּרִים בִּבְרֵאשִׁית, כִּי הֵם יָבוֹאוּ בַּבְּרִית עִם יִשְׂרָאֵל. עַל כֵּן אָמַר שֶׁיַּאֲזִינוּ הַשָּׁמַיִם וְיִשְׁמְעוּ הַתְּנָאִים וְאֵיךְ יַעֲשֶׂה בָּהֶם:"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "GIVE EAR, YE HEAVENS. By way of the plain meaning of Scripture, the words of Rabbi Abraham ibn Ezra are correct that the Scriptures designate as witnesses all things which exist and endure. Similarly, <i>Hear O ye mountains, the Eternal’s controversy</i>. So also with reference to the stone that Joshua set up [after he made the covenant with the people], for there it is written, <i>for it hath heard</i> [<i>all the words of the Eternal which He spoke unto us</i>]. And by way of the Truth, [the mystic teachings of the Cabala], the reference here is to the first [higher] heavens and earth mentioned in Genesis, for it is they that shall enter the covenant with Israel. Therefore, he states that the heavens should give ear and listen to the conditions, and how he will apply them."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 32:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_32%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "האזינו השמים ואדברה וגו'. עד הלה' תגמלו זאת וגו', שיערתי בשירה הזאת ששה חלקים מתחלפים בכונתם:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 32:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_32%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>האזינו.</b> כבר פירשתי בספרי כי מלת האזינו מגזרת אזן כאילו אמר הטו אזן:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 32:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_32%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>הַאֲזִינוּ הַשָּׁמַיִם וְגוֹ׳.</b> יֵשׁ לְהָעִיר רִאשׁוֹנָה לָמָּה אָמַר ״וַאֲדַבֵּרָה״, וְלֹא אָמַר עַל זֶה הַדֶּרֶךְ ״הַאֲזִינוּ הַשָּׁמַיִם דְּבָרַי״. ב׳ לָמָּה לֹא כָּלַל אוֹתָם יַחַד וְיֹאמַר ״הַאֲזִינוּ הַשָּׁמַיִם וְהָאָרֶץ״, אוֹ ״שִׁמְעוּ שָׁמַיִם וָאָרֶץ״: ג׳ לָמָּה לַשָּׁמַיִם אָמַר לְשׁוֹן הַאֲזָנָה וְלָאָרֶץ אָמַר לְשׁוֹן שְׁמִיעָה: ד׳ לָמָּה לַשָּׁמַיִם אָמַר לְשׁוֹן צִוּוּי ״הַאֲזִינוּ״ לְנוֹכֵחַ, וְלָאָרֶץ אָמַר ״וְתִשְׁמַע״ שֶׁהָיָה לוֹ לוֹמַר ״וְשִׁמְעִי הָאָרֶץ״: ה׳ לָמָּה לַשָּׁמַיִם אָמַר ״וַאֲדַבֵּרָה״ דִּבּוּר קָשֶׁה וְלָאָרֶץ אָמַר ״אִמְרֵי פִי״ אֲמִירָה רַכָּה: ו׳ לָמָּה דִּקְדֵּק לוֹמַר ״אִמְרֵי פִי״ וְלֹא אָמַר ״אֲמָרַי״:"
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> האזינו השמים ואדברה, \"Give ear, O, heavens, and I will speak, etc.\"</b> First of all we must understand why Moses added the word: \"and I will speak.\" Why did he not simply say האזינו השמים דברי, \"give ear to my words, O heavens?\" Secondly, why did Moses not lump heavens and earth together and write: האזינו השמים והארץ, or שמעו השמים והארץ? Thirdly, why did Moses use the word להאזין when he referred to the listening done by the heavens whereas he used the expression שמיעה when describing the kind of listening he wanted the earth to do? Fourthly, why did Moses use an imperative when ordering the heavens to listen, i.e. האזינו, whereas when speaking to the earth he simply said תשמע instead of שמעי? Fifthly, why did he say that what he had to say to the heavens was tough talk, ואדברה, whereas when speaking to the earth he used the term אמירה indicating soft talk? Sixthly, why did he speak about אמרי פי, \"the words of my mouth,\" instead of simply \"my words?\""
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, Ha'Azinu, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_Ha%27Azinu%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"ה' בדד ינחנו ואין עמו אל נכר\" (דברים לב, יב), נראה לי בסיעתא דשמיא דאמרו רבותינו זכרונם לברכה: עתידה ארץ ישראל שתוציא גלוסקאות וכלי מילת, נמצא עתה האדם טורח באכילה לחרוש ולזרוע ולהשקות ולקצור ולדוש ולטחון וללוש ולאפות עד שתהיה גלוסקא לפניו, אך לעתיד תוציא ארץ ישראל גלוסקא שלימה ויתלוש ויאכל, וכן עתה האדם יגע בכסות הן בבגדי פשתן הן בבגדי משי לעשות כמה מלאכות עד שיהיה בגד ארוג לפניו, ולעתיד תוציא הארץ כלי מילת שהם בגדים ארוגים שהאדם תולש ומתכסה בהם, ועוד אמרו רבותינו זכרונם לברכה בענין שתיה- אם רוצה לשתות יין צריך לעשות כמה מלאכות עד שימצא היין לשתות, ולעתיד יביא ענבה אחת גדולה כחבית גדולה ומניחה בזוית ביתו ונוקב אותה ומוציא יין מתוכה ושותה בכל עת שירצה, ולפי זה הנאה העתידה לבוא תדמה להנאת התינוק שיש לו מן דדי אמו שהדדים נותנים לו חלב שיש בו טעם וכח של כל מאכלים שהאם אוכלת, ואין התינוק טורח להשיג הנאתו זאת, אלא כל פעם שירצה לינק מנחת לו אמו הדד בפיו ויונק חלב שכל כח המאכלים שאכלה אמו ישנם בו, וזה שאמר \"ה' בדד ינחנו\" קרי ביה \"בדד\" בשו\"א תחת ב' כדי שתהיה אות ב' אות השמוש ועיקר התיבה \"דד\", כלומר דוגמת הנאה שתהיה מן הדד, ואותו זמן \"אין עמו אל נכר\" כי יתקיים מה שאמר הכתוב: \"ואת רוח הטומאה אעביר מן הארץ\" (זכריה יג, ב), אי נמי \"בדד\" רמז לתורה שבעל פה שיש בה שמונה דרגין שהם ארבע וארבע דהיינו כשר ופסול וטמא וטהור חייב וזכאי אסור ומותר ולכן נקראת \"דד\". או יובן- \"דד\" רמז לשני דלתי\"ן של שם שד\"י ושם אדנ\"י שנפגמו בחטא שהחטיא הנחש את חוה, כמו שכתבו המקובלים בפסוק \"הנחש השיאני\" (בראשית ג, יג) שנשאר \"שי\" ו\"אני\", ועליהם רמז הכתוב: \"לשקוד על דלתותי יום יום\" (משלי ח, לד), ולעתיד יתוקנו ויושלמו ואז בשלימות ה\"דד\" הנזכר \"ינחנו\" לישראל ואז \"ואין עמו אל נכר\". או יובן בסיעתא דשמיא \"דד\" רמז לסוכה שהיא מספר הוי\"ה אדנ\"י שהם כ\"ו ה\"ס אותות סוכה, וכל שם הוא ארבע אותיות ובזה ה\"דד\" שהוא הסוכה ינחנו לישראל דוקא כי רק ישראל ישמח בצל סוכתו מפני שהסוכה היא סוד אור מקיף, ואין יניקה מן אור מקיף אלא לישראל מה שאין כן אומות העולם, \"ואין עמו אל נכר\" שאין הקליפות יונקים מן אור זה בסוד \"והנחש היה ערום\" (בראשית ג, א), ולכן נהגו לסכך בענפי אילן מפני כי \"אילן\" עולה מספר \"סוכה\" לכן ענפי אילן הם מצוה מן המובחר, ופה עירנו המנהג לסכך בענפים של דקל- \"צדיק כתמר יפרח\" (תהלים צב, יג):"
+        }
+      }
+    }
+  ],
+  "vzot-haberachah": [
+    {
+      "en": "Ramban",
+      "he": "רמב״ן",
+      "ref": "Ramban on Deuteronomy 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ramban_on_Deuteronomy_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אִישׁ הָאֱלֹהִים</b>, לְהַגִּיד כִּי בִּרְכָתוֹ מְקֻיֶּמֶת, כִּי אִישׁ הָאֱלֹהִים הָיָה וּתְפִלַּת יְשָׁרִים רְצוֹנוֹ. וְהִנֵּה יִקְרָא הַכָּתוּב לְמֹשֶׁה רַבֵּינוּ <b>אִישׁ הָאֱלֹהִים</b> וְכֵן שְׁאָר הַנְּבִיאִים וְאֵלִיָּהוּ וְזוּלָתָם, וְלֹא יֹאמַר הַכָּתוּב <b>אִישׁ ה'</b>, אֲבָל יֹאמַר מֹשֶׁה עֶבֶד ה' (דברים ל\"ד:ה'), וְהַטַּעַם יָדוּעַ לְכָל מַשְׂכִּיל. וְכֵן עַל דֶּרֶךְ הָאֱמֶת וְזֹאת הִיא הַבְּרָכָה, כִּי מֵאֵת ה' הָיְתָה זֹּאת (תהלים קיח כג), וְכֵן בְּיַעֲקֹב נֶאֱמַר (בראשית מט כח) וְזֹאת אֲשֶׁר דִּבֶּר לָהֶם אֲבִיהֶם, זֹאת הַבְּרָכָה הוּא שֶׁאָמַר דָּוִד (תהלים קיט נו), זֹאת הָיְתָה לִּי כִּי פִקֻּדֶיךָ נָצָרְתִּי, יִרְמֹז לְצִיּוֹן עִיר דָּוִד כִּי שָׁם צִוָּה ה' אֶת הַבְּרָכָה חַיִּים עַד הָעוֹלָם, וְהַמַּשְׂכִּיל יָבִין. וּלְזֶה הַסּוֹד נִתְכַּוְּנוּ רַבּוֹתֵינוּ בַּמִּדְרָשׁ שֶׁאָמְרוּ (בראשית רבה ק':י\"ב), וְזֹאת אֲשֶׁר דִּבֶּר לָהֶם אֲבִיהֶם, עָתִיד אָדָם כַּיּוֹצֵא בִּי לְבָרֵךְ אֶתְכֶם, וּמִמָּקוֹם שֶׁפָּסַקְתִּי אֲנִי מִשָּׁם הוּא מַתְחִיל, כֵּיוָן שֶׁעָמַד מֹשֶׁה רַבֵּינוּ פָּתַח לָהֶם בִּוְזֹאת הַבְּרָכָה, מֵאוֹתוֹ מָקוֹם שֶׁפָּסַק לָהֶם אֲבִיהֶם, הֱוֵי וְזֹאת אֲשֶׁר דִּבֶּר לָהֶם אֲבִיהֶם. אָמַר לָהֶם, הַבְּרָכוֹת הַלָּלוּ אֵימָתַי מַגִּיעוֹת אֶתְכֶם, מִשָּׁעָה שֶׁתְּקַבְּלוּ אֶת הַתּוֹרָה שֶׁכָּתוּב בָּהּ וְזֹאת הַתּוֹרָה וְגוֹ', כִּי הַמִּלָּה הַזֹּאת תִּרְמֹז לַבְּרָכָה שֶׁהִיא הַתּוֹרָה וְהִיא הַבְּרִית, דִּכְתִיב (בראשית יז י) זֹאת בְּרִיתִי. וּכְבָר הִזְכַּרְתִּי זֶה (ויקרא טז ג):"
+        },
+        "en": {
+          "title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH002108945/NLI",
+          "license": "CC-BY",
+          "text": "AND THIS IS THE BLESSING WHEREWITH MOSES THE MAN OF G-D BLESSED THE CHILDREN OF ISRAEL BEFORE HIS DEATH. It states <i>the man of G-d</i> in order to indicate that his blessing will be fulfilled because he was the man of G-d, <i>and the prayer of the upright is His delight</i>. Now Scripture calls Moses our teacher <i>the man of G-d</i>, and so also the rest of the prophets, Elijah, and others, but it does not state “the <i>man</i> of the Eternal;” instead it says <i>Moses the ‘servant’ of the Eternal</i>. The reason is known to every student learned in [the mystic lore of] the Torah. So also by way of the Truth, [the expression <i>‘v’zoth habrachah’</i> (<i>and this is the blessing</i>) means that] “<i>v’zoth</i> is the blessing” [as explained further on], for <i>From the Eternal has ‘zoth’</i> (<i>this</i>) <i>come</i>. Similarly it is said in the case of Jacob, <i>‘v’zoth’</i> (<i>and ‘this’ is</i>) <i>what their father</i> [Jacob] <i>spoke unto them</i>. It was this blessing that David meant when he said, <i>‘Zoth’</i> (<i>this</i>) <i>came to pass unto me, because I have kept Thy precepts</i>, alluding to Zion the city of David, <i>for there the Eternal commanded the blessing, even life forever</i>. The student learned in the mysteries of the Cabala will understand. Our Rabbis meant this secret in their interpretation in Bereshith Rabbah: “<i>‘v’zoth’</i> (<i>and this is</i>) <i>what their father spoke unto them</i>. A man like me is destined to bless you, and, from the very place where I [Jacob] concluded — from there will he begin. At the moment Moses our teacher rose to bless them, he began with <i>‘v’zoth habrachah’</i> (<i>and this is the blessing</i>) — from the very place where their father concluded. This then is the meaning of the expression <i>‘v’zoth’ what their father spoke unto them</i> [their father Jacob told them that the next blessing they receive would be from a man who will begin with <i>v’zoth</i> — <i>v’zoth habrachah</i>]. He [i.e., the patriarch Jacob] said to them: When will these blessings reach you? From the time you accept the Torah, in which is written, <i>‘V’zoth’</i> (<i>And this is</i>) <i>the Law</i> etc. ” For this word <i>zoth</i> alludes to the blessing which is the Torah, and this is the covenant, as it is written <i>‘Zoth’</i> (<i>this is</i>) <i>My covenant</i>. I have already mentioned this."
+        }
+      }
+    },
+    {
+      "en": "Abarbanel",
+      "he": "אברבנאל",
+      "ref": "Abarbanel on Torah, Deuteronomy 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Abarbanel_on_Torah%2C_Deuteronomy_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Torah Commentary of Yitzchak Abarbanel, Warsaw 1862",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001088711",
+          "license": "Public Domain",
+          "text": "וזאת הברכה אשר ברך משה וגו' עד יחי ראובן ואל ימות, שיערתי אני בזאת הפרשה ארבעה חלקים:"
+        }
+      }
+    },
+    {
+      "en": "Ibn Ezra",
+      "he": "אבן עזרא",
+      "ref": "Ibn Ezra on Deuteronomy 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "On Your Way",
+          "source": "http://mobile.tora.ws/",
+          "license": "Public Domain",
+          "text": "<b>וזאת הברכה.</b> כברכת יעקב:"
+        }
+      }
+    },
+    {
+      "en": "Or HaChaim",
+      "he": "אור החיים",
+      "ref": "Or HaChaim on Deuteronomy 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Deuteronomy_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְזֹאת הַבְּרָכָה.</b> צָרִיךְ לָדַעַת אָמְרוֹ ״וְזֹאת״ בְּתוֹסֶפֶת וָא״ו בִּתְחִלַּת עִנְיָן. עוֹד צָרִיךְ לָדַעַת לְאֵיזֶה עִנְיָן נֶאֱמַר כָּל הַכָּתוּב, אִם לְהוֹדִיעַ הַמְּבָרֵךְ וְהַמִּתְבָּרֵךְ הֲלֹא נִכָּרִים הֵם הַדְּבָרִים בְּלֹא פָּסוּק זֶה אִם הָיָה מַתְחִיל מִפָּסוּק ״וַיֹּאמֶר״ וְגוֹ׳, וְאִם לְהוֹדִיעַ כִּי זֶה הָיָה לִפְנֵי מוֹתוֹ סָמוּךְ לְמִיתָתוֹ, מוּבָנִים הֵם הַדְּבָרִים מִמַּה שֶׁלְּפָנָיו וּלְאַחֲרָיו שֶׁסָּמוּךְ לְמִיתָתוֹ הָיוּ הַדְּבָרִים. וּמַה גַּם כִּי מַה צֹרֶךְ יֵשׁ בְּהוֹדָעַת הַזְּמַן?"
+        },
+        "en": {
+          "title": "Or Hachayim, trans. Eliyahu Munk",
+          "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
+          "license": "CC-BY",
+          "text": "<b> וזאת הברכה, and this is the blessing, etc.</b> We need to explain the conjunctive letter ו at the beginning of this verse. Moreover, we need to examine the need for the entire verse. If the Torah meant to inform us as to who was the person who bestowed this blessing and who it was bestowed upon, surely we would have known this without the benefit of this verse. All the Torah had to do was to commence with the word ויאמר in verse two and I would have known all this. If, on the other hand, the Torah wanted to inform us that Moses bestowed these blessings immediately prior to his death, this too had become clear from what the Torah had written in the previous paragraph. Besides, why was it important to record precisely when Moses bestowed these blessings?"
+        }
+      }
+    },
+    {
+      "en": "Ben Ish Chai · First Year",
+      "he": "בן איש חי · שנה ראשונה",
+      "ref": "Ben Ish Hai, Halachot 1st Year, V'Zot HaBerachah, Introduction 1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Ben_Ish_Hai%2C_Halachot_1st_Year%2C_V%27Zot_HaBerachah%2C_Introduction_1",
+      "versions": {
+        "he": {
+          "title": "Ben Ish Hai -- Wikisource",
+          "source": "https://he.wikisource.org/wiki/%D7%91%D7%9F_%D7%90%D7%99%D7%A9_%D7%97%D7%99",
+          "license": "Public Domain",
+          "text": "\"וליוסף אמר מבורכת ה' ארצו ממגד שמים מטל ומתהום רובצת תחת\", נ\"ל בס\"ד יוסף הצדיק עליו השלום הואר בחינת היסוד, אך הוא למעלה בדוכרא שהוא סוד שם הוי\"ה בסוד התפארת, ולא בנוקבא שהוא סוד שם אדני במלכות, ולכן מבורכת ה' ארצו בשם הוי\"ה הנקרא שמים שהוא בתפארת, ולז\"א ממגד שמים מטל הוא ט\"ל אותיות דשם הוי\"ה בארבע מילואיו ע\"ב ס\"ג מ\"ה ב\"ן שיש בו ט\"ל אותיות, וידוע שכל צדיק מכונה בשם יוסף על שם שהוא מוסיף והולך כמ\"ש רז\"ל ת\"ח כל זמן שמזקינין דעתן מוספת עליהן, ושלימות עבודת הקודש של הצדיק הוא שיעבוד מאהבה במחשבה ובדיבור ובמעשה נמצא צריך שיהיה שלם בג\"פ אהבה שעולה מספרם ט\"ל לכך הוא ראוי להיות נשפע מן ארבעה מלואים ע\"ב ס\"ג מ\"ה ב\"ן דשם הוי\"ה ב\"ה שהם ט\"ל אותיות, ולכן ישראל נקראו גוי אחד בארץ על שם שהם עובדים את השי\"ת מאהבה שהיא מספר אחד ולכך אנחנו נשפעים עי\"כ מן י\"ג מכילן דרחמי בזכות עבודה באהבה, ולכך מקיפין בחג השמחות את התיבה בלולב בככל יום מששה ימים הקפה אחת וביום הו\"ר שבעה הקפות, הרי סך הכל הם שלשה עשר הקפות כמנין אהבה וכמנין אחד, וכנגד י\"ג מכילן דרחמי, ובזה יובן בס\"ד אחד באחד יגשו ורוח לא יבא ביניהם, פירוש ישראל שהם גוי אחד ועובדים מאהבה, באחד הם י\"ג הקפות שמספרם אחד יגשו לפני הקב\"ה ועי\"כ רוח הטומאה של חיצונים לא יבא בינהם שיזכו להיות ביום שמיני עצרת אינון בלחודייהו קמי מלכא קדישא, ונ\"ל בס\"ד דע\"י הקפות אלו שהם ששה ושבעה יתמתקו אותיות ז\"ו של כוז\"ו שהם מספר ששה ושבעה דידוע מ\"ש רבני אשכנז ז\"ל בביאור מאמר נחום איש גם זו שהיה דרכו לומר גם זו לטובה היינו כדי למתק אותיות זו דשם כוז\"ו שהם דין כנודע:"
+        }
+      }
+    }
+  ]
+}
