@@ -1,0 +1,763 @@
+{
+ "source": "Selections from Likkutei Sichos · Sichos in English · Chabad.org",
+ "note": "Links only. Chabad.org permits republishing on websites only with permission; the reader therefore links to each sicha.",
+ "index": "https://www.chabad.org/therebbe/article_cdo/aid/6444732/jewish/Selections-From-Likkutei-Sichos.htm",
+ "by_parashah": {
+  "Bereshit": [
+   {
+    "title": "Bereishis: A Mission of Light",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4561342/jewish/Bereishis-A-Mission-of-Light.htm"
+   },
+   {
+    "title": "Bereishis: Making Eretz Yisrael Our Spiritual Inheritance",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4727660/jewish/Bereishis-Making-Eretz-Yisrael-Our-Spiritual-Inheritance.htm"
+   },
+   {
+    "title": "Bereishis: Giving a Name Defining a Purpose",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4729012/jewish/Bereishis-Giving-a-Name-Defining-a-Purpose.htm"
+   }
+  ],
+  "Noach": [
+   {
+    "title": "Noach: A Deluge of Knowledge",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4561755/jewish/Noach-A-Deluge-of-Knowledge.htm"
+   },
+   {
+    "title": "Noach: Riding the Crest of the Flood",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4734662/jewish/Noach-Riding-the-Crest-of-the-Flood.htm"
+   },
+   {
+    "title": "Noach: Harmonizing the Spiritual and Material",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4735063/jewish/Noach-Harmonizing-the-Spiritual-and-Material.htm"
+   }
+  ],
+  "Lech Lecha": [
+   {
+    "title": "Lech Lecha: The Birth of Our People",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4543096/jewish/Lech-Lecha-The-Birth-of-Our-People.htm"
+   },
+   {
+    "title": "Lech Lecha: The Foundation of the Jewish People",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4736086/jewish/Lech-Lecha-The-Foundation-of-the-Jewish-People.htm"
+   },
+   {
+    "title": "Lech Lecha: Avraham's Achievement",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4736639/jewish/Lech-Lecha-Avrahams-Achievement.htm"
+   }
+  ],
+  "Vayera": [
+   {
+    "title": "Vayeira: What Makes a Jewish Martyr Unique",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4541238/jewish/Vayeira-What-Makes-a-Jewish-Martyr-Unique.htm"
+   },
+   {
+    "title": "Vayeira: A Heritage of Generosity",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4772806/jewish/Vayeira-A-Heritage-of-Generosity.htm"
+   },
+   {
+    "title": "Vayeira: Why a Child's Circumcision Is So Precious",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4766551/jewish/Vayeira-Why-a-Childs-Circumcision-Is-So-Precious.htm"
+   }
+  ],
+  "Chayei Sara": [
+   {
+    "title": "Chayei Sarah: A Life of Harmony and Synthesis",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4544402/jewish/Chayei-Sarah-A-Life-of-Harmony-and-Synthesis.htm"
+   },
+   {
+    "title": "Chayei Sarah: When G-d Answers Immediately",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4776509/jewish/Chayei-Sarah-When-G-d-Answers-Immediately.htm"
+   },
+   {
+    "title": "Chayei Sarah: Rivkah's Shabbos Lights",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4773533/jewish/Chayei-Sarah-Rivkahs-Shabbos-Lights.htm"
+   }
+  ],
+  "Toldot": [
+   {
+    "title": "Toldos: The Path to Posterity",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4544841/jewish/Toldos-The-Path-to-Posterity.htm"
+   },
+   {
+    "title": "Toldos: Becoming More than Oneself",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4805045/jewish/Toldos-Becoming-More-than-Oneself.htm"
+   },
+   {
+    "title": "Toldos: Three Wells: Three Batei HaMikdash",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4804686/jewish/Toldos-Three-Wells-Three-Batei-HaMikdash.htm"
+   }
+  ],
+  "Vayetzei": [
+   {
+    "title": "Vayeitzei: In Search of Real Profits: The Divine Service of Zevulun",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4556690/jewish/Vayeitzei-In-Search-of-Real-Profits-The-Divine-Service-of-Zevulun.htm"
+   },
+   {
+    "title": "Vayeitzei: The Purpose of the Soul's Descent to This World",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4806185/jewish/Vayeitzei-The-Purpose-of-the-Souls-Descent-to-This-World.htm"
+   },
+   {
+    "title": "Vayeitzei: A Foundation of Self-Transcendence: A Lesson from Sheep",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4805744/jewish/Vayeitzei-A-Foundation-of-Self-Transcendence-A-Lesson-from-Sheep.htm"
+   }
+  ],
+  "Vayishlach": [
+   {
+    "title": "Vayishlach: The Power of Jewish Femininity",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4557806/jewish/Vayishlach-The-Power-of-Jewish-Femininity.htm"
+   },
+   {
+    "title": "Vayishlach: A Twofold Personality",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4837429/jewish/Vayishlach-A-Twofold-Personality.htm"
+   },
+   {
+    "title": "Vayishlach: Why Mashiach Will Ride a Donkey",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4807016/jewish/Vayishlach-Why-Mashiach-Will-Ride-a-Donkey.htm"
+   }
+  ],
+  "Vayeshev": [
+   {
+    "title": "Vayeishev: In Earth and in Heaven",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4557841/jewish/Vayeishev-In-Earth-and-in-Heaven.htm"
+   },
+   {
+    "title": "Vayeishev: What Yaakov — And Every Jew — Looks Forward To",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4840183/jewish/Vayeishev-What-Yaakov-And-Every-Jew-Looks-Forward-To.htm"
+   },
+   {
+    "title": "Vayeishev: What Man Really Wants",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4839453/jewish/Vayeishev-What-Man-Really-Wants.htm"
+   }
+  ],
+  "Miketz": [
+   {
+    "title": "Mikeitz: When Is Teshuvah Genuine?",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4558790/jewish/Mikeitz-When-Is-Teshuvah-Genuine.htm"
+   },
+   {
+    "title": "Mikeitz: Knowing When to Share Information",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4841467/jewish/Mikeitz-Knowing-When-to-Share-Information.htm"
+   },
+   {
+    "title": "Mikeitz: Waking from a Dream World",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4840477/jewish/Mikeitz-Waking-from-a-Dream-World.htm"
+   }
+  ],
+  "Vayigash": [
+   {
+    "title": "Vayigash: When Tears Are Not Enough",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4559710/jewish/Vayigash-When-Tears-Are-Not-Enough.htm"
+   },
+   {
+    "title": "Vayigash: A Coded Message of Many Dimensions",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4845130/jewish/Vayigash-A-Coded-Message-of-Many-Dimensions.htm"
+   },
+   {
+    "title": "Vayigash: Yosef's Endowment to the Jewish People",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4844703/jewish/Vayigash-Yosefs-Endowment-to-the-Jewish-People.htm"
+   }
+  ],
+  "Vayechi": [
+   {
+    "title": "Vayechi: For the Redemption to Be Complete",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4559827/jewish/Vayechi-For-the-Redemption-to-Be-Complete.htm"
+   },
+   {
+    "title": "Vayechi: Illuminating Exile",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4846398/jewish/Vayechi-Illuminating-Exile.htm"
+   },
+   {
+    "title": "Vayechi: For Darkness to Become a Candle",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4846181/jewish/Vayechi-For-Darkness-to-Become-a-Candle.htm"
+   }
+  ],
+  "Shemot": [
+   {
+    "title": "Shemot: Without Fear or Worry",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4689640/jewish/Shemot-Without-Fear-or-Worry.htm"
+   },
+   {
+    "title": "Shemot: To Be Worthy of Redemption",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5158644/jewish/Shemot-To-Be-Worthy-of-Redemption.htm"
+   },
+   {
+    "title": "Shemot: The Jews’ True Power",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5158677/jewish/Shemot-The-Jews-True-Power.htm"
+   }
+  ],
+  "Vaera": [
+   {
+    "title": "Va'eira: The Knowledge of G-d; The Essence of Redemption",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5164586/jewish/Vaeira-The-Knowledge-of-G-d-The-Essence-of-Redemption.htm"
+   },
+   {
+    "title": "Va'eira: When Numbers Are More than Digits",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5164589/jewish/Vaeira-When-Numbers-Are-More-than-Digits.htm"
+   },
+   {
+    "title": "Va'eira: What G-d Does for His Children",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4689641/jewish/Vaeira-What-G-d-Does-for-His-Children.htm"
+   }
+  ],
+  "Bo": [
+   {
+    "title": "Bo: Catalysts for Redemption",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5168542/jewish/Bo-Catalysts-for-Redemption.htm"
+   },
+   {
+    "title": "Bo: Determining Halachic Precedence: The Power of Potential – The Reality of the Actual",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5168552/jewish/Bo-Determining-Halachic-Precedence-The-Power-of-Potential-The-Reality-of-the-Actual.htm"
+   },
+   {
+    "title": "Bo: What Darkness Revealed",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5168556/jewish/Bo-What-Darkness-Revealed.htm"
+   }
+  ],
+  "Beshalach": [
+   {
+    "title": "Beshalach: The Unity a Leader Forges",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5245732/jewish/Beshalach-The-Unity-a-Leader-Forges.htm"
+   },
+   {
+    "title": "Beshalach: Learning to Trust G-d",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5245755/jewish/Beshalach-Learning-to-Trust-G-d.htm"
+   },
+   {
+    "title": "Beshalach: Consummating the Exodus",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5245773/jewish/Beshalach-Consummating-the-Exodus.htm"
+   }
+  ],
+  "Yitro": [
+   {
+    "title": "Yisro: Delegating More than Authority",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5245783/jewish/Yisro-Delegating-More-than-Authority.htm"
+   },
+   {
+    "title": "Yisro: What Happened at Sinai",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5245864/jewish/Yisro-What-Happened-at-Sinai.htm"
+   },
+   {
+    "title": "Yisro: Yisro's Achievment",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5246718/jewish/Yisro-Yisros-Achievment.htm"
+   }
+  ],
+  "Mishpatim": [
+   {
+    "title": "Mishpatim: Two Stories of Sinai",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/4743717/jewish/Mishpatim-Two-Stories-of-Sinai.htm"
+   },
+   {
+    "title": "Mishpatim: What Followed the Revelation at Sinai",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5249841/jewish/Mishpatim-What-Followed-the-Revelation-at-Sinai.htm"
+   },
+   {
+    "title": "Mishpatim: A Talmudic Intricacy And Its Spiritual Counterpart",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5249888/jewish/Mishpatim-A-Talmudic-Intricacy-And-Its-Spiritual-Counterpart.htm"
+   }
+  ],
+  "Terumah": [
+   {
+    "title": "Terumah: Paradoxical Dynamics in The Construction of G-d's Sanctuary",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5251308/jewish/Terumah-Paradoxical-Dynamics-in-The-Construction-of-G-ds-Sanctuary.htm"
+   },
+   {
+    "title": "Terumah: Trees with a Message",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5359130/jewish/Terumah-Trees-with-a-Message.htm"
+   },
+   {
+    "title": "Terumah: The Purpose of the Beis HaMikdash",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5411731/jewish/Terumah-The-Purpose-of-the-Beis-HaMikdash.htm"
+   }
+  ],
+  "Tetzaveh": [
+   {
+    "title": "Tetzaveh: What Makes a Jewish Leader",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5412659/jewish/Tetzaveh-What-Makes-a-Jewish-Leader.htm"
+   },
+   {
+    "title": "Tetzaveh: The Difference Sound Can Make",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5413800/jewish/Tetzaveh-The-Difference-Sound-Can-Make.htm"
+   },
+   {
+    "title": "Tetzaveh: The Strength of Rabbinic Tradition",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5426356/jewish/Tetzaveh-The-Strength-of-Rabbinic-Tradition.htm"
+   }
+  ],
+  "Ki Tisa": [
+   {
+    "title": "Ki Sissa: A Coin of Fire",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5430243/jewish/Ki-Sissa-A-Coin-of-Fire.htm"
+   },
+   {
+    "title": "Ki Sissa: More Cherished Than Anything Else",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5430419/jewish/Ki-Sissa-More-Cherished-Than-Anything-Else.htm"
+   },
+   {
+    "title": "Ki Sissa: When a Prophet Confronts a People",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5430533/jewish/Ki-Sissa-When-a-Prophet-Confronts-a-People.htm"
+   }
+  ],
+  "Vayakhel": [
+   {
+    "title": "Vayakhel Pekudei: The Interactive Relationship Between G-d and the Jewish People",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5434381/jewish/Vayakhel-Pekudei-The-Interactive-Relationship-Between-G-d-and-the-Jewish-People.htm"
+   },
+   {
+    "title": "Vayakhel: Giving More Than Something Physical",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5468191/jewish/Vayakhel-Giving-More-Than-Something-Physical.htm"
+   },
+   {
+    "title": "Vayakhel: A Leader's Responsibility",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5469218/jewish/Vayakhel-A-Leaders-Responsibility.htm"
+   }
+  ],
+  "Pekudei": [
+   {
+    "title": "Vayakhel Pekudei: The Interactive Relationship Between G-d and the Jewish People",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5434381/jewish/Vayakhel-Pekudei-The-Interactive-Relationship-Between-G-d-and-the-Jewish-People.htm"
+   },
+   {
+    "title": "Pekudei: How the Sanctuary Was Erected",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5470429/jewish/Pekudei-How-the-Sanctuary-Was-Erected.htm"
+   },
+   {
+    "title": "Pekudei: Our People's Journeys",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5470870/jewish/Pekudei-Our-Peoples-Journeys.htm"
+   }
+  ],
+  "Vayikra": [
+   {
+    "title": "Vayikra: Discovering Who We Really Are",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5628459/jewish/Vayikra-Discovering-Who-We-Really-Are.htm"
+   },
+   {
+    "title": "Vayikra: Generating Satisfaction for G‑d",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5630456/jewish/Vayikra-Generating-Satisfaction-for-Gd.htm"
+   },
+   {
+    "title": "Vayikra: Laying the Foundation For Our Children's Education",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5645433/jewish/Vayikra-Laying-the-Foundation-For-Our-Childrens-Education.htm"
+   }
+  ],
+  "Tzav": [
+   {
+    "title": "Tzav: When the Torah Is Aflame",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5645605/jewish/Tzav-When-the-Torah-Is-Aflame.htm"
+   },
+   {
+    "title": "Tzav: Measuring Importance in G‑d's Eyes",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5645656/jewish/Tzav-Measuring-Importance-in-Gds-Eyes.htm"
+   },
+   {
+    "title": "Tzav: Building a Bond with G‑d",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5646707/jewish/Tzav-Building-a-Bond-with-Gd.htm"
+   }
+  ],
+  "Shmini": [
+   {
+    "title": "Shemini: Transcendence Within Finitude",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659827/jewish/Shemini-Transcendence-Within-Finitude.htm"
+   },
+   {
+    "title": "Shemini: When Truth and Kindness Converge",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659828/jewish/Shemini-When-Truth-and-Kindness-Converge.htm"
+   },
+   {
+    "title": "Shemini: For No One Else But G‑d",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659829/jewish/Shemini-For-No-One-Else-But-Gd.htm"
+   }
+  ],
+  "Tazria": [
+   {
+    "title": "Tazria: How to View a Fellow Jew",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659820/jewish/Tazria-How-to-View-a-Fellow-Jew.htm"
+   },
+   {
+    "title": "Tazria: Where Speech Leads a Person",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659823/jewish/Tazria-Where-Speech-Leads-a-Person.htm"
+   },
+   {
+    "title": "Tazria-Metzorah: Lessons G‑d Gives So Man Can Grow and Flourish",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659826/jewish/Tazria-Metzorah-Lessons-Gd-Gives-So-Man-Can-Grow-and-Flourish.htm"
+   }
+  ],
+  "Metzora": [
+   {
+    "title": "Metzorah: Uncovering the Hidden",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659824/jewish/Metzorah-Uncovering-the-Hidden.htm"
+   },
+   {
+    "title": "Metzorah: Extending Your Reach",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659825/jewish/Metzorah-Extending-Your-Reach.htm"
+   },
+   {
+    "title": "Tazria-Metzorah: Lessons G‑d Gives So Man Can Grow and Flourish",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659826/jewish/Tazria-Metzorah-Lessons-Gd-Gives-So-Man-Can-Grow-and-Flourish.htm"
+   }
+  ],
+  "Achrei Mot": [
+   {
+    "title": "Acharei: Loving G-d with Unrestrained Fire",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659830/jewish/Acharei-Loving-G-d-with-Unrestrained-Fire.htm"
+   },
+   {
+    "title": "Acharei: A Sign of Distinction G-d Has Given the Jews",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659832/jewish/Acharei-A-Sign-of-Distinction-G-d-Has-Given-the-Jews.htm"
+   },
+   {
+    "title": "Acharei: Sparking Our Energy and Vitality",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659833/jewish/Acharei-Sparking-Our-Energy-and-Vitality.htm"
+   }
+  ],
+  "Kedoshim": [
+   {
+    "title": "Kedoshim: Genuine and True Love",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5659834/jewish/Kedoshim-Genuine-and-True-Love.htm"
+   },
+   {
+    "title": "Kedoshim: Fulfilling G-d's Essential Desire",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5718259/jewish/Kedoshim-Fulfilling-G-ds-Essential-Desire.htm"
+   },
+   {
+    "title": "Kedoshim: Where Awe Is Called For",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5720676/jewish/Kedoshim-Where-Awe-Is-Called-For.htm"
+   }
+  ],
+  "Emor": [
+   {
+    "title": "Emor: Gentle Speech – A Path of Light",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5723554/jewish/Emor-Gentle-Speech-A-Path-of-Light.htm"
+   },
+   {
+    "title": "Emor: Between Egypt and Sinai",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5724281/jewish/Emor-Between-Egypt-and-Sinai.htm"
+   },
+   {
+    "title": "Emor: New Beginnings",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5724325/jewish/Emor-New-Beginnings.htm"
+   }
+  ],
+  "Behar": [
+   {
+    "title": "Behar Bechukosai: Humble Self-Esteem",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5727761/jewish/Behar-Bechukosai-Humble-Self-Esteem.htm"
+   },
+   {
+    "title": "Behar: An Interactive Partnership",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5729630/jewish/Behar-An-Interactive-Partnership.htm"
+   },
+   {
+    "title": "Behar: How Halachah Mirrors Spiritual Reality",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5730595/jewish/Behar-How-Halachah-Mirrors-Spiritual-Reality.htm"
+   }
+  ],
+  "Bechukotai": [
+   {
+    "title": "Behar Bechukosai: Humble Self-Esteem",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5727761/jewish/Behar-Bechukosai-Humble-Self-Esteem.htm"
+   },
+   {
+    "title": "Bechukosai: What Will the Era of Mashiach Be Like",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5730861/jewish/Bechukosai-What-Will-the-Era-of-Mashiach-Be-Like.htm"
+   },
+   {
+    "title": "Bechukosai: The Reward G-d Grants to Man",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5732515/jewish/Bechukosai-The-Reward-G-d-Grants-to-Man.htm"
+   }
+  ],
+  "Bamidbar": [
+   {
+    "title": "Bamidbar: Making Everyone Count",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5834642/jewish/Bamidbar-Making-Everyone-Count.htm"
+   },
+   {
+    "title": "Bamidbar: Propagating Spiritual Children",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5834915/jewish/Bamidbar-Propagating-Spiritual-Children.htm"
+   },
+   {
+    "title": "Bamidbar: When Closeness Is More Than Geographic",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5836357/jewish/Bamidbar-When-Closeness-Is-More-Than-Geographic.htm"
+   }
+  ],
+  "Nasso": [
+   {
+    "title": "Nasso: The Precision of the Mission G-d Charts for Us",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5836701/jewish/Nasso-The-Precision-of-the-Mission-G-d-Charts-for-Us.htm"
+   },
+   {
+    "title": "Nasso: Achieving Perfect Unity",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5838917/jewish/Nasso-Achieving-Perfect-Unity.htm"
+   },
+   {
+    "title": "Nasso: What Cannot Be Commanded",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5839069/jewish/Nasso-What-Cannot-Be-Commanded.htm"
+   }
+  ],
+  "Beha'alotcha": [
+   {
+    "title": "Behaalos'cha: To Be Nurtured by G-d's Hand",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5840622/jewish/Behaaloscha-To-Be-Nurtured-by-Gds-Hand.htm"
+   },
+   {
+    "title": "Behaalos'cha: When It's Never Too Late",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5840708/jewish/Behaaloscha-When-Its-Never-Too-Late.htm"
+   },
+   {
+    "title": "Behaalos'cha: Crowned With Humility",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5840742/jewish/Behaaloscha-Crowned-With-Humility.htm"
+   }
+  ],
+  "Sh'lach": [
+   {
+    "title": "Shelach: Why Remain in the Desert?",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5846105/jewish/Shelach-Why-Remain-in-the-Desert.htm"
+   },
+   {
+    "title": "Shelach: Becoming More Than Oneself",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5853363/jewish/Shelach-Becoming-More-Than-Oneself.htm"
+   },
+   {
+    "title": "Shelach: A Sin of a Unique Nature",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5853367/jewish/Shelach-A-Sin-of-a-Unique-Nature.htm"
+   }
+  ],
+  "Korach": [
+   {
+    "title": "Korach: Making G-d's Dwelling Luminous",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5853362/jewish/Korach-Making-Gds-Dwelling-Luminous.htm"
+   },
+   {
+    "title": "Korach: The Way G-d Knows",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5860678/jewish/Korach-The-Way-Gd-Knows.htm"
+   },
+   {
+    "title": "Korach: When Divisions Lead to Peace and Harmony",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5860861/jewish/Korach-When-Divisions-Lead-to-Peace-and-Harmony.htm"
+   }
+  ],
+  "Chukat": [
+   {
+    "title": "Chukas: To Emerge from the Shadow of Death",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5863330/jewish/Chukas-To-Emerge-from-the-Shadow-of-Death.htm"
+   },
+   {
+    "title": "Chukas: Where Death Has No Dominion",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5864453/jewish/Chukas-Where-Death-Has-No-Dominion.htm"
+   },
+   {
+    "title": "Chukas: A Lesson in Forgiveness",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5864546/jewish/Chukas-A-Lesson-in-Forgiveness.htm"
+   }
+  ],
+  "Balak": [
+   {
+    "title": "Balak: Defining the Identity of Mashiach",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5864685/jewish/Balak-Defining-the-Identity-of-Mashiach.htm"
+   },
+   {
+    "title": "Balak: From an Individual Redemption To the Ultimate Redemption",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5865300/jewish/Balak-From-an-Individual-Redemption-To-the-Ultimate-Redemption.htm"
+   },
+   {
+    "title": "Balak: Looking Through a Different Lens",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5865301/jewish/Balak-Looking-Through-a-Different-Lens.htm"
+   }
+  ],
+  "Pinchas": [
+   {
+    "title": "Pinchas: When Initiative Is Called For",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5865692/jewish/Pinchas-When-Initiative-Is-Called-For.htm"
+   },
+   {
+    "title": "Pinchas: Our True Inheritance",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5865693/jewish/Pinchas-Our-True-Inheritance.htm"
+   },
+   {
+    "title": "Pinchas: Catalysts for Lasting Change",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5865694/jewish/Pinchas-Catalysts-for-Lasting-Change.htm"
+   }
+  ],
+  "Matot": [
+   {
+    "title": "Mattos Maasei: The Strength Gained Through Our Journeys",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5866844/jewish/Mattos-Maasei-The-Strength-Gained-Through-Our-Journeys.htm"
+   },
+   {
+    "title": "Mattos: In the World, But Above It",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5866959/jewish/Mattos-In-the-World-But-Above-It.htm"
+   },
+   {
+    "title": "Mattos: Understanding G-d's Ultimate Intent",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5867004/jewish/Mattos-Understanding-Gds-Ultimate-Intent.htm"
+   }
+  ],
+  "Masei": [
+   {
+    "title": "Mattos Maasei: The Strength Gained Through Our Journeys",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5866844/jewish/Mattos-Maasei-The-Strength-Gained-Through-Our-Journeys.htm"
+   },
+   {
+    "title": "Maasei: Where the Kohen Gadol Lodged",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5867061/jewish/Maasei-Where-the-Kohen-Gadol-Lodged.htm"
+   },
+   {
+    "title": "Maasei: Led by a Unique Divine Intent",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/5867084/jewish/Maasei-Led-by-a-Unique-Divine-Intent.htm"
+   }
+  ],
+  "Devarim": [
+   {
+    "title": "Devarim: For a Mortal to Speak G-d’s Words",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6355161/jewish/Devarim-For-a-Mortal-to-Speak-G-ds-Words.htm"
+   },
+   {
+    "title": "Devarim: So That Nothing Is Lost in Translation",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6355383/jewish/Devarim-So-That-Nothing-Is-Lost-in-Translation.htm"
+   },
+   {
+    "title": "Devarim: An Unseen Vision",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6361927/jewish/Devarim-An-Unseen-Vision.htm"
+   }
+  ],
+  "Vaetchanan": [
+   {
+    "title": "Va'etchanan: The Voice of Sinai",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6365950/jewish/Vaetchanan-The-Voice-of-Sinai.htm"
+   },
+   {
+    "title": "Va'etchanan: There Is Nothing But Him",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6366319/jewish/Vaetchanan-There-Is-Nothing-But-Him.htm"
+   },
+   {
+    "title": "Va'etchanan: Consummate Divine Comfort",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6366395/jewish/Vaetchanan-Consummate-Divine-Comfort.htm"
+   }
+  ],
+  "Eikev": [
+   {
+    "title": "Eikev: When the Heel Becomes the Head",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6379947/jewish/Eikev-When-the-Heel-Becomes-the-Head.htm"
+   },
+   {
+    "title": "Eikev: No Place for Guilt",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6380406/jewish/Eikev-No-Place-for-Guilt.htm"
+   },
+   {
+    "title": "Eikev: A Divine Protective Shield",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6380670/jewish/Eikev-A-Divine-Protective-Shield.htm"
+   }
+  ],
+  "Re'eh": [
+   {
+    "title": "Re'eh: Beyond the Hierarchies of Holiness",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6381662/jewish/Reeh-Beyond-the-Hierarchies-of-Holiness.htm"
+   },
+   {
+    "title": "Re'eh: In Addition to Reward",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6382084/jewish/Reeh-In-Addition-to-Reward.htm"
+   },
+   {
+    "title": "Re'eh: Enabling G-d’s Hidden Kindness to Be Revealed",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6382182/jewish/Reeh-Enabling-G-ds-Hidden-Kindness-to-Be-Revealed.htm"
+   }
+  ],
+  "Shoftim": [
+   {
+    "title": "Shoftim: Where Past and Future Meet",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6390367/jewish/Shoftim-Where-Past-and-Future-Meet.htm"
+   },
+   {
+    "title": "Shoftim: Testifying to the Truth of Existence",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6391387/jewish/Shoftim-Testifying-to-the-Truth-of-Existence.htm"
+   },
+   {
+    "title": "Shoftim: The Heart and Mind of the People",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6391815/jewish/Shoftim-The-Heart-and-Mind-of-the-People.htm"
+   }
+  ],
+  "Ki Teitzei": [
+   {
+    "title": "Ki Teitzei: Building a New Home",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6393752/jewish/Ki-Teitzei-Building-a-New-Home.htm"
+   },
+   {
+    "title": "Ki Teitzei: Forging Our Bond With G-d",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6393979/jewish/Ki-Teitzei-Forging-Our-Bond-With-G-d.htm"
+   },
+   {
+    "title": "Ki Teitzei: How G-d Provides for His People",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6394171/jewish/Ki-Teitzei-How-G-d-Provides-for-His-People.htm"
+   }
+  ],
+  "Ki Tavo": [
+   {
+    "title": "Ki Tavo: Learning To Be Thankful for Everything",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6429726/jewish/Ki-Tavo-Learning-To-Be-Thankful-for-Everything.htm"
+   },
+   {
+    "title": "Ki Tavo: To Emulate G-d",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6429949/jewish/Ki-Tavo-To-Emulate-G-d.htm"
+   },
+   {
+    "title": "Ki Tavo: The Key to Prosperity",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6430232/jewish/Ki-Tavo-The-Key-to-Prosperity.htm"
+   }
+  ],
+  "Nitzavim": [
+   {
+    "title": "Nitzavim-Vayelech: A Twofold Divine Blessing",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6436445/jewish/Nitzavim-Vayelech-A-Twofold-Divine-Blessing.htm"
+   },
+   {
+    "title": "Nitzavim: A Long, Short Path",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6431535/jewish/Nitzavim-A-Long-Short-Path.htm"
+   },
+   {
+    "title": "Nitzavim: What It Means to Choose",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6431732/jewish/Nitzavim-What-It-Means-to-Choose.htm"
+   }
+  ],
+  "Vayeilech": [
+   {
+    "title": "Nitzavim-Vayelech: A Twofold Divine Blessing",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6436445/jewish/Nitzavim-Vayelech-A-Twofold-Divine-Blessing.htm"
+   },
+   {
+    "title": "Vayelech: Making the Past Present",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6436855/jewish/Vayelech-Making-the-Past-Present.htm"
+   },
+   {
+    "title": "Vayelech: Perceiving What Is Truly Hidden",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6437658/jewish/Vayelech-Perceiving-What-Is-Truly-Hidden.htm"
+   }
+  ],
+  "Ha'Azinu": [
+   {
+    "title": "Haazinu: The Testimony of the Heavens and the Earth",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6437939/jewish/Haazinu-The-Testimony-of-the-Heavens-and-the-Earth.htm"
+   },
+   {
+    "title": "Haazinu: When We Are Close to Heaven",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6438104/jewish/Haazinu-When-We-Are-Close-to-Heaven.htm"
+   },
+   {
+    "title": "Haazinu: Can Man Stand in G-d’s Way?",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6438367/jewish/Haazinu-Can-Man-Stand-in-G-ds-Way.htm"
+   }
+  ],
+  "V'Zot HaBerachah": [
+   {
+    "title": "V'Zot HaBerachah: The Torah: Our Inheritance and Our Bond With G-d",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6439012/jewish/VZot-HaBerachah-The-Torah-Our-Inheritance-and-Our-Bond-With-G-d.htm"
+   },
+   {
+    "title": "V'Zot HaBerachah: The Last Lesson That Moshe Sought to Teach",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6439044/jewish/VZot-HaBerachah-The-Last-Lesson-That-Moshe-Sought-to-Teach.htm"
+   },
+   {
+    "title": "V'Zot HaBerachah: The Most Appropriate Conclusion for the Torah",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/6439391/jewish/VZot-HaBerachah-The-Most-Appropriate-Conclusion-for-the-Torah.htm"
+   }
+  ]
+ }
+}

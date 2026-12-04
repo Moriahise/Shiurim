@@ -1,0 +1,9 @@
+{
+ "sources": ["chumash", "sichos"],
+ "title": {"en": "Weekly Parashah", "he": "פרשת השבוע"},
+ "button": {"en": "Parashah", "he": "הפרשה"},
+ "tabs": [
+  {"key": "chumash", "en": "Chumash · Rashi", "he": "חומש · רש״י"},
+  {"key": "sichos", "en": "Likkutei Sichos", "he": "לקוטי שיחות"}
+ ]
+}

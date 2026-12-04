@@ -53,6 +53,8 @@ jobs:
         run: python3 reader/archive.py --site _site
       - name: Add Ben Ish Chai First Year essences for reading cycle 5787
         run: python3 reader/ben_ish_chai.py --site _site
+      - name: Add weekly Parashah study aids (Chumash with Rashi, Likkutei Sichos)
+        run: python3 reader/parashah_panel.py --site _site
       - name: Package website
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
         with:

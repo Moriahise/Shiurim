@@ -1,0 +1,83 @@
+"""Weekly Parashah aids: name resolution, sanitising and placement in lesson pages."""
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+from reader import parashah_aids, parashah_panel
+
+ROOT = Path(__file__).resolve().parents[2]
+DATA = ROOT / "reader/parashah-aids/data"
+
+
+def record(slug, en, he):
+    return {"slug": slug, "en": en, "he": he, "sichos": [{"title": "Sicha", "url": "https://www.chabad.org/x"}],
+            "dailyzohar": "https://dailyzohar.com/parasha/x/", "zohar": None,
+            "zohar_link": {"section": "Zohar, " + en, "he_section": "זהר, " + he, "url": "https://www.sefaria.org/Zohar"},
+            "moharan": {"ref": "Likutei Moharan 1", "heRef": "ליקוטי מוהר״ן א", "score": 3, "complete": True,
+                        "url": "https://www.sefaria.org/Likutei_Moharan.1", "versions": {"he": "H", "en": "E"},
+                        "licenses": {"he": "Public Domain", "en": "CC-BY-NC"},
+                        "sections": [{"n": 1, "he": ["אשרי תמימי דרך"], "en": ["Happy are those"]}]},
+            "chumash": {"ref": "Genesis 1:1-2", "url": "https://www.sefaria.org/Genesis.1", "verses": [
+                {"c": 1, "v": 1, "he": "בְּרֵאשִׁית", "en": "In the beginning"}],
+                "rashi": {"1:1": [{"he": "<b>בראשית.</b>", "en": "<b>In the beginning.</b>"}]},
+                "versions": {"he": "H", "en": "E", "rashi": "R"}, "licenses": {"he": "CC-BY-SA", "en": "CC-BY", "rashi": "CC-BY"}}}
+
+
+class ParashahTests(unittest.TestCase):
+    def test_clean_drops_footnotes_and_markers(self):
+        html = 'a<sup class="footnote-marker">1</sup><i class="footnote">note</i> <b>b</b>&nbsp;<span class="mam-spi-samekh">{ס}</span>'
+        self.assertEqual(parashah_aids.clean(html), "a <b>b</b>")
+
+    def test_single_chapter_parashah_keeps_its_verses(self):
+        verses = list(parashah_aids.walk_verses((32, 1), (32, 3), [["a"], ["b", "c"], []]))
+        self.assertEqual([(c, v, len(x)) for c, v, x in verses], [(32, 1, 1), (32, 2, 2), (32, 3, 0)])
+
+    def test_hebrew_names_resolve_including_spelling_variants_and_doubles(self):
+        entries = {e["slug"]: e for e in parashah_aids.parashot()}
+        resolve = lambda name: [e["slug"] for e in parashah_panel.resolve(name, entries)]
+        self.assertEqual(resolve("וישב"), ["vayeshev"])
+        self.assertEqual(resolve("בחוקותי"), ["bechukotai"])
+        self.assertEqual(resolve("כי תבא"), ["ki-tavo"])
+        self.assertEqual(resolve("פינחס"), ["pinchas"])
+        self.assertEqual(resolve("ויקהל-פקודי"), ["vayakhel", "pekudei"])
+        self.assertEqual(resolve("פסח"), [])
+
+    def test_cache_is_complete_for_the_configured_sources(self):
+        files = sorted(DATA.glob("*.json"))
+        self.assertEqual(len(files), 54)
+        sources = set(parashah_panel.CONFIG["sources"])
+        for path in files:
+            r = json.loads(path.read_text(encoding="utf-8"))
+            if "chumash" in sources:
+                self.assertTrue(r["chumash"]["verses"], path.name)
+                self.assertLess(sum(map(len, r["chumash"]["rashi"].values())), 5 * len(r["chumash"]["verses"]), path.name)
+            if "moharan" in sources:
+                self.assertTrue(r["moharan"]["sections"], path.name)
+
+    def test_lesson_gains_a_small_panel_and_the_parashah_page_holds_the_text(self):
+        source = next(iter(sorted((ROOT / "site/shiur").glob("*/index.html"))))
+        found = [record("bereshit", "Bereshit", "בראשית")]
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / "index.html"
+            shutil.copyfile(source, page)
+            self.assertTrue(parashah_panel.enrich(page, found))
+            self.assertFalse(parashah_panel.enrich(page, found))   # idempotent
+            html = page.read_text()
+            self.assertEqual(html.count('id="parashah-aids"'), 1)
+            self.assertIn('data-src="../../parashah/bereshit/"', html)
+            self.assertNotIn("In the beginning", html)
+            self.assertNotIn("Happy are those", html)
+        standalone = parashah_panel.parashah_page(found[0])
+        self.assertIn("Content-Security-Policy", standalone)
+        for key, _, _ in parashah_panel.TABS:
+            self.assertIn(f'id="{key}" data-pane="{key}"', standalone)
+        expected = {"chumash": 'lang="he" dir="rtl"><b>בראשית.</b>', "moharan": "Happy are those",
+                    "zohar": "https://dailyzohar.com/parasha/x/", "sichos": "https://www.chabad.org/x"}
+        for key, _, _ in parashah_panel.TABS:
+            self.assertIn(expected[key], standalone)
+
+
+if __name__ == "__main__":
+    unittest.main()
