@@ -18,6 +18,7 @@ import sys
 import unicodedata
 from html import escape
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 AIDS = ROOT / "reader/parashah-aids"
@@ -44,6 +45,10 @@ HIRSCH_VOLUMES = {"Genesis": 1, "Exodus": 2, "Leviticus": 3, "Numbers": 4, "Deut
 HIRSCH_BOOKS = {"Genesis": "Genesis", "Exodus": "Exodus", "Leviticus": "Levitikus",
                 "Numbers": "Numeri", "Deuteronomy": "Deuteronomium"}
 HIRSCH_COMMENTARY_BYTES = 16_000_000
+# Complete Mefarshim, one lazily loaded page per Parashah (own budget, like Hirsch's commentary).
+MEFARSHIM = ROOT / "reader" / "editions" / "mefarshim"
+MEFARSHIM_ORDER = ("ramban", "abarbanel", "ibn-ezra", "or-hachaim", "rabbenu-bachya", "sforno")
+MEFARSHIM_BYTES = 80_000_000
 HEBREW_RUN = re.compile(r"[\u0590-\u05ff]+(?:[ '\u2018\u2019\u05be-]+[\u0590-\u05ff]+)*")
 
 
@@ -93,11 +98,22 @@ def load(ben_ish_chai_records=None):
     if "ben-ish-chai" in CONFIG["sources"]:
         records = ben_ish_chai_library.load() if ben_ish_chai_records is None else ben_ish_chai_records
         ben_ish_chai = ben_ish_chai_library.weekly_links(records)
+    mefarshim = {}
+    if has_commentaries:
+        for book in HIRSCH_VOLUMES:
+            works = []
+            for key in MEFARSHIM_ORDER:
+                location = MEFARSHIM / book.lower() / f"{key}.json.gz"
+                if location.exists():
+                    with gzip.open(location, "rt", encoding="utf-8") as file:
+                        works.append(json.load(file))
+            mefarshim[book] = works
     entries = {}
     for path in sorted((AIDS / "data").glob("*.json")):
         record = json.loads(path.read_text(encoding="utf-8"))
         if has_commentaries:
             record["commentaries"] = supplementary[record["slug"]]
+            record["mefarshim"] = mefarshim.get(record["book"], [])
         if hirsch:
             book = hirsch[record["book"]]
             record["hirsch"] = [(v["c"], v["v"], book[f'{v["c"]}:{v["v"]}']) for v in record["chumash"]["verses"]]
@@ -219,9 +235,12 @@ def sichos_pane(r):
             + '<p class="pa-credit">Links only · © Chabad.org / Sichos in English · <a href="https://www.chabad.org/therebbe/article_cdo/aid/6444732/jewish/Selections-From-Likkutei-Sichos.htm" rel="noopener" target="_blank">all selections ↗</a></p>')
 
 
-def commentaries_pane(record):
+MEFARSHIM_NAMES = {"Ramban", "Abarbanel", "Ibn Ezra", "Or HaChaim", "Rabbenu Bachya", "Sforno"}
+
+
+def reading_cards(readings):
     cards = []
-    for reading in record.get("commentaries", []):
+    for reading in readings:
         editions = reading["versions"]
         if "en" in editions:
             body = raw(editions["en"]["text"], editions["he"]["text"], cls="pa-comment-text")
@@ -245,6 +264,100 @@ def commentaries_pane(record):
             '</div></details>'
         )
     return "".join(cards)
+
+
+def commentaries_pane(record):
+    """Selected excerpts (fallback when the complete Mefarshim are not stored)."""
+    return reading_cards(record.get("commentaries", []))
+
+
+HE_ONLY_NOTE = '<span class="l-en pa-he-note" lang="en" dir="ltr">Hebrew only · no English translation on Sefaria</span>'
+
+
+def mefarshim_body(item, work):
+    """One commentator's words on one verse (or one introduction): Hebrew and English paired where possible."""
+    he, en = item["he"], item.get("en", [])
+    if not en:
+        return HE_ONLY_NOTE + "".join(f'<div class="pa-rc"><p class="pa-he-only" lang="he" dir="rtl">{x}</p></div>' for x in he)
+    if len(he) == len(en):
+        return "".join(f'<div class="pa-rc">{raw(e, h)}</div>' for h, e in zip(he, en))
+    return ('<div class="pa-rc">' + "".join(f'<p class="l-he" lang="he" dir="rtl">{h}</p>' for h in he)
+            + "".join(f'<p class="l-en" lang="en" dir="ltr">{e}</p>' for e in en) + "</div>")
+
+
+def mefarshim_footer(item, work, ref):
+    url = "https://www.sefaria.org/" + quote_ref(ref)
+    note = f'<a href="{escape(url, quote=True)}" rel="noopener" target="_blank">Sefaria ↗</a>'
+    if "e" in item and item["e"]:
+        edition = work["versions"]["en"][item["e"]]
+        note += f' · EN: {escape(edition["title"])} ({escape(edition["license"])})'
+    return f'<p class="pa-verse-credit">{note}</p>'
+
+
+def quote_ref(ref):
+    return quote(ref.replace(" ", "_"), safe=",:_")
+
+
+def mefarshim_details(item, work, ref, label=None):
+    count = len(item["he"])
+    label = label or bi(work["en"], work["he"])
+    return (f'<details class="pa-rashi pa-mef" data-mef="{work["key"]}"><summary>{label} <span class="pa-count">{count}</span></summary>'
+            f'{mefarshim_body(item, work)}{mefarshim_footer(item, work, ref)}</details>')
+
+
+def mefarshim_pane(r):
+    works = r.get("mefarshim") or []
+    if not works:
+        return commentaries_pane(r)
+    slug = r["slug"]
+    buttons = ('<button type="button" data-pa-mef="all" aria-pressed="true">' + bi("All", "הכל") + "</button>"
+               + "".join(f'<button type="button" data-pa-mef="{w["key"]}" aria-pressed="false">{bi(w["en"], w["he"])}</button>'
+                         for w in works))
+    out = ['<div class="pa-mef-tools" role="group" aria-label="Commentators · מפרשים">' + buttons + "</div>",
+           '<div class="pa-tools"><button type="button" data-pa-rashi hidden>' + bi("Open all", "פתח הכל") + "</button></div>"]
+    verses = r["chumash"]["verses"]
+    first = verses[0]
+    if (first["c"], first["v"]) == (1, 1):
+        intros = "".join(mefarshim_details(part, w, part["ref"], bi(f'{w["en"]} · {part["ref"].rsplit(", ", 1)[1]}',
+                                                                     f'{w["he"]} · הקדמה'))
+                         for w in works for part in w.get("intro", []))
+        if intros:
+            out.append('<h4 class="pa-chapter">' + bi("Introductions", "הקדמות") + "</h4>" + f'<div class="pa-intros">{intros}</div>')
+    chapter = None
+    for verse in verses:
+        c, v = verse["c"], verse["v"]
+        if c != chapter:
+            chapter = c
+            out.append('<h4 class="pa-chapter">' + bi(f"Chapter {c}", f"פרק {gematria(c)}") + "</h4>")
+        notes = "".join(mefarshim_details(item, w, f'{w["work"]} {c}:{v}')
+                        for w in works if (item := w["chapters"].get(str(c), {}).get(str(v))))
+        key = f"{c}:{v}"
+        out.append(f'<div class="pa-verse" id="{slug}-m-{c}-{v}">'
+                   f'<span class="pa-vn">{bi(key, gematria(c) + ":" + gematria(v))}</span>'
+                   f'<div class="pa-vt">{raw(verse["en"], verse["he"])}{notes}</div></div>')
+    extras = [x for x in r.get("commentaries", []) if x["en"] not in MEFARSHIM_NAMES]
+    if extras:
+        out.append('<h4 class="pa-chapter">' + bi("Further readings", "עיון נוסף") + "</h4>" + reading_cards(extras))
+    credits = []
+    for w in works:
+        editions = [f'HE: {escape(w["versions"]["he"]["title"])} ({escape(w["versions"]["he"]["license"])})']
+        editions += [f'EN: {escape(e["title"])} ({escape(e["license"])})' for e in w["versions"]["en"]]
+        credits.append(f'<li><a href="{escape(w["url"], quote=True)}" rel="noopener" target="_blank">{escape(w["work"])} ↗</a> · '
+                       + " · ".join(editions) + "</li>")
+    out.append('<div class="pa-credit"><p>' + bi("Complete texts stored locally from Sefaria. Where a verse has no English translation, the Hebrew is shown.",
+                                                 "הטקסטים המלאים שמורים מקומית מספריא. היכן שאין תרגום אנגלי לפסוק, מוצג המקור העברי.")
+               + f'</p><ul class="pa-mef-credits">{"".join(credits)}</ul></div>')
+    return "".join(out)
+
+
+def commentaries_link_pane(r):
+    if not r.get("mefarshim"):
+        return commentaries_pane(r)
+    names_en = ", ".join(w["en"] for w in r["mefarshim"])
+    names_he = ", ".join(w["he"] for w in r["mefarshim"])
+    return ('<p class="pa-note">' + bi(f"The complete commentaries of {names_en} on {r['en']}, verse by verse.",
+                                       f"פירושי {names_he} המלאים לפרשת {r['he']}, פסוק אחר פסוק.") + "</p>"
+            + '<p class="pa-more"><a href="mefarshim/">' + bi("Open the commentaries →", "לפתיחת המפרשים ←") + "</a></p>")
 
 
 def hirsch_commentary_body(groups):
@@ -342,9 +455,24 @@ def ben_ish_chai_pane(record):
 def panes(r):
     makers = {"chumash": lambda: chumash_pane(r), "zohar": lambda: zohar_pane(r),
               "moharan": lambda: moharan_pane(r, (r["en"], r["he"])), "sichos": lambda: sichos_pane(r),
-              "commentaries": lambda: commentaries_pane(r), "hirsch": lambda: hirsch_pane(r),
+              "commentaries": lambda: commentaries_link_pane(r), "hirsch": lambda: hirsch_pane(r),
               "ben-ish-chai": lambda: ben_ish_chai_pane(r)}
     return {key: makers[key]() for key, _, _ in TABS}
+
+
+def standalone(title, root, nav, sections, eyebrow):
+    return (f'<!doctype html>\n<html lang="en" dir="ltr" class="no-js" data-mode="en"><head>\n<meta charset="utf-8">'
+            f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(title)} · Shiurim</title>'
+            f'<meta name="theme-color" content="#152d39"><meta name="color-scheme" content="light">'
+            f'<meta http-equiv="Content-Security-Policy" content="{CSP}">'
+            f'<link rel="icon" href="{root}assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="{root}assets/site.css">'
+            f'<link rel="stylesheet" href="{root}assets/parashah.css"><script defer src="{root}assets/site.js"></script>'
+            f'<script defer src="{root}assets/parashah.js"></script></head><body class="pa-standalone">'
+            f'<header class="site-header"><a class="wordmark" href="{root}"><span class="brand-mark" aria-hidden="true">ש</span><span>SHIURIM<small lang="he" dir="rtl">שיעורים</small></span></a>'
+            f'<div class="language-controls" role="group" aria-label="Reading language"><button data-mode-set="en" aria-pressed="true">EN</button>'
+            f'<button data-mode-set="he" aria-pressed="false" lang="he">עב</button><button data-mode-set="parallel" aria-pressed="false">EN | עב</button></div></header>'
+            f'<main id="main" class="pa-page"><p class="eyebrow">{eyebrow}</p>'
+            f'{nav}{sections}</main></body></html>\n')
 
 
 def parashah_page(r):
@@ -352,19 +480,19 @@ def parashah_page(r):
     sections = "".join(
         f'<section class="pa-pane" id="{key}" data-pane="{key}" data-slug="{r["slug"]}"><h2 class="pa-pane-title">{bi(en, he)}</h2>{bodies[key]}</section>'
         for key, en, he in TABS)
-    nav = "".join(f'<a href="#{k}">{bi(en, he)}</a>' for k, en, he in TABS)
-    return (f'<!doctype html>\n<html lang="en" dir="ltr" class="no-js" data-mode="en"><head>\n<meta charset="utf-8">'
-            f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(r["en"])} · Study aids · Shiurim</title>'
-            f'<meta name="theme-color" content="#152d39"><meta name="color-scheme" content="light">'
-            f'<meta http-equiv="Content-Security-Policy" content="{CSP}">'
-            f'<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/site.css">'
-            f'<link rel="stylesheet" href="../../assets/parashah.css"><script defer src="../../assets/site.js"></script>'
-            f'<script defer src="../../assets/parashah.js"></script></head><body class="pa-standalone">'
-            f'<header class="site-header"><a class="wordmark" href="../../"><span class="brand-mark" aria-hidden="true">ש</span><span>SHIURIM<small lang="he" dir="rtl">שיעורים</small></span></a>'
-            f'<div class="language-controls" role="group" aria-label="Reading language"><button data-mode-set="en" aria-pressed="true">EN</button>'
-            f'<button data-mode-set="he" aria-pressed="false" lang="he">עב</button><button data-mode-set="parallel" aria-pressed="false">EN | עב</button></div></header>'
-            f'<main id="main" class="pa-page"><p class="eyebrow">{bi(TITLE["en"] + " · study aids", TITLE["he"] + " · עזרי לימוד")}</p>'
-            f'<h1>{bi(r["en"], r["he"])}</h1><nav class="pa-page-nav">{nav}</nav>{sections}</main></body></html>\n')
+    nav = f'<h1>{bi(r["en"], r["he"])}</h1><nav class="pa-page-nav">' + "".join(f'<a href="#{k}">{bi(en, he)}</a>' for k, en, he in TABS) + "</nav>"
+    return standalone(f'{r["en"]} · Study aids', "../../", nav, sections,
+                      bi(TITLE["en"] + " · study aids", TITLE["he"] + " · עזרי לימוד"))
+
+
+def mefarshim_page(r):
+    en, he = next((en, he) for key, en, he in TABS if key == "commentaries")
+    section = (f'<section class="pa-pane" id="commentaries" data-pane="commentaries" data-slug="{r["slug"]}">'
+               f'<h2 class="pa-pane-title">{bi(en, he)}</h2>{mefarshim_pane(r)}</section>')
+    nav = (f'<h1>{bi(r["en"], r["he"])}</h1><nav class="pa-page-nav"><a href="../">'
+           + bi("← All study aids", "→ כל עזרי הלימוד") + "</a></nav>")
+    return standalone(f'{r["en"]} · {en}', "../../../", nav, section,
+                      bi(TITLE["en"] + " · " + en, TITLE["he"] + " · " + he))
 
 
 # ---------------------------------------------------------------- lesson pages
@@ -379,9 +507,10 @@ def panel(found):
     body = ""
     for i, e in enumerate(found):
         for k, en, he in TABS:
+            src = f'../../parashah/{e["slug"]}/' + ("mefarshim/" if k == "commentaries" and e.get("mefarshim") else "")
             body += (f'<section class="pa-pane" data-pane="{k}" data-slug="{e["slug"]}" id="{"pa-" + k if i == 0 else "pa-" + k + "-" + e["slug"]}"'
-                     f' data-src="../../parashah/{e["slug"]}/">'
-                     f'<p class="pa-fallback"><a href="../../parashah/{e["slug"]}/#{k}">{bi("Open " + en + " for " + e["en"] + " →", "לפתיחת " + he + " ל" + e["he"] + " ←")}</a></p></section>')
+                     f' data-src="{src}">'
+                     f'<p class="pa-fallback"><a href="{src}#{k}">{bi("Open " + en + " for " + e["en"] + " →", "לפתיחת " + he + " ל" + e["he"] + " ←")}</a></p></section>')
     names_en = " · ".join(e["en"] for e in found)
     names_he = " · ".join(e["he"] for e in found)
     markup = (f'<section class="pa" id="parashah-aids" aria-labelledby="pa-heading" data-pa="{" ".join(e["slug"] for e in found)}"'
@@ -427,7 +556,7 @@ def build(site):
         shutil.copyfile(AIDS / "assets" / name, site / "assets" / name)
     if ben_ish_chai_records:
         ben_ish_chai_library.build(site, ben_ish_chai_records)
-    hirsch_bytes = 0
+    hirsch_bytes = mefarshim_bytes = 0
     for r in entries.values():
         out = site / "parashah" / r["slug"]
         out.mkdir(parents=True, exist_ok=True)
@@ -436,6 +565,11 @@ def build(site):
             baseline = parashah_page({**r, "hirsch-commentary": []})
             hirsch_bytes += len(page.encode()) - len(baseline.encode())
         (out / "index.html").write_text(page, encoding="utf-8")
+        if r.get("mefarshim"):
+            (out / "mefarshim").mkdir(exist_ok=True)
+            commentary = mefarshim_page(r)
+            mefarshim_bytes += len(commentary.encode())
+            (out / "mefarshim" / "index.html").write_text(commentary, encoding="utf-8")
     catalogue = json.loads((site / "data/catalogue.json").read_text())
     enriched, skipped = 0, []
     for edition in catalogue["editions"]:
@@ -450,10 +584,12 @@ def build(site):
     total = sum(p.stat().st_size for p in site.rglob("*") if p.is_file())
     if hirsch_bytes >= HIRSCH_COMMENTARY_BYTES:
         raise ValueError(f"Hirsch commentary size limit exceeded: {hirsch_bytes} bytes")
-    if MAX_READER_BYTES and total - hirsch_bytes >= MAX_READER_BYTES:
+    if mefarshim_bytes >= MEFARSHIM_BYTES:
+        raise ValueError(f"Mefarshim size limit exceeded: {mefarshim_bytes} bytes")
+    if MAX_READER_BYTES and total - hirsch_bytes - mefarshim_bytes >= MAX_READER_BYTES:
         raise ValueError(f"Reader size limit exceeded: {total} bytes")
     print(json.dumps({"parashot": len(entries), "lessons": enriched, "skipped": skipped, "bytes": total,
-                      "hirsch_commentary_bytes": hirsch_bytes}))
+                      "hirsch_commentary_bytes": hirsch_bytes, "mefarshim_bytes": mefarshim_bytes}))
     return enriched
 
 
