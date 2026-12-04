@@ -73,6 +73,42 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>נזם זהב וחלי כתם מוכיח חכם וגו' (משלי כה, יב)</b>"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְאֵלֶּה שְׁמוֹת.</b> אֵלֶּה הַנִּזְכָּרִים בְּכָאן הָיוּ רְאוּיִים לְהִוָּדַע בְּשֵׁם, כִּי כָּל אֶחָד מֵהֶם רָאוּי לִהְיוֹת נֶחְשָׁב אִישׁ עַל שְׁמוֹ הַמּוֹרֶה עַל צוּרָתוֹ הָאִישִׁיִּית. וְאֵלֶּה כָּל יְמֵי חַיֵּיהֶם הָיוּ לִמְאוֹרוֹת, וְלֹא יָצָא הַדּוֹר לְתַרְבּוּת רָעָה. אָמְנָם אַחֲרֵי מוֹתָם לֹא הָיוּ הַצַּדִּיקִים שֶׁבִּבְנֵיהֶם כָּל כָּךְ חֲשׁוּבִים בְּעֵינֵי אֱלֹהִים וְאָדָם."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "אלה, the ones mentioned here were deserving to be mentioned with their names. The reason is that each one of them possessed sufficient individuality to give meaning to his name. They were all of them an inspiration to their children as not one of them abandoned his family tradition. However, after the death of that generation even the relatively righteous ones among them did not rate so highly in the eyes of G’d or man so that the Torah deemed it necessary to tell us their names."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Shemot, Introduction 1",
@@ -177,6 +213,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 6:3:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_6%3A3%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>ה' קנני ראשית דרכו קדם מפעליו מאז (משלי ח, כב)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> ה' קנני ראשית דרכו קדם מפעליו מאז, “The Lord created me at the beginning of His course; as the first of His works of old”</b> (Proverbs 8,22)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 6:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_6%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֲנִי ה'.</b> מְקַיֵּם הַמְּצִיאוּת, לֹא מַמְצִיאוֹ בִּלְבַד, אֲבָל גַּם מְקַיְּמוֹ, שֶׁאֵין לַנִּמְצָאוֹת שׁוּם יְשׁוּת וְקִיּוּם זוּלָתִי מַה שֶּׁאֲנִי מַשְׁפִּיעַ עֲלֵיהֶם, כְּאָמְרוֹ \"וְאַתָּה מְחַיֶּה אֶת כֻּלָּם\" (נחמיה ט:ו). וּמִזֶּה יִתְחַיֵּב שֶׁאֵין לְשׁוּם נִמְצָא קִיּוּם מְצִיאוּת בִּלְתִּי רְצוֹנִי."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "'אני ה, the One Who maintains the entire universe all alone. I have not only called it into existence, but I also maintain it, and there is no other prime cause which exercises any independent influence on any part of My universe. Compare Nechemyah 9,6 ואתה מחיה את כולם “and You alone provide the nourishment to keep all creatures alive.” Unless I had given My consent no creature could continue to exist."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Vaera, Introduction 1",
@@ -277,6 +355,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> ויאמר ה׳ אל משה, G'd said to Moses, etc.</b> The Torah mentions אמירה, the soft approach as well as G'd's name as the Merciful One. This did not refer to the \"sender,\" i.e. to G'd, but to the messenger Moses, as we see in verse 3. [Whereas as recently as 9,35 the Torah referred to Moses as having spoken sternly, דבר, to Pharaoh, now there is a change of mood. Ed.] Moses spoke in a kindly manner to Pharaoh even while delivering a warning of a devastating plague. G'd warned him to do so as otherwise he might have lived up to the description of the righteous man in Psalms 58,11 where the Holy Spirit describes the righteous as rejoicing when he observes G'd taking revenge. Moses is reminded that what truly makes the righteous happy is seeing G'd's attribute of Mercy in action."
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 10:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_10%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>אשרי אדם מפחד תמיד ומקשה לבו יפול ברעה (משלי כח, יד)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> אשרי אדם מפחד תמיד ומקשה לבו יפול ברעה, “Happy is the man who is always anxious; but he who hardens his heart will fall into misfortunes”</b> (Proverbs 28,14)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 10:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_10%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>כִּי אֲנִי הִכְבַּדְתִּי.</b> אַף עַל פִּי שֶׁאָמַר מֹשֶׁה \"יָדַעְתִּי כִּי טֶרֶם תִּירְאוּן\" (שמות ט:ל), חָשַׁב שֶׁאַף עַל פִּי שֶׁלֹּא יִכָּנַע לָאֵל יִתְבָּרַךְ מִיִּרְאַת גָּדְלוֹ, מִכָּל מָקוֹם יִשְׁמַע בִּהְיוֹתוֹ בִּלְתִּי יָכוֹל עוֹד לִסְבּוֹל אֶת רָעַת הַמַּכּוֹת, וְזֶה חָשַׁב כַּאֲשֶׁר רָאָה שֶׁמִּכֹּחַ הַמַּכָּה אָמַר \"ה' הַצַּדִּיק\" (שמות ט:כז). אָמְנָם כַּאֲשֶׁר רָאָה שֶׁעִם כָּל זֶה לֹא שָׁמַע, חָשַׁב מֹשֶׁה שֶׁהָיְתָה הַהַתְרָאָה בּוֹ לָרִיק, כִּי גַּם שֶׁלֹּא יוּכַל לִסְבּוֹל לֹא יִשְׁמַע. וּלְכֵן אָמַר לוֹ ה' יִתְבָּרַךְ: אַף עַל פִּי שֶׁעַתָּה גַּם הוּא הִכְבִּיד לִבּוֹ, הִנֵּה אָנֹכִי כְּבָר הִכְבַּדְתִּי אֶת לִבּוֹ בַּשְּׁחִין (שמות ט:יב), וְזֶה לְהַרְבּוֹת הָאוֹתוֹת בְּקֶרֶב מִצְרַיִם, כְּדֵי שֶׁיָּשׁוּב אֵיזֶה מֵהֶם בִּתְשׁוּבָה, וּלְמַעַן יְסַפְּרוּ יִשְׂרָאֵל לְדוֹרוֹת וְיַכִּירוּ גָּדְלִי וְטוּבִי. לְפִיכָךְ הַהַתְרָאָה רְאוּיָה אַף עַל פִּי שֶׁלֹּא יִשְׁמַע פַּרְעֹה."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "כי אני הכבדתי, even though Moses had said; “I know that you do not yet relate with awe and reverence to G’d,” (9,30) he thought that even if he does not humble himself to G’d because of G’d’s greatness, at least he should do what G’d says seeing that he has no choice, and can no longer withstand the cumulative effect of the plagues. He had arrived at this conclusion when he noted the words ה' הצדיק, “the Lord is the Just One.” However, when he found out that all these pious words notwithstanding Pharaoh continued to oppose G’d’s will in spite of the fact that he found it impossible to cope with the plagues, Moses had come to the conclusion that warning Pharaoh of an impending plague was an exercise in futility. This is why G’d had to tell him at this stage that already during the sixth plague (9,12) He had stiffened Pharaoh’s heart so that ordinary rules of psychology could no longer be applied to this man. The purpose was to enable G’d to demonstrate more miracles so that maybe some Egyptians would be moved by what they experienced to become penitents. If so, the Israelites in the future would be able to tell their children of the greatness of G’d’s miracles. This in turn would convince mankind that G’d loved His creatures and was very patient with them, giving them opportunities to mend their ways. This is why the warning to Pharaoh was in place although it would prove ineffectual. G’d’s plan was"
         }
       }
     },
@@ -400,6 +520,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 13:17:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_13%3A17%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>מצרף לכסף וכור לזהב ובוחן לבות ה' (משלי יז, ג)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> 'מצרף לכסף וכור לזהב ובוחן לבות ה', “the crucible is for silver, the furnace for gold, but G’d examines the hearts.”</b> (Proverbs 17,3)"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 13:17:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_13%3A17%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיְהִי בְּשַׁלַּח וְלֹא נָחָם אֱלֹהִים דֶּרֶךְ אֶרֶץ פְּלִשְׁתִּים.</b> אַף עַל פִּי שֶׁהַכַּוָּנָה הָאֱלֹהִית הָיְתָה לְהוֹלִיךְ אֶת יִשְׂרָאֵל לְהַר סִינַי לְקַבֵּל הַתּוֹרָה וּמִשָּׁם לְאֶרֶץ יִשְׂרָאֵל, כְּאָמְרוֹ (שמות ו:ז-ח) \"וְלָקַחְתִּי אֶתְכֶם לִי לְעָם וְהֵבֵאתִי אֶתְכֶם אֶל הָאָרֶץ\", מִכָּל מָקוֹם הַכַּוָּנָה עַתָּה הָיְתָה לְהוֹלִיכָם לְיָם סוּף אֲשֶׁר לֹא הָיָה דֶּרֶךְ לְאֶחָד מֵאֵלֶּה, וְזֶה לְהַטְבִּיעַ שָׁם אֶת פַּרְעֹה וְחֵילוֹ, עַל דֶּרֶךְ (שופטים ד:ז) \"וּמָשַׁכְתִּי אֵלֶיךָ אֶל נַחַל קִישׁוֹן אֶת סִיסְרָא\". וְהִנֵּה הַדֶּרֶךְ הַיָּשָׁר וְהַקָּצָר לָלֶכֶת מִמִּצְרַיִם לְיָם סוּף הָיָה דֶּרֶךְ אֶרֶץ פְּלִשְׁתִּים, אָמַר שֶׁהָאֵל יִתְבָּרַךְ לֹא רָצָה לַנְחוֹתָם בְּאוֹתוֹ הַדֶּרֶךְ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "ויהי בשלח...ולא נחם אלוקים דרך ארץ פלשתים, even though it had been G’d’s plan to lead the Israelites to Mount Sinai to receive the Torah there, and only from there to the land of Israel, as He stated Himself in Exodus 6,7-8 :”I will take you as My people, and I will bring you to the land, etc.,” at this point, G’d’s plan was to lead them to the Sea of Reeds, which was neither the route to the land of the Philistines, nor the route that led to Mount Sinai. [we must remember that Moses had stood at Chorev=Mt Sinai at the burning bush and he did not have to cross the sea to do this. Ed.] The major reason for this was to bring about the drowning of Pharaoh and his army in the sea. [it is important to always remember that due to man’s free will, G’d cannot deal with man in the way He deals with inert objects or even animals, none of which could oppose Him. G’d needs to create a scenario which gives man a chance to delude himself, thus bringing him to act in a manner enabling G’d to insure that His design will be carried out. Ed.] An example of G’d acting in this manner is described in Judges 4,7 where G’d Himself speaks about how He “dragged” Sisera and his army and 900 armoured vehicles across the river Kishon to face Barak. The simplest route to get to the Sea of Reeds was by traversing the land of the Philistines. דרך ארץ פלשתים, G’d did not want them to travel this route"
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Beshalach, Introduction 1",
@@ -500,6 +662,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> וישמע יחרו כהן מדין, Yitro the priest of Midian heard, etc.</b> Why did the Torah tell us that Yitro was a priest? Being a priest in a pagan society is hardly to someone's credit, why did the Torah then tell us about this? [the author bases himself on the rule that one does not remind a בעל תשובה of his past. Ed.]"
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 18:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_18%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>מרפא לשון עץ חיים וסלף בה שבר ברוח (משלי טו, ד)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b>מרפא לשון עץ חיים וסלף בה שבר ברוח, “a healing tongue is a tree of life, but a crooked one causes a broken spirit.” </b>(Proverbs 15,4)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 18:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_18%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיִּשְׁמַע יִתְרוֹ.</b> הִנֵּה הַשְּמִיעָה תֵּאָמֵר עַל הַדָּבָר הַבִּלְתִּי הֹוֶה בִּזְמַן הַמְסֻפָּר. כִּי אָמְנָם עַל הַדָּבָר הַהֹוֶה אָז תִּפּוֹל רְאִיָּה לְרָחוֹק וְלַקָּרוֹב, כְּעִנְיַן \"וַיַּרְא יַעֲקֹב כִּי יֶשׁ־שֶׁבֶר בְּמִצְרָיִם\" (בראשית מב:א), \"וַיַּרְא בָּלָק\" (במדבר כב:ב), \"וְרָאוּ כָּל־עַמֵּי הָאָרֶץ\" (דברים כח:י). וּבִהְיוֹת שֶׁיְּצִיאַת יִשְׂרָאֵל מִמִּצְרַיִם הָיְתָה אָז דָּבָר הֹוֶה, לְפִיכָךְ אָמְרוּ זִכְרוֹנָם לִבְרָכָה: מָה שְׁמוּעָה שָׁמַע, קְרִיעַת יַם סוּף וּמִלְחֶמֶת עֲמָלֵק, מִפְּנֵי שֶׁשְּׁתֵּי אֵלֶּה כְּבָר עָבְרוּ אָז. אַמְנָם כְּשֶׁנְּפָרֵשׁ <b>כִּי הוֹצִיא</b> שֶׁהוּא כְּמוֹ כַּאֲשֶׁר הוֹצִיא, יֵאָמֵר שֶׁשָּׁמַע כָּל אֲשֶׁר עָשָׂה הָאֵל יִתְבָּרַךְ כַּאֲשֶׁר הוֹצִיא אֶת יִשְׂרָאֵל מִמִּצְרַיִם, וְהֵם הַמַּכּוֹת הַגְּדוֹלוֹת וְהָאוֹתוֹת וְהַמּוֹפְתִים וְכוּ'. וּלְכֵן נָשָׂא לִבּוֹ לָלֶכֶת בְּעַצְמוֹ אֶל הַמִּדְבָּר, וְלֹא שָׁלַח עַל יְדֵי שָׁלִיחַ לְמֹשֶׁה אֶת אִשְׁתּוֹ וְאֶת בָּנָיו, כִּי חָפֵץ לִדְרוֹשׁ אֱלֹהִים, כְּעִנְיַן מֶלֶךְ בָּבֶל אֲשֶׁר שָׁלַח לִרְאוֹת אֶת הַמּוֹפֵת אֲשֶׁר הָיָה בָּאָרֶץ (דברי הימים ב לב:לא)."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "וישמע יתרו, the word שמיעה for hearing is used when recording or referring to something which did not occur at the time it is being reported. When one hears of something which is just happening, the Torah uses the term ראיה, “seeing,” i.e. first hand knowledge of something. It does not matter whether the sound of the happening comes from a distant location or is nearby within one’s eyesight. Examples of the use of the word ראיה “seeing” being used for matters which were heard second hand, not seen, are found in Genesis 42,1 where Yaakov, resident in the land of Canaan, is reported as “seeing” that there was grain for sale in Egypt. Clearly, the Torah refers to Yaakov having heard about it. Seeing the matter was not near at hand nor had occurred just then, the Torah used the words וירא יעקב, “Jacob saw.” A similar use of the word “seeing,” וירא for something not actually seen is Numbers 22,2 where Bileam is reported as “seeing” all that Israel had done to the Emorite kings. Bileam had not seen any of it, but had heard that the Israelites had defeated the two most powerful Emorite kings Sichon and Og. A third example confirming our theory would be Deuteronomy 28,10 where the people of the globe are reported as expressing their conviction that the Jewish people are G’d’s darlings and that they would therefore be in awe of them. Clearly, the people of the globe could not have “seen” this, but they had heard about the success of the Jewish nation. The events inspiring such feelings among the nations of the globe had occurred over a period of time, not all at once. However, if we understand the words כי הוציא as meaning כאשר הוציא, “when He took out,” we must understand Yitro as saying that he had heard all that G’d had done for Israel at the time when He took them out of Egypt. This would include a reference to all the plagues, the drowning of the Egyptians army, etc. It was this information which had prompted him to journey into the desert himself instead of sending a messenger who would accompany Tzipporah and her children so that they would be reunited with their husband/father. He was primarily motivated by his quest for G’d. This is similar to Chronicles II 32,31 where the king of Babylon wanted to have evidence of the reports he had received about the miraculous recovery from his illness which King Chizkiyah had experienced."
         }
       }
     },
@@ -623,6 +827,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 21:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_21%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>גם אלה לחכמים הכר פנים במשפט בל טוב (משלי כד, כג)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> גם אלה לחכמים הכר פנים במשפט בל טוב. “These things also belong to the wise; it is not good to display partiality in judgment”</b> (Proverbs 24,23)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 21:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_21%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְאֵלֶּה הַמִּשְׁפָּטִים.</b> הִנֵּה בַּפָּרָשָׁה שֶׁלְּמַעְלָה הָיְתָה הָאַזְהָרָה שֶׁלֹּא תַחְמוֹד כָּל אֲשֶׁר לְרֵעֶךָ (שמות כ:יד), וְאֵלֶּה הַמִּשְׁפָּטִים אֲשֶׁר בָּם יֵדַע הָאָדָם מָה הוּא כָּל אֲשֶׁר לְרֵעֶךָ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "ואלה המשפטים, in the previous paragraph the Torah spoke about the prohibition of coveting property belonging to someone else (20,13). This did not involve action; by contrast ואלה המשפטים, now the Torah speaks about laws governing the concrete nature of “אשר לרעך,” tangible matters belonging to your fellow man."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Mishpatim, Introduction 1",
@@ -723,6 +969,42 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> דבר אל בני ישראל. \"Speak to the children of Israel, etc.\"</b> Why did the Torah have to spell out: \"speak to the children of Israel\" and did not content itself with the word לאמור at the end of verse one? It was clear that G'd meant for Moses to speak to the children of Israel! Alternatively, the Torah could have omitted the word לאמור at the end of verse one and simply have continued: \"speak to the children of Israel, etc.\""
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 25:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_25%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>קחו מוסרי ואל כסף ודעת מחרוץ נבחר (משלי ח, י)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> קחו מוסרי ואל כסף ודעת מחרוץ נבחר, “accept my discipline instead of silver; accept knowledge instead of gold.”</b> (Proverbs 8,10)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 25:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_25%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>דַּבֵּר אֶל בְּנֵי יִשְׂרָאֵל וְיִקְחוּ לִי תְּרוּמָה.</b> אֱמֹר לְיִשְׂרָאֵל שֶׁחָפַצְתִּי שֶׁגַּבָּאִים יִגְבּוּ בַּעֲדִי תְּרוּמָה, וְכֵן עָשָׂה מֹשֶׁה בְּרִדְתּוֹ מִן הָהָר, כַּאֲמֹרוֹ \"וְאַחֲרֵי כֵן נִגְּשׁוּ כָּל בְּנֵי יִשְׂרָאֵל, וַיְצַוֵּם אֵת כָּל אֲשֶׁר דִּבֶּר ה' אִתּוֹ בְּהַר סִינָי\" (שמות לד:לב), וְאַחַר כָּךְ \"וַיֹּאמֶר מֹשֶׁה אֶל כָּל עֲדַת בְּנֵי יִשְׂרָאֵל\" (שמות לה:ד) שֶׁהֵם הַסַּנְהֶדְרִין, \"קְחוּ מֵאִתְּכֶם תְּרוּמָה\" (שמות לה:ה), וּבָזֶה צִוָּה לָהֶם שֶׁיִּגְבּוּ. וְיִשְׂרָאֵל לֹא הִמְתִּינוּ שֶׁיִּגְבּוּ הַסַּנְהֶדְרִין, אֲבָל תֵּיכֶף יָצְאוּ מִלִּפְנֵי מֹשֶׁה וְהֵבִיאוּ עַד בְּלִי דַי, וּלְפִיכָךְ לֹא נִשְׁאַר עַל הַנְּשִׂיאִים שֶׁחָשְׁבוּ לִגְבּוֹת זוּלָתִי הָאֲבָנִים וְהַשֶּׁמֶן שֶׁלֹּא הֵבִיאוּ יִשְׂרָאֵל עֲדַיִן."
         }
       }
     },
@@ -831,6 +1113,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 27:20:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_27%3A20%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>שמן וקטרת ישמח לב ומתק רעהו מעצת נפש (משלי כז, ט)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> שמן וקטרת ישמח לב ומתק רעהו מעצת נפש, “Oil and incense gladden the heart; the sweetness of a friend is better than one’s own counsel” </b>(Proverbs 27,9)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 27:20:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_27%3A20%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְאַתָּה תְּצַוֶּה.</b> הִנֵּה מַה שֶּׁאָמַר עַד עַכְשָׁיו \"וְעָשִׂיתָ\" יוּבַן שֶׁיַּעֲשֶׂה עַל יְדֵי אַחֵר, וְזֶה שֶׁיְּצַוֶּה לָאוּמָנִים שֶׁיַּעֲשׂוּ. וּלְפִיכָךְ בְּאֵלּוּ הַשָּׁלוֹשׁ מִצְווֹת שֶׁצִּוָּה הִנֵּה אָמַר וְאַתָּה, לְהוֹדִיעוֹ שֶׁיַּעֲשֶׂה הוּא בְּעַצְמוֹ, שֶׁיְּצַוֶּה לְיִשְׂרָאֵל עַל עֲשִׂיַּת הַשֶּׁמֶן, וְשֶׁיַּקְרִיב אֵלָיו אֶת אַהֲרֹן וּבָנָיו (שמות כח:א) וְשֶׁיְדַבֵּר אֶל כָּל חַכְמֵי לֵב (שמות כח:ג)."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "ואתה תצוה, If, prior to this admonition, the Torah introduced its instructions with the words ועשית, “you will do, etc.,” the meaning had been that Moses was not to do this personally, but that he was to delegate the tasks in question. The formulation ואתה, however, means: “and you personally.” He, personally, was to issue instructions to the Israelites concerning providing the oil for the Menorah. He, personally, was to assemble Aaron and his sons and to address all the חכמי לב, “wise-hearted people.” (28,1 and 28,3)"
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Tetzaveh, Introduction 1",
@@ -931,6 +1255,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> כי תשא את ראש, \"When you count the sum, etc.\"</b> Why did the Torah choose the expression תשא to describe counting instead of the customary תפקד as we find in Numbers 3,15? Why did the Torah mention ראש and did not content itself with writing כי תשא את בני ישראל, seeing that the Israelites were not to be counted by means of a head count? Besides, what did the Torah have in mind with the word לפקדיהם?"
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 30:12:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_30%3A12%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>יראת ה' תוסיף ימים ושנות רשעים תקצרנה (משלי י, כז)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> יראת ה' תוסיף ימים ושנות רשעים תקצרנה, “The fear of the Lord prolongs one’s days; but the years of the wicked will be shortened”</b> (Proverbs 10,27)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 30:12:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_30%3A12%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְנָתְנוּ אִישׁ כֹּפֶר נַפְשׁוֹ.</b> כִּי הֶכְרֵחַ הַמִּנְיָן בְּאִישֵׁי הָאָדָם הוּא מִצַּד הַהִשְׁתַּנּוּת הַקּוֹרֶה בְּאִישָׁיו מֵהֲוָיָה וְהֶפְסֵד, וְזֶה בְּסִבַּת חֶטְאָם, כְּאָמְרָם (שבת נה.) אֵין מִיתָה בְּלֹא חֵטְא. וּבְכֵן כָּל מִנְיָן הוּא מַזְכִּיר עָוֹן, לָכֵן יָאוֹת שֶׁיִּתֵּן כָּל אֶחָד כֹּפֶר נַפְשׁוֹ לִכְבוֹד הָאֵל יִתְבָּרַךְ, וְהוּא רַחוּם יְכַפֵּר עָוֹן, כְּאָמְרוֹ \"לְכַפֵּר עַל נַפְשֹׁתֵיכֶם\". וּלְזֶה אָמַר."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "כי תשא..ונתנו איש כפר נפשו, the need to count human beings stems from the fact that human beings are not the same each time, i.e. ever since death was decreed upon mankind this reflects sin. Prior to sin man, who was meant to live indefinitely, would be the same at each count. The sages have said that no one dies unless he had committed a sin (Shabbat 55). It follows that mention of a head count of people is an oblique reminder of man’s sin, his guilt. This being so, it is most appropriate that at the time of such count he should pay some ransom on behalf of his soul, his life, so that he will qualify for atonement. This also explains why the poor must not give less nor the rich more, as a soul’s ransom is not calculated in terms of the amount of money offered to G’d."
         }
       }
     },
@@ -1039,6 +1405,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 35:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_35%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>אכול בני דבש כי טוב ונופת מתוק על חכך, כן דעה חכמה לנפשך אם מצאת ויש אחרית ותקותך לא תכרת (משלי כד, יג-יד)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> אכל בני דבש כי טוב ונופת מתוק על חכך. כן דעה חכמה לנפשך אם מצאת ויש אחרית ותקותך לא תכרת, “My son, eat honey for it is good and the honeycomb for it is sweet on your palate. So shall knowledge of wisdom be to your soul if you have found (it); there is a future; your hopes will not be crushed.” </b>(Proverbs 24,13-14)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 35:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_35%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיַּקְהֵל מֹשֶׁה.</b> אֵלֶּה הַדְּבָרִים אֲשֶׁר צִוָּה. מַה שֶּׁאָמַרְתִּי לְמַעְלָה, כְּשֶׁצִּוִּיתִי אֶתְכֶם אֵת כָּל אֲשֶׁר דִּבֶּר ה' אִתִּי בְּהַר סִינַי, הֵם הַדְּבָרִים שֶׁצִּוָּה לַעֲשׂוֹת בִּימֵי הַחֹל."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "ויקהל משה אלה הדברים אשר צוה, the matters I told you about earlier when I commanded you what to do during the weekdays, things G’d had told me when I was on Mount Sinai."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Vayakhel, Introduction 1",
@@ -1139,6 +1547,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> אלה פקודי המשכן, These are the accounts of the Tabernacle, etc.</b> The Torah uses the word אלה to emphasise that the only <b>true</b> accounts are those following. Whatever man counts when he wants to determine the total of his possessions on earth are only apparent possessions; their count therefore is also only apparent, deceptive. The only true count on earth was of the components which comprised the Holy Tabernacle because it was something containing divine input תרומת השם, and because G'd had His residence within it. [The author implies that the very word מנה, to count, testifies to its being misleading, deceptive. Perhaps we can support this with Bileam's outcry (Numbers 23,10) מי מנה עפר יעקב, \"who can count the dust of Jacob?\" He referred to the deceptive nature of any \"count.\" Ed.]"
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 38:21:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Shemot_38%3A21%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>טוב מעט ביראת ה' מאוצר רב ומהומה בו, טוב ארוחת ירק ואהבה שם משור אבוס ושנאה בו (משלי טו, טז)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> טוב מעט ביראת ה' מאוצר רב ומהומה בו. טוב ארוחת ירק ואהבה שם משור אבוס ושנאה בו, “Better a little with fear of the Lord, than a great treasure with trouble. Better a meal of vegetables where there is love, than a fattened ox where there is hate.”</b> (Proverbs 15, 16-17)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Exodus 38:21:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus_38%3A21%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֵלֶּה פְקוּדֵי הַמִּשְׁכָּן.</b> כָּל אֶחָד מֵחֶלְקֵי הַמִּשְׁכָּן הַכְּתוּבִים לְמַעְלָה הֵם אוֹתָם הַפְּקוּדִים שֶׁנֶּאֱמַר עֲלֵיהֶם \"וּבְשֵׁמוֹת תִּפְקְדוּ אֶת כְּלֵי מִשְׁמֶרֶת מַשָּׂאָם בְּיַד אִיתָמָר\" (במדבר ד:לב-לג). וְזֶה כִּי כָּל אֶחָד מֵהֶם הָיָה רָאוּי לִהְיוֹת נֶחְשָׁב וּלְהִקָּרֵא בְּשֵׁם, בַּאֲשֶׁר הוּא זֶה הַפְּרָטִי, לֹא בִּלְבַד בַּאֲשֶׁר הוּא מִזֶּה הַמִּין. וְכָל שֶׁכֵּן שֶׁצָּדַק זֶה עַל כָּל אֶחָד מִכְּלֵי הַקֹּדֶשׁ אֲשֶׁר בְּמַשָּׂא בְּנֵי קְהָת. וּלְזֶה לֹא נִפְסְדוּ, כַּאֲמָרָם זִכְרוֹנָם לִבְרָכָה \"שֶׁמָּא תֹּאמַר אָבַד סִבְרָם וּבָטֵל סִכְוִין, תַּלְמוּד לוֹמַר עֲצֵי שִׁטִּים עֹמְדִים – שֶׁעוֹמְדִים לָעַד וּלְעוֹלְמֵי עוֹלָמִים\". וְגַם כֵּן לֹא נָפַל דָּבָר מֵהֶם בְּיַד הָאוֹיְבִים, עַל הֵפֶךְ מַה שֶּׁקָּרָה לְמִקְדַּשׁ שְׁלֹמֹה וְכֵלָיו כַּמְבֹאָר בְּחֻרְבַּן בַּיִת רִאשׁוֹן עַל יְדֵי נְבוּזַרְאֲדָן, שֶׁלֹּא נִזְכַּר שָׁם דָּבָר מֵעִנְיְנֵי מִשְׁכַּן מֹשֶׁה רַבֵּנוּ עָלָיו הַשָּׁלוֹם:"
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "אלה פקודי המשכן, all the individual components described previously are the ones concerning which the Torah wrote ובשמות תפקדו את כלי משמרת הקדש...ביד איתמר, “you shall list by name the objects that are their porterage tasks.” (Numbers 4,32-33) The meaning of the line is that each and everyone of these items was important enough to be known by its specific name. In other words, one did not refer to it only by the name of the category of utensils it belonged to, such as “fork,” but one had a name for each fork. This method of naming each item individually contributed to their being of permanent significance. The Talmud Yuma 71 goes to the length of stating categorically that if anyone thought that once such a utensil had been “used up,” i.e. had outlived its usefulness it would be permanently consigned to oblivion this is not so. It will even resurface after the resurrection of the people who used it when they were alive. This is derived from Exodus 26,15 עצי שטים עומדים, the word עומדים being taken to mean that they will endure indefinitely. Neither will any of the utensils used in the Tabernacle fall into the hands of our enemies. This is the opposite of what happened to the “permanent” Temple, בית עולמים, built by Solomon. It is significant that in the account of what Nebuchadnezzar captured not a word is mentioned about a single item that used to be part of the Tabernacle in the desert."
         }
       }
     },

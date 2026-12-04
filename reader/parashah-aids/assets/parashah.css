@@ -64,6 +64,21 @@ html[data-mode=en] .pa-zp .pa-ar{display:none}
 .pa-comment-kind{font-size:.76em;margin-inline-start:.55em;color:var(--muted)}
 .pa-comment-text{line-height:1.75;margin-block:8px}
 .pa-comment-text[lang=he]{font-family:var(--he);font-size:1.19em}
+.pa-edition-title{font-family:var(--serif);font-size:1.25rem}
+.pa-hirsch-verse p{line-height:1.7;margin:0}
+.pa-verse-credit{display:block;color:var(--muted);font-size:.73rem;margin-block-start:.2rem}
+.pa-hirsch-verse:target,.bih-segment:target{background:var(--soft)}
+.bih-volume{margin-block:2rem;scroll-margin-top:1rem}
+.bih-volume h3{margin-block:1.2rem .35rem;font-family:var(--serif)}
+.bih-segment{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.5rem;padding-block:1rem;border-bottom:1px solid var(--line);scroll-margin-top:1rem}
+.bih-anchor{font-size:.8rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.bih-pair{white-space:pre-line;line-height:1.75;overflow-wrap:anywhere}
+.bih-pair .l-he{font-family:var(--he);font-size:1.18em}
+.bih-pair .l-en{font-family:var(--serif)}
+html[data-mode=parallel] .bih-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}
+html[data-mode=parallel] .bih-pair .l-he{order:1}
+.bih-next{margin-block-start:2rem}
+@media(max-width:680px){html[data-mode=parallel] .bih-pair{grid-template-columns:minmax(0,1fr)}}
 .pa-links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px}
 .pa-cards{display:grid;gap:12px;margin:6px 0 10px}
 .pa-card{display:block;padding:16px 18px;background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold)}

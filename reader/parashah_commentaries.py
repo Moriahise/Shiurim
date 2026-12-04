@@ -14,7 +14,11 @@ COMMENTATORS = (
     ('Abarbanel', 'אברבנאל', 'Abarbanel on Torah, {book}', ('hebrew',)),
     ('Ibn Ezra', 'אבן עזרא', 'Ibn Ezra on {book}', ('hebrew',)),
     ('Or HaChaim', 'אור החיים', 'Or HaChaim on {book}', ('hebrew', 'english|Or Hachayim, trans. Eliyahu Munk')),
+    ('Rabbenu Bachya', 'רבנו בחיי', 'Rabbeinu Bahya, {sefer}',
+     ('hebrew', 'english|Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.')),
+    ('Sforno', 'ספורנו', 'Sforno on {book}', ('hebrew', 'english|Eliyahu Munk, HaChut Hameshulash')),
 )
+SEFARIA_TORAH_BOOKS = dict(zip(BOOKS, ('Bereshit', 'Shemot', 'Vayikra', 'Bamidbar', 'Devarim'), strict=True))
 RAMBAM = {
     'bereshit': 'Foundations of the Torah 1:1',
     'noach': 'Kings and Wars 9:1',
@@ -43,6 +47,10 @@ def versions(ref, languages):
 
 def version_credit(entry):
     return {'title': entry['versionTitle'], 'source': entry['versionSource'], 'license': entry['license']}
+
+
+def work_name(pattern, book):
+    return pattern.format(book=book, sefer=SEFARIA_TORAH_BOOKS[book])
 
 
 def passage(en, he, ref, sources, *, kind='commentary'):
@@ -112,7 +120,7 @@ def main():
     from urllib.request import urlopen
 
     parashot = json.loads((HERE / 'parashot.json').read_text(encoding='utf-8'))
-    jobs = [(pattern.format(book=book), languages) for book in BOOKS for _, _, pattern, languages in COMMENTATORS]
+    jobs = [(work_name(pattern, book), languages) for book in BOOKS for _, _, pattern, languages in COMMENTATORS]
     with ThreadPoolExecutor(max_workers=5) as pool:
         results = pool.map(lambda job: versions(*job), jobs)
         texts = {ref: result for (ref, _), result in zip(jobs, results, strict=True)}
@@ -125,7 +133,7 @@ def main():
     for entry in parashot:
         selected = []
         for name, hebrew, pattern, _ in COMMENTATORS:
-            work = pattern.format(book=entry['book'])
+            work = work_name(pattern, entry['book'])
             if item := classical(entry, name, hebrew, work, texts[work]):
                 selected.append(item)
         selected.extend(ben_ish_hai(entry, edition))

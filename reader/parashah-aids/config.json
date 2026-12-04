@@ -1,10 +1,12 @@
 {
- "sources": ["chumash", "commentaries", "sichos"],
+ "sources": ["chumash", "commentaries", "hirsch", "ben-ish-chai", "sichos"],
  "title": {"en": "Weekly Parashah", "he": "פרשת השבוע"},
  "button": {"en": "Parashah", "he": "הפרשה"},
  "tabs": [
   {"key": "chumash", "en": "Chumash · Rashi", "he": "חומש · רש״י"},
   {"key": "commentaries", "en": "Commentaries", "he": "מפרשים"},
+  {"key": "hirsch", "en": "Hirsch · Deutsch", "he": "רש״ר הירש · גרמנית"},
+  {"key": "ben-ish-chai", "en": "Ben Ish Chai", "he": "בן איש חי"},
   {"key": "sichos", "en": "Likkutei Sichos", "he": "לקוטי שיחות"}
  ]
 }

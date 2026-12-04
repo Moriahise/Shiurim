@@ -73,6 +73,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bamidbar 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Bamidbar_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>פלס ומאזני משפט לה' מעשהו כל אבני כיס (משלי טז, יא)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b>פלס ומאזני משפט לה' מעשהו כל אבני כיס, “Honest scales and weights are the Lord’s; all the weights in the bag (pocket) are His work”</b> (Proverbs 16,11)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Numbers 1:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers_1%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>שְׂאוּ אֶת רֹאשׁ.</b> לְסַדְּרָם שֶׁיִּכָּנְסוּ לָאָרֶץ מִיָּד, אִישׁ עַל דִּגְלוֹ, בִּלְתִּי מִלְחָמָה, אֶלָּא שֶׁיִּפְנוּ הָאֻמּוֹת מִפְּנֵיהֶם, כְּמוֹ שֶׁעָשׂוּ קְצָתָם, כְּמוֹ שֶׁהֵעִיד בְּאָמְרוֹ (ישעיהו יז:ט) ״כַּעֲזוּבַת הַחֹרֶשׁ וְהָאָמִיר אֲשֶׁר עָזְבוּ מִפְּנֵי בְּנֵי יִשְׂרָאֵל״. אוּלַי הָיוּ מִשְׁפָּחוֹת מֵהַגִּרְגָּשִׁי שֶׁעָלָיו אָמְרוּ חֲכָמִים זִכְרוֹנָם לִבְרָכָה שֶׁעָמַד וּפָנָה מֵאֵלָיו. וּבְקִלְקוּל הַמְרַגְּלִים הוֹסִיפוּ הַשֶּׁבַע אֻמּוֹת לְהָרַע אַרְבָּעִים שָׁנָה, וְהֻצְרַךְ לְהַחֲרִימָם."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "שאו את ראש, to organise them so that they could proceed to the land of Israel immediately, without delay, each one of them knowing to which unit (flag) he belonged. At that point, no war of conquest had even been envisaged, the assumption having been that G’d would remove the inhabitants of the land of Canaan so that no face-to-face encounter would even be necessary. Evidence from Isaiah 17,9 suggests that in fact, at least partially, this even occurred after the 40 years in the desert. The prophet there reports that once again, as at the time when the Emorite and the Hittite abandoned their cities in the face of the advancing armies of the Israelites, history will repeat itself. [based on the Septuagint. Our author assumes that Isaiah may have referred to the tribe of the Girgashi, quoting Jerusalem Talmud Sh’viit 6,1 Ed.] <br>At any rate, due to the sin of the spies the seven Canaanites nations survived another 40 years during which they added to their sins so that at the end of that time G’d did not merely exile them but exterminated them."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Bamidbar, Introduction 1",
@@ -158,6 +200,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b>-22. וידבר ה׳…נשא, G'd said to Moses: \"Take the sum, etc.\"</b> The Torah had to repeat the line וידבר ה׳ אל משה although it had used this introduction when telling Moses to count the Kehatites. The reason is that in this instance the Torah added the instruction to elevate the status of the clan of Gershon in relation to that of the clan of Merari. The elevation of the clan of Gershon was not of the same nature as that of the Kehatites as compared to the clan of Gershon. The former were distinguished in that they carried the Holy Ark. We would not have known that the clan of Gershon were more distinguished than the clan of Merari had the Torah not employed the term נשא in respect to their tasks. The Torah makes this even clearer when it does not preface the instruction detailing the tasks of the clan of Merari by G'd giving Moses a separate command (compare verse 29). The Torah contents itself with telling Moses to count (תפקד) the members of that clan before detailing their tasks."
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bamidbar 4:22:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Bamidbar_4%3A22%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>שמחה לצדיק עשות משפט ומחתה לפעלי און (משלי כא, טו)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> שמחה לצדיק עשות משפט ומחתה לפעלי און, “It is a joy for the righteous to do justice; ruin will come to evildoers “ (Proverbs 21,15).</b>"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Numbers 4:24:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers_4%3A24%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>לַעֲבֹד וּלְמַשָּׂא.</b> לַעֲבֹד בַּחֲנוֹתָם, וּלְמַשָּׂא בְּעֵת הַמַּסָּע. לְפִי שֶׁלְּמַעְלָה כְּשֶׁאָמַר ״וּמִשְׁמֶרֶת בְּנֵי גֵרְשׁוֹן בְּאֹהֶל מוֹעֵד״ (במדבר ג:כה) דִּבֵּר עַל מִשְׁמַרְתָּם בְּעֵת חֲנִיָּתָם, אָמַר כָּאן שֶׁכָּל מַה שֶּׁהָיָה תַּחַת עֲבוֹדָתָם בְּמִשְׁמֶרֶת הַחֲנִיָּה הָיָה גַּם כֵּן בְּמִשְׁמֶרֶת הַמַּשָּׂא בְּעֵת הַמַּסָּע."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "לעבוד ולמשא. The former, לעבוד, while the people were encamped; the latter while the people were journeying. ולמשא, at the time of the journeys. Seeing that earlier when the Torah said:ומשמרת בני גרשון באהל מועד, (3,25) it spoke about their carrying out their function at the time of the people being encamped, the Torah also stated that everything which was under their control while the people were encamped remained under their control during the journeys."
         }
       }
     },
@@ -266,6 +350,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bamidbar 8:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Bamidbar_8%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>אור צדיקים ישמח ונר רשעים ידעך (משלי יג, ט)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> אור צדיקים ישמח ונר רשעים ידעך, “The light of the righteous rejoices; the lamp of the wicked will be extinguished” </b>(Proverbs 13,9)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Numbers 8:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers_8%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>בְּהַעֲלֹתְךָ אֶת הַנֵּרוֹת.</b> כְּשֶׁתַּדְלִיק אֶת שֵׁשׁ הַנֵּרוֹת."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "בהעלותך את הנרות, when you kindle the six lamps,"
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Beha'alotcha, Introduction 1",
@@ -366,6 +492,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> וידבר ה׳..אל משה לאמור, G'd spoke to Moses to say:</b> Why was the word לאמור needed here, seeing the instructions were given only to Moses? Perhaps the Torah wrote לאמור to indicate that Moses had permission to tell the people that he had received the instructions to despatch spies from G'd. [The author is always at pains to prove that Moses had no right to relay anything G'd had told him unless especially told to do so; he bases himself on <i>Yuma</i> 4. Ed.] The Torah may also have wanted to prevent the impression being created that Moses initiated the idea of sending out spies and that he was of the same mind as the people in this respect. By telling the people that he had been commanded to select the spies he had made it plain that he would not have done so unless G'd had commanded him. The word לאמור was especially necessary in view of our sages' interpretation of the word לך meaning לדעתך, (verse 2) \"in accordance with your understanding but not because you have to.\" In other words, G'd gave permission for the spies to go but He certainly did not command the expedition. It may have been hoped that when Moses told the people how he had been told by G'd to send the spies that they would reconsider and understand that their request to send spies revealed a lack of faith in G'd."
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bamidbar 13:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Bamidbar_13%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>סוס מוכן ליום מלחמה ולה' התשועה (משלי כא, לא)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> סוס מוכן ליום מלחמה ולה' התשועה, ”the horse is prepared for the day of battle; but victory comes from G’d”</b> (Proverbs 21,31)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Numbers 13:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers_13%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>שְׁלַח לְךָ אֲנָשִׁים.</b> אַל תַּנִּיחַ שֶׁיִּשְׁלְחוּ הֵם, כְּמוֹ שֶׁאָמְרוּ לַעֲשׂוֹת בְּאָמְרָם ״נִשְׁלְחָה אֲנָשִׁים לְפָנֵינוּ״ (דברים א:כב), שֶׁמָּא יִשְׁלְחוּ הֶדְיוֹטוֹת בִּלְתִּי מַכִּירִים שֶׁבַח הָאָרֶץ, וִיסַפְּרוּ בִּגְנוּתָהּ בְּאֹפֶן שֶׁיַּחְשְׁבוּ יִשְׂרָאֵל עַל ה׳ תוֹעֶה, וְלֹא יָשׁוּבוּ בִּתְשׁוּבָה כְּמוֹ שֶׁשָּׁבוּ אַחַר כָּךְ בְּאָמְרָם ״חָטָאנוּ לַה׳״. וְזֶה כִּי הַמְרַגְּלִים שֶׁשָּׁלַח מֹשֶׁה, אַף עַל פִּי שֶׁהִרְשִׁיעוּ לְהָנִיא לֵב הָעָם מֵחֶסְרוֹן אֱמוּנָתָם בָּאֵל שַׁדַּי, מִכָּל מָקוֹם הִכִּירוּ וְסִפְּרוּ טוּבַת הָאָרֶץ בְּאָמְרָם ״וְגַם זָבַת חָלָב וּדְבַשׁ הִוא״ (במדבר יג:כז), וְכֵן הֵעִיד בְּאָמְרוֹ ״וַיִּקְחוּ בְיָדָם מִפְּרִי הָאָרֶץ״ וַיֹּאמְרוּ ״טוֹבָה הָאָרֶץ״ (דברים א:כה), אֶלָּא שֶׁאָמְרוּ שֶׁהָיָה נִמְנָע לְכָבְשָׁהּ. וְכַאֲשֶׁר הִכִּירוּ יִשְׂרָאֵל חֲטָאתָם עַל שֶׁלֹּא בָּטְחוּ בִּישׁוּעַת הָאֵל יִתְעַלֶּה וְנִצְחוֹנוֹ, אַחַר שֶׁעָשָׂה עִמָּהֶם לְהַפְלִיא, שָׁבוּ בִּתְשׁוּבָה וְאָמְרוּ ״חָטָאנוּ לַה׳, אֲנַחְנוּ נַעֲלֶה וְנִלְחַמְנוּ״ (במדבר יד:מ), וְהִתְפַּלְּלוּ כְּאָמְרוֹ ״וַתָּשֻׁבוּ וַתִּבְכּוּ לִפְנֵי ה׳״ (דברים א:מה). אֶלָּא שֶׁלֹּא קִבֵּל הָאֵל יִתְבָּרַךְ תְּפִלָּתָם, מִפְּנֵי חִלּוּל ה׳ שֶׁעָשׂוּ שֶׁאֵינוֹ מִתְכַּפֵּר אֶלָּא בְּמִיתָה, וּכְמוֹ שֶׁהֵעִיד בָּהֶם בְּאָמְרוֹ ״וּבְיוֹם פָּקְדִי וּפָקַדְתִּי וְכוּ׳״ (שמות לב:לד)."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "שלח לך אנשים, do not allow the selection of these men to be made by the people themselves! We know from Deuteronomy 1,22 that the initiative of sending out spies came from the people and that Moses was put under pressure to do this. G’d was cautioning Moses that by allowing the people to select the spies themselves, that if they chose unsuitable candidates and they came back with a faulty report, the people would blame G’d for what was wrong with the country instead of the inadequate ability of the spies to correctly evaluate what they had seen. Once the blame would be laid at G’d’s doorstep it would be impossible to do teshuvah. In the event, the people did teshuvah when they said “we have sinned against You,” as reported in Deuteronomy 1,41 As far as the spies whom Moses sent out were concerned, while it is true that they were guilty in bringing about the refusal of the people to undertake the campaign to conquer the land, and all this was due to a lack of faith in G’d, they did report truthfully on the excellence of the land and they brought back with them proof of it. (compare verse 27) where they are quoted as having said that not only was the land good, but it was a land flowing with milk and honey; In Deuteronomy 1,25 Moses also agrees that they had reported on the excellence of the land. Their fault lay in their asserting that the country could not be conquered by the Jewish people. Once the people realised that the problem had been their own lack of faith and not any shortcoming they had ascribed to G’d, the way was paved for repentance to become acceptable. They immediately reversed themselves, offering to ascend and to participate in the conquest of the land. (compare verse 41 in our chapter) They prayed and cried to G’d regarding their sin, but G’d did not accept their prayer. Their sin had consisted of a desecration of the Lord’s name in public, something that cannot be atoned for except after the death of the guilty party. G’d had already alluded to this in Exodus 32,34 in connection with the sin of the golden calf when He had said וביום פקדי ופקדתי, “on the day when I mete out justice (literally “remember” i.e. review the deceased deeds, etc.) I will also judge, etc.” In other words, this atonement is reserved for people only posthumously."
         }
       }
     },
@@ -474,6 +642,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bamidbar 16:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Bamidbar_16%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>שוחר טוב יבקש רצון ודורש רעה תבואנו, בוטח בעשרו הוא יפול וכעלה צדיקים יפרחו (משלי יא, כז)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> שוחר טוב יבקש רצון ודורש רעה תבואנו, בוטח בעשרו הוא יפול וכעלה צדיקים יפרחו “He who diligently strives for good will find favor; but he who seeks evil, it will come to him. He who relies on his wealth will fall; but the righteous will sprout forth like foliage.” </b>(Proverbs 11,27-28)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Numbers 16:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers_16%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיִּקַּח קֹרַח.</b> שִׁעוּר הַכָּתוּב וְסִדְרוֹ כְּאִלּוּ אָמַר: וַיִּקַּח קֹרַח וְדָתָן וַאֲבִירָם וְאוֹן בֶּן פֶּלֶת חֲמִשִּׁים וּמָאתַיִם נְשִׂיאֵי עֵדָה, וַיָּקֻמוּ לִפְנֵי מֹשֶׁה וַאֲנָשִׁים מִבְּנֵי יִשְׂרָאֵל. וְאַחַר כָּךְ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "ויקח קרח, The arrangement and meaning of the verse is as if it said: \"And Korach, Datan and Aviram, and On ben Pelet took two hundred and fifty chiefs of the congregation, and they rose up before Moses, along with men from the Children of Israel.\" And after that:"
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Korach, Introduction 1",
@@ -574,6 +784,42 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> זאת חקת התורה, This is the statute of the Torah, etc.</b> Why did the Torah call this single commandment \"Torah?\" The Torah should have written simply: זאת חקה, וגו \"this is a statute, etc.\" Alternatively, the commandment could have commenced with the words: \"this is the law of ritual impurity, etc.\" We have such examples in Exodus 12,43 where the Torah wrote: זאת חקת הפסח וגו. We cannot answer the question we raised by saying that the Torah wanted to tell us that in order to be able to study Torah one first had to purify oneself with the ash of the red heifer. This is not only not so, but we have learned in <i>Berachot</i> 22 that \"words of Torah are not susceptible to ritual impurity at all.\" All the opinions offered in the Talmud, including the ones that are most stringent when it comes to the purification rites needed for people who have experienced seminal discharges, agree that it is permissible for people who are ritually impure due to contact with the dead to study Torah while in that state of ritual impurity."
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bamidbar 19:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Bamidbar_19%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>בני שמור אמרי ומצותי תצפון אתך, שמור מצותי וחיה ותורתי כאישון עיניך (משלי ז, א-ב)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> בני שמור אמרי ומצותי תצפון אתך. מצותי וחיה ותורתי כאישון עיניך “My son, heed my words treasure my commandments within you. Keep my commandments and live; and my teachings as the apple of your eyes” </b>(Proverbs 7,1-2)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Numbers 19:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers_19%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>זֹאת חֻקַּת הַתּוֹרָה אֲשֶׁר צִוָּה ה׳.</b> בְּאָמְרוֹ ״הַזֵּה עֲלֵיהֶם מֵי חַטָּאת״ (במדבר ח:ז). וְהִנֵּה כְּבָר אָמְרוּ זִכְרוֹנָם לִבְרָכָה לָכָךְ כָּתַב בָּהּ חֻקָּה, גְּזֵרָה הִיא מִלְּפָנַי וְאֵין לְךָ רְשׁוּת לְהַרְהֵר אַחֲרֶיהָ, וְשֶׁשְּׁלֹמֹה אָמַר עָלֶיהָ ״אָמַרְתִּי אֶחְכָּמָה וְהִיא רְחוֹקָה מִמֶּנִּי״ (קהלת ז:כג). וּמֵעִקְרֵי הָהֶעְלֵם בָּזֶה הוּא שֶׁהִיא מְטַמְּאָה אֶת הַטְּהוֹרִים וּמְטַהֶרֶת אֶת הַטְּמֵאִים. אָמְנָם בַּהֲבִינֵנוּ אֶל כָּל הַמִּצְוָה אוּלַי דָּבָר יְגֻנָּב וְנִקַּח שֶׁמֶץ מֶנְהוּ. וְזֶה כִּי מָצָאנוּ רִאשׁוֹנָה שֶׁכָּל הָעוֹסְקִים בָּהּ מֵעֵת שְׂרֵפָתָהּ וָאֵילָךְ טְמֵאִים, וְהֵם הַשּׂוֹרֵף וְהַמַּשְׁלִיךְ עֵץ אֶרֶז וְאֵזוֹב וּשְׁנִי תוֹלַעַת בִּשְׂרֵפָתָהּ וְהָאוֹסֵף וְהַנּוֹגֵעַ וְהַנּוֹשֵׂא. אָמְנָם הַמַּזֶּה וְהַמְקַדֵּשׁ הֵם טְהוֹרִים. שֵׁנִית, שֶׁמֵּעִקְרֵי הַפָּרָה הוּא שֶׁתִּהְיֶה אֲדֻמָּה בִּשְׁלֵמוּת. וּכְבָר בֵּאֵר הַנָּבִיא שֶׁהַחֵטְא נִמְשָׁל לְאָדֹם בְּאָמְרוֹ ״אִם יִהְיוּ חֲטָאֵיכֶם כַּשָּׁנִים כַּשֶּׁלֶג יַלְבִּינוּ״ (ישעיהו א:יח). וּלְכֵן אָמְרוּ זִכְרוֹנָם לִבְרָכָה (יומא סז.) שֶׁהָיוּ קוֹשְׁרִים לָשׁוֹן זְהוֹרִית עַל פִּתְחוֹ שֶׁל הֵיכָל, הִלְבִּין הָיוּ שְׂמֵחִים, לֹא הִלְבִּין הָיוּ עֲצֵבִים. שְׁלִישִׁית, רָאוּי לְהִתְבּוֹנֵן שֶׁבִּהְיוֹת כָּל אִמְרַת אֱלוֹהַּ צְרוּפָה הִיא (משלי ל:ה) בְּלִי סָפֵק מְיַשֶּׁרֶת הַמַּעֲשִׂים אֶל הַמִּצּוּעַ, כִּי כָּל אֶחָד מִשְּׁנֵי הַקְּצָווֹת נִמְאָס, כְּאָמְרוֹ ״וְנֶעְקַשׁ דְּרָכַיִם יִפּוֹל בְּאֶחָת״ (משלי כח:יח). רְבִיעִית, רָאוּי לְהִתְבּוֹנֵן שֶׁאֵין דֶּרֶךְ נָאוֹת לְהֵישִׁיר אֶת הַנֶּעְקַשׁ דְּרָכִים וּלְהָשִׁיבוֹ אֶל הַמִּצּוּעַ זוּלָתִי בְּהַטּוֹתוֹ אֶל קְצֵה הִפְכּוֹ, כְּמוֹ שֶׁיִּקְרֶה בְּחָלְיֵי הַגּוּף, כְּאָמְרוֹ ״חַבּוּרוֹת פֶּצַע תַּמְרוּק בְּרָע״ (משלי כ:ל), אַף עַל פִּי שֶׁאוֹתָהּ הַהַטָּיָה אֶל הַקָּצֵה הִיא בְּעַצְמָהּ נִמְאֶסֶת וְתַשְׁחִית עִנְיַן מִי שֶׁתִּהְיֶה דַּרְכּוֹ מְמֻצַּעַת, כְּעִנְיַן הַתְּרוּפָה הַמְשַׁלְשֶׁלֶת שֶׁתּוֹעִיל לַחוֹלֶה וְתַזִּיק לַבָּרִיא. חֲמִישִׁית, רָאוּי לְהִתְבּוֹנֵן שֶׁאֵין עִנְיָן לְאֵפֶר הַפָּרָה בְּטָהֳרַת שׁוּם מִין מִמִּינֵי הַטֻּמְאוֹת זוּלָתִי בְּטָהֳרָה מִטֻּמְאַת מֵת. וּכְבָר נוֹדָע שֶׁעִנְיַן הַתּוֹרָה וְהַמִּצְוֹת חַיִּים הֵם לְמוֹצְאֵיהֶם (משלי ד:כב) וְלָעוֹסְקִים בָּם, כְּאָמְרוֹ ״כִּי הוּא חַיֵּיכֶם״ (דברים לב:מז). וְהַנּוֹטֶה מֵהֶם אֶל הַבְלֵי הַנִּפְסָדוֹת הוֹלֵךְ לָמוּת אוֹ הוּא מֵת גָּמוּר, כְּאָמְרָם (ברכות יח.) ״רְשָׁעִים אֲפִלּוּ בְּחַיֵּיהֶם קְרוּיִים מֵתִים״. שִׁשִּׁית, רָאוּי לְהִתְבּוֹנֵן מַה שֶּׁאָמְרוּ זִכְרוֹנָם לִבְרָכָה שֶׁעֵץ אֶרֶז יוֹרֶה עַל הַגַּאֲוָה וְהָאֵזוֹב יוֹרֶה עַל הֶפְכָּהּ, וּבִהְיוֹת שְׁנִי הַתּוֹלַעַת עִם שְׁנֵיהֶם יוֹרֶה שֶׁשְּׁנֵיהֶם חֵטְא, כְּאָמְרָם (ערכין טז:) ״בְּשַׁמְתָּא דְּאִית בֵּיהּ וּבְשַׁמְתָּא דְּלֵית בֵּיהּ״, בִּפְרָט לְמִי שֶׁיִּצְטָרֵךְ לִנְהֹג נְשִׂיאוּת לְתוֹעֶלֶת הָרַבִּים. וּכְבָר אָמְרוּ זִכְרוֹנָם לִבְרָכָה (יומא כב:) שֶׁנֶּעֱנַשׁ שָׁאוּל עַל שֶׁלֹּא הִקְפִּיד עַל כְּבוֹדוֹ, כְּאָמְרוֹ ״וַיְבַזֻּהוּ וְלֹא הֵבִיאוּ לוֹ מִנְחָה וַיְהִי כְּמַחֲרִישׁ״ (שמואל א י:כז), וְכֵן תָּפַשׂ עָלָיו הַנָּבִיא בְּאָמְרוֹ ״הֲלֹא אִם קָטֹן אַתָּה בְעֵינֶיךָ רֹאשׁ שִׁבְטֵי יִשְׂרָאֵל אָתָּה״ (שמואל א טו:יז). נֹאמַר אִם כֵּן שֶׁעִם הֱיוֹת הַמִּצְוָה חֻקָּה וְאֵין לְהַרְהֵר אַחֲרֶיהָ וְלֹא לִהְיוֹת מְסֻפָּק אִם הִיא הֲגוּנָה וְאִם לָאו, כִּי כָּל אִמְרַת אֱלוֹהַּ צְרוּפָה וְלָהּ טַעַם נִשְׂגָּב בְּלִי סָפֵק נוֹדָע לַמֶּלֶךְ שֶׁצִּוָּה אוֹתָהּ וְאוּלַי גַּם לְמֹשֶׁה רַבֵּינוּ וְהַדּוֹמִים לוֹ. הִנֵּה יֵשׁ בָּהּ אֵיזֶה רֶמֶז לְדֶרֶךְ הַתְּשׁוּבָה הַצְּרִיכָה לְכָל חוֹטֵא, שֶׁהִיא אָמְנָם שְׂטִיָּה אֶל קְצֵה הֶפֶךְ מַעֲשָׂיו הַמְּטַמְּאִים כָּל לֵב טָהוֹר, לְמַעַן יַשִּׂיג דֶּרֶךְ הַמִּצּוּעַ וְיִטְהָר. וְזֶה הַדֶּרֶךְ עִם הֱיוֹתוֹ טוֹב וּמְטַהֵר לַחוֹטֵא הוּא אָמְנָם מְגֻנֶּה וָרָע וּמְטַמֵּא כָּל לֵב טָהוֹר, כְּאָמְרָם (תענית יא.) ״וְכִי בְּאֵיזֶה נֶפֶשׁ חָטָא זֶה, אֶלָּא שֶׁצִּעֵר עַצְמוֹ מִן הַיַּיִן״. אָמְנָם מֵי חַטָּאת הַמּוּרְכָּבִים מֵעֲפַר שְׂרֵפָה וּמִמַּיִם שֶׁהֵם שְׁנֵי קְצָווֹת אֲשֶׁר מֵהֶם יִתְחַדֵּשׁ מִצּוּעַ, יוֹרֶה שֶׁבַּמִּצּוּעַ תִּהְיֶה תִּקּוּנַת הַחוֹטֵא הַנִּקְרֵאת טָהֳרָה, כְּאָמְרוֹ ״מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי ה׳ תִּטְהָרוּ״ (ויקרא טז:ל). וּמִמַּה שֶׁרָאוּי לְהִתְבּוֹנֵן מַה שֶּׁגָּזַר אֹמֶר שֶׁהַנּוֹגֵעַ בַּמֵּת מְטַמֵּא אֶת מִשְׁכַּן ה׳, וְהַבָּא אֶל הָאֹהֶל מְטַמֵּא אֶת מִקְדַּשׁ ה׳, וְזֶה כִּי אָמְנָם כָּל הַקָּרֵב הַקָּרֵב אֶל הַבְלֵי הַנִּפְסָדוֹת אֵין סָפֵק שֶׁהוּא מְטַמֵּא לֵב טָהוֹר שֶׁהוּא מִשְׁכָּנוֹ שֶׁל מִקְדַּשׁ ה׳ שֶׁהוּא הַנִּקְרָא צֶלֶם אֱלֹהִים, וְתִהְיֶה טֻמְאָתוֹ בְּטָעוּת הֶעְדֵּרִי. וְהַבָּא אֶל אֹהֶל הַמֵּת כְּעִנְיַן ״שֹׁכְנֵי בָתֵּי חֹמֶר״ (איוב ד:יט), אֲשֶׁר אֵין לִפְנֵיהֶם בִּלְתִּי אִם גְּוִיָּתָם לְחַיֵּי שָׁעָה רְעוּעָה, ״רַגְלֶיהָ יוֹרְדוֹת מָוֶת״ (משלי ה:ה), הוּא בְּלִי סָפֵק מְטַמֵּא אֶת מִקְדַּשׁ ה׳ הַנִּזְכָּר אֲשֶׁר בּוֹ יִהְיֶה הָעָם וְהָאִישׁ קָדוֹשׁ לֵאלֹהָיו, כְּאָמְרוֹ ״וְלִהְיוֹתְךָ עַם קָדוֹשׁ לַה׳ אֱלֹהֶיךָ״ (דברים כו:יט). וְאָז מְטַמֵּא בְּטָעוּת קִנְיָנִי הֶפְכִּי לַמְּכֻוָּן. וּלְזֶה אֵין רָאוּי שֶׁיִּטְמָא בָּאֹהֶל זוּלָתִי הַמֵּת הַיִּשְׂרְאֵלִי, כִּי אָמְנָם חָמְרוֹ בִּלְבַד הוּא הַנִּבְחָר וּמוּכָן מִכָּל זוּלָתוֹ לַעֲבוֹדַת הָאֵל יִתְבָּרַךְ, הוּא לְבַדּוֹ הַחוֹטֵא בְּנִכְבָּד. אָמְנָם הַחֲכָמִים הַמּוֹרִים חַטָּאִים בְּדֶרֶךְ, שֶׁהֵם כְּמוֹ הַמַּזֶּה וְהַמְקַדֵּשׁ, לֹא תָּחוּל עֲלֵיהֶם בָּזֶה טֻמְאָה כְּלָל. וּבְכֵן יִהְיֶה בִּפְרָטֵי שְׁמִירַת הַמִּצְוָה הַזֹּאת בִּכְתָבָהּ וּכְמוֹ שֶׁבָּא בַּקַּבָּלָה רֶמֶז לְכָל אֵלֶּה שֶׁהֵם מְכֻוָּנוֹת הַתּוֹרָה בְּלִי סָפֵק."
         }
       }
     },
@@ -682,6 +928,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bamidbar 22:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Bamidbar_22%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>ברב עם הדרת מלך ובאפס לאום מחתת רזון (משלי יד, כח)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> ברב עם הדרת מלך ובאפס לאום מחתת רזון, “When there is a multitude of people, this is the king’s honor; when the people are absent a ruler is ruined”</b> (Proverbs 14,28)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Numbers 22:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers_22%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיַּרְא בָּלָק.</b> אָדָם מְפֻרְסָם לִמְלֻמַּד מִלְחָמָה, כְּאָמְרוֹ (שופטים יא:כה) ״הֲטוֹב טוֹב אַתָּה מִבָּלָק בֶּן צִפּוֹר וְכוּ׳״. רָאָה שֶׁבִּקֵּשׁ יִשְׂרָאֵל לַעֲבוֹר בְּאֶרֶץ סִיחוֹן, וּכְשֶׁלֹּא נָתַן לַעֲבוֹר הֶחֱרִימוּהוּ, וְרָאוּ שֶׁנִּצְּחוּ לֹא בְּדֶרֶךְ תַּחְבּוּלַת מִלְחָמָה."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "וירא בלק, a man who was famous as well schooled in all the martial arts. We find proof of this in Judges 11,25:הטוב טוב אתה מבלק בן צפור מלך מואב?, “do you imagine yourself to be superior to Balak son of Tzippor? Balak, in spite of his expertise, “saw” what had happened to Sichon who had refused to let the Israelites pass and had paid for this error with the loss of his life and his kingdom."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Balak, Introduction 1",
@@ -786,6 +1074,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bamidbar 25:11:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Bamidbar_25%3A11%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>מגדל עוז שם ה' בו ירוץ צדיק ונשגב (משלי יח, י)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> מגדל עוז שם ה' בו ירוץ צדיק ונשגב, “The name of the Lord is a tower of strength, the righteous runs towards it and is elevated”</b> (Proverbs 18,10)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Numbers 25:11:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers_25%3A11%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>בְּקַנְאוֹ אֶת קִנְאָתִי בְּתוֹכָם.</b> שֶׁעָשָה נִקְמָתִי לְעֵינֵי כֻלָּם, כְּדֵי שֶׁבִּרְאוֹתָם זֶה וְלֹא יִמְחוּ יְכֻפַּר עַל אֲשֶׁר לֹא מִחוּ בַּפּוֹשְׁעִים, וּבָזֶה הֵשִׁיב אֶת חֲמָתִי מֵעֲלֵיהֶם."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "בקנאו את קנאתו בתוכם, for having taken G’d’s vengeance in the presence of all the people, so that by their watching what he did and not protesting his deed they would qualify for atonement of their sin for not having protested the sinners at the time when they were about to commit their evil deeds. [compare author on verse 4 in this chapter where he made a similar point explaining the unusual command by G’d to Moses. Ed.]"
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Pinchas, Introduction 1",
@@ -886,6 +1216,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> אל ראשי המטות, to the leaders of the tribes, etc.</b> What is so different about this commandment that Moses assembled the chiefs of the tribes to inform them of it and that they in turn were to tell the Israelites? <i>Sifri</i> claims that seeing in Numbers 10,3 in connection with the trumpets the congregation was mentioned before the leaders, and Moses was afraid that this would be misinterpreted to mean that the congregation at large took precedence over the princes, he made sure in 10,4 that the princes were referred to as the heads of the congregation. Moses did something similar here when he addressed the heads of the tribes first. In <i>Nedarim</i> 78 we are told that the reason the heads of the tribes are mentioned here was to hint that vows may be dissolved by a lone judge if he is an expert in the subject. All these comments are strictly allegorical. We need to understand also why the Torah writes המטות לבני ישראל. All Moses had to say was מטות בני ישראל. What is the reason for the extra letter ל? We must assume that the reason for the extra letter is to avoid a misunderstanding. Had the Torah not written לבני ישראל, we might have thought that the legislation was aimed only at the leaders of the people. By writing the extra letter ל, the Torah ensured that we would understand the legislation as applying to the leaders of the people as well as to the nation at large. The absence of the letter ו in front of לבני ישראל is not significant as the Torah has omitted that letter on frequent occasions where we would have expected it such as in Exodus 1,2 ראובן, שמעון, etc."
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bamidbar 30:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Bamidbar_30%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>ירא את ה' בני ומלך עם שונים אל תתערב (משלי כד, כא)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> ירא את ה' בני ומלך, עם שונים אל תתערב, “Fear the Lord my son and the king, do not associate with those who keep changing”</b> (Proverbs 24,21)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Numbers 30:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers_30%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>זֶה הַדָּבָר אֲשֶׁר צִוָּה ה׳.</b> כְּשֶׁאָמַר בְּהַר סִינַי ״וְלֹא תִשָּׁבְעוּ בִשְׁמִי לַשֶּׁקֶר וְחִלַּלְתָּ״ (ויקרא יט:יב), הָיְתָה הַכַּוָּנָה ״אִישׁ הַנֹּדֵר אוֹ נִשְׁבָּע לֹא יַחֵל דְּבָרוֹ״, כִּי בְּחַלְּלוֹ דְּבָרוֹ הוּא מְחַלֵּל אֶת ה׳. אֲבָל הָאִשָּׁה שֶׁאֵינָהּ בִּרְשׁוּת עַצְמָהּ, לֹא תִהְיֶה מְחַלֶּלֶת אִם יָפֵר הַמֵּפֵר."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "'וידבר משה אל ראשי המטות....זה הדבר אשר צוה ה, G’d had commanded the basic legislation at Mount Sinai when He had said (Leviticus 19,12) ולא תשבעו בשמי לשקר וחללת וגו' “do not render a false oath in My name and thereby desecrate it.” The plain meaning of that verse had not been that you must not deliberately swear falsely, but that having sworn you must honour your oath in all its details. A woman who is married and therefore subject to restrictions imposed upon her by the authority of her husband, is not considered as having desecrated G’d’s name when violating her vows or oath on that account, provided her husband had declared her vow void."
         }
       }
     },
@@ -1005,6 +1377,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> אלה מסעי בני ישראל, These are the journeys of the children of Israel, etc.</b> We have been told in <i>Bereshit Rabbah</i> 12,3 that the expression אלה is used to separate what follows from something negative which had preceded it, [such as the Tohu Vavohu prior to the story of creation, and Genesis 2,4. Ed.] whereas the expression ואלה establishes a link with what preceded it. It is difficult to see in which way the journeys the Torah tells us about here are supposed to separate from a negative experience which has been described previously. Perhaps the Torah meant to draw a line of distinction between all journeys which occurred in human history, even those which have not been recorded on the one hand, and those of the Jewish people in their Exodus from Egypt on their way to the Holy Land on the other hand. This would be an acceptable reason for writing אלה if these journeys had all been a record of positive achievements. Alas, they were not, far from it! After all, most of these journeys were caused by the sins of the spies! Even a number of the journeys which occurred before the sin of the spies were due to negative rather than positive considerations such as G'd leading the Israelites on detours skirting the land of the Philistines in order to prevent a premature confrontation with the Philistines and possible tragic results (compare Exodus 13,17). G'd had been afraid that the Israelites might appoint an alternate leader and head back to Egypt rather than face the hostile Philistines. Clearly then \"journeys\" had been related to potentially negative experiences long before the incident with the spies. We also have the following comment in <i>Yalkut Shimoni</i> Yitro item 273: \"Proverbs 3,17 describing Torah as כל נתיבותיה שלום, 'all her paths are peace,' is a reference to the time of the Exodus when G'd wanted to give the Torah to the Jewish people immediately.\" This proved impossible as the people were constantly divided, a section wanting to return to Egypt. The <i>Midrash</i> lists the various places where the Israelites rested on their way to the desert of Sinai as constant sources of strife and discontent. All of this is proof that the journeys of the Jewish people were nothing to be proud of and why would the Torah review them here by introducing them with the word אלה?"
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bamidbar 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Bamidbar_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>ראשית חכמה קנה חכמה ובכל קנינך קנה בינה (משלי ד, ז)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> ראשית חכמה קנה חכמה ובכל קניניך קנה בינה, “The beginning of wisdom is: ‘acquire wisdom!’ With all your acquisitions acquire insight.”</b> (Proverbs 4,7)"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Numbers 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֵלֶּה מַסְעֵי.</b> רָצָה הָאֵל יִתְבָּרַךְ שֶׁיִּכָּתְבוּ מַסְעֵי יִשְׂרָאֵל לְהוֹדִיעַ זְכוּתָם בְּלֶכְתָּם אַחֲרָיו בַּמִּדְבָּר בְּאֶרֶץ לֹא זְרוּעָה, בְּאֹפֶן שֶׁהָיוּ רְאוּיִים לְהִכָּנֵס לָאָרֶץ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "אלה מסעי, G’d wanted all the journeys to be recorded in order to compliment the Jewish people who had followed him blindly through the desert where nothing grew, so that as a reward for their faith they would deserve to enter and inherit the land of Israel."
         }
       }
     },

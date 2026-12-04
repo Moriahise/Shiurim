@@ -5,7 +5,7 @@ Run last: python3 reader/parashah_panel.py --site _site
 Each Parashah's material is written once to _site/parashah/<slug>/ (a complete page
 that also works without JavaScript). Lesson pages of every reading cycle carry only a
 small panel that loads the material of their Parashah from there, so three cycles do
-not triple the size. Reads reader/parashah-aids/data/ only; no network access.
+not triple the size. The build reads the checked-in source caches.
 """
 from __future__ import annotations
 
@@ -21,6 +21,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 AIDS = ROOT / "reader/parashah-aids"
 sys.path.insert(0, str(ROOT))
+from reader import ben_ish_chai_library
+
 try:
     from reader.portraits import MAX_READER_BYTES  # Shiurim's shared size limit
 except ImportError:
@@ -38,6 +40,8 @@ TITLE, BUTTON = CONFIG["title"], CONFIG["button"]
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' ; "
        "font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'")
 HIRSCH_VOLUMES = {"Genesis": 1, "Exodus": 2, "Leviticus": 3, "Numbers": 4, "Deuteronomy": 5}
+HIRSCH_BOOKS = {"Genesis": "Genesis", "Exodus": "Exodus", "Leviticus": "Levitikus",
+                "Numbers": "Numeri", "Deuteronomy": "Deuteronomium"}
 
 
 def bi(en, he, tag="span", cls=""):
@@ -71,17 +75,31 @@ def normalize(text):
     return text[4:] if text.startswith("פרשת") else text
 
 
-def load():
+def load(ben_ish_chai_records=None):
     has_commentaries = "commentaries" in CONFIG["sources"]
     supplementary = {}
     if has_commentaries:
         for path in sorted((AIDS / "commentaries").glob("*.json")):
             supplementary.update(json.loads(path.read_text(encoding="utf-8")))
+    hirsch = {}
+    if "hirsch" in CONFIG["sources"]:
+        for book in HIRSCH_VOLUMES:
+            path = ROOT / "reader" / "editions" / "hirsch" / f"{book.lower()}.json"
+            hirsch[book] = json.loads(path.read_text(encoding="utf-8"))
+    ben_ish_chai = {}
+    if "ben-ish-chai" in CONFIG["sources"]:
+        records = ben_ish_chai_library.load() if ben_ish_chai_records is None else ben_ish_chai_records
+        ben_ish_chai = ben_ish_chai_library.weekly_links(records)
     entries = {}
     for path in sorted((AIDS / "data").glob("*.json")):
         record = json.loads(path.read_text(encoding="utf-8"))
         if has_commentaries:
             record["commentaries"] = supplementary[record["slug"]]
+        if hirsch:
+            book = hirsch[record["book"]]
+            record["hirsch"] = [(v["c"], v["v"], book[f'{v["c"]}:{v["v"]}']) for v in record["chumash"]["verses"]]
+        if ben_ish_chai:
+            record["ben-ish-chai"] = ben_ish_chai[record["slug"]]
         entries[record["slug"]] = record
     return entries
 
@@ -220,27 +238,61 @@ def commentaries_pane(record):
             f'<p class="pa-ref">{reference}</p>{body}<p class="pa-credit">{" · ".join(credits)} · Sefaria</p>'
             '</div></details>'
         )
-    volume = HIRSCH_VOLUMES[record["book"]]
-    hirsch_url = f"https://archive.org/details/derpentateuch{volume:02d}hirsuoft"
-    hirsch_title = bi("Samson Raphael Hirsch · Der Pentateuch", "רש״ר הירש · פירוש לתורה")
-    introduction = ""
-    if record["slug"] == "bereshit":
-        introduction = ('<blockquote lang="de">Den biblischen Text aus sich selber zu erklären; '
-                        'diese Erklärung aus dem Wortausdruck in allen seinen Nuancen zu schöpfen</blockquote>'
-                        '<p class="pa-note" lang="de">Aus dem Vorwort, Frankfurt am Main 1867 · gemeinfrei</p>')
-    cards.append(
-        f'<details class="pa-comment"><summary>{hirsch_title}</summary><div class="pa-comment-body">'
-        f'{introduction}<p class="pa-ref"><a href="{hirsch_url}" rel="noopener">'
-        + bi("Historical German edition at Internet Archive ↗", "המהדורה הגרמנית ההיסטורית ↗")
-        + "</a></p></div></details>"
-    )
     return "".join(cards)
+
+
+def hirsch_pane(record):
+    book = record["book"]
+    volume = HIRSCH_VOLUMES[book]
+    hirsch_url = f"https://archive.org/details/derpentateuch{volume:02d}hirsuoft"
+    parts = ['<div lang="de" dir="ltr"><h3 class="pa-edition-title">Samson Raphael Hirsch</h3>',
+             f'<p class="pa-note">Der Pentateuch · {HIRSCH_BOOKS[book]} · Deutsche Übersetzung</p>']
+    if record["slug"] == "bereshit":
+        parts.append('<details class="pa-comment"><summary>Aus dem Vorwort</summary><div class="pa-comment-body">'
+                     '<blockquote>Den biblischen Text aus sich selber zu erklären; diese Erklärung aus dem '
+                     'Wortausdruck in allen seinen Nuancen zu schöpfen</blockquote>'
+                     '<p class="pa-note">Frankfurt am Main 1867</p></div></details>')
+    chapter = None
+    for c, v, source in record.get("hirsch", []):
+        if c != chapter:
+            chapter = c
+            parts.append(f'<h4 class="pa-chapter">Kapitel {c}</h4>')
+        translation, page, *supplement = source
+        anchor = f'hirsch-{c}-{v}'
+        if supplement:
+            credit = f'<a class="pa-verse-credit" href="{escape(supplement[0], quote=True)}" rel="noopener">Ergänzter Vers · Quelle ↗</a>'
+        else:
+            credit = f'<span class="pa-verse-credit">PDF-Seite {page}</span>'
+        parts.append(f'<div class="pa-verse pa-hirsch-verse" id="{anchor}">'
+                     f'<a class="pa-vn" href="#{anchor}">{c}:{v}</a>'
+                     f'<div><p>{escape(translation)}</p>{credit}</div></div>')
+    parts.append(f'<p class="pa-credit">Textvorlage mit dem Titelblattvermerk Zadoq Ben Aahron. '
+                 f'<a href="{hirsch_url}" rel="noopener">Historischer Band mit Erläuterungen ↗</a></p></div>')
+    return "".join(parts)
+
+
+def ben_ish_chai_pane(record):
+    root = "../../ben-ish-chai/"
+    groups = []
+    for year, label in ben_ish_chai_library.YEARS.items():
+        sections = [row for row in record.get("ben-ish-chai", []) if row["year"] == year]
+        if not sections:
+            continue
+        links = "".join(
+            f'<li><a href="{root}{row["href"]}">{bi(row["en"], row["he"])}</a>'
+            f'<small class="pa-verse-credit">{ben_ish_chai_library.volume_label(row["volume"])}</small></li>'
+            for row in sections
+        )
+        groups.append(f'<h3 class="pa-chapter">{bi(*label)}</h3><ul class="pa-sichos">{links}</ul>')
+    catalogue = f'<p class="pa-more"><a href="{root}">{bi("Browse all four volumes →", "לכל ארבעת הכרכים ←")}</a></p>'
+    return "".join(groups) + catalogue
 
 
 def panes(r):
     makers = {"chumash": lambda: chumash_pane(r), "zohar": lambda: zohar_pane(r),
               "moharan": lambda: moharan_pane(r, (r["en"], r["he"])), "sichos": lambda: sichos_pane(r),
-              "commentaries": lambda: commentaries_pane(r)}
+              "commentaries": lambda: commentaries_pane(r), "hirsch": lambda: hirsch_pane(r),
+              "ben-ish-chai": lambda: ben_ish_chai_pane(r)}
     return {key: makers[key]() for key, _, _ in TABS}
 
 
@@ -314,12 +366,15 @@ def enrich(page, found):
 
 def build(site):
     site = Path(site)
-    entries = load()
+    ben_ish_chai_records = ben_ish_chai_library.load() if "ben-ish-chai" in CONFIG["sources"] else None
+    entries = load(ben_ish_chai_records)
     if not entries:
         print("No cached Parashah aids; nothing to add.")
         return 0
     for name in ("parashah.css", "parashah.js"):
         shutil.copyfile(AIDS / "assets" / name, site / "assets" / name)
+    if ben_ish_chai_records:
+        ben_ish_chai_library.build(site, ben_ish_chai_records)
     for r in entries.values():
         out = site / "parashah" / r["slug"]
         out.mkdir(parents=True, exist_ok=True)

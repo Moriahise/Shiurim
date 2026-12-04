@@ -73,6 +73,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Vayikra 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Vayikra_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>עקב ענוה יראת ה' עושר וכבוד וחיים (משלי כב, ד)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> עקב ענוה יראת ה' עושר וכבוד וחיים, “the result of humility is fear of the Lord, wealth, honour and life.”</b> (Prov.22,4)"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Leviticus 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיִּקְרָא אֶל מֹשֶׁה.</b> תָּמִיד מִתּוֹךְ הֶעָנָן, כָּעִנְיָן בְּהַר סִינַי כְּאָמְרוֹ ״וַיִּקְרָא אֶל מֹשֶׁה בַּיּוֹם הַשְּׁבִיעִי מִתּוֹךְ הֶעָנָן״ (שמות כד:טז), כִּי לֹא יִכָּנֵס שָׁם לְעוֹלָם בְּלִי רְשׁוּת."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "ויקרא אל משה, always out of the cloud; similar to what was described already at Mount Sinai (Exodus 24,16) “He called to Moses on the seventh day out of the cloud.” Moses could never enter the Tabernacle without first having obtained permission to do so."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Vayikra, Introduction 1",
@@ -173,6 +215,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> צו את אהרון, \"Command Aaron, etc.\"</b> <i>Torat Kohanim</i> comments that the expression צו is always one which denotes a sense of urgency covering both the present and future generations. [I believe the meaning of \"future generations\" is that the commandment does not merely involve a one-time contribution such as the materials for the Tabernacle. Ed.]. Rabbi Shimon says that this expression is used especially when performance of the commandment involves personal expense. According to the first opinion quoted, the reason the expression צו is justified here more than elsewhere is because the legislation involving the burnt or total-offering involves also night-time activity, something which is not the case with any of the other offerings. The priests therefore had to be impressed with a special sense of urgency. We find a parallel passage in the Torah (Leviticus 24,2) where the expression צו is used in connection with the oil for the candlestick which was used primarily at night. That commandment also involved personal expense for the people contributing the oil. Aaron was commanded with those words, and the Torah reports in Numbers 8,3 that Aaron carried out the instructions to the letter. The word לדורות used by <i>Torat Kohanim</i> means that the rules laid down here after the word צו are not subject to change in the future. We encounter the following comment in <i>Pessikta</i> on our verse. \"The need for the Torah to legislate with the word צו was based on the Israelites having said: 'in the past while we were wandering through the desert we used to offer daily communal burnt-offerings. Now that we have have stopped wandering, we will also discontinue the practice of these offerings.'\" We see from the above that there was room for error as to the application of the daily תמידים offerings."
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Vayikra 6:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Vayikra_6%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>הוקר רגלך מבית רעך פן ישבעך ושנאך (משלי כה, יז)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> הוקר רגלך מבית רעך פן ישבעך וישנאך, “Visit your neighbor's house sparingly, otherwise he will become fed up with you and hate you”</b> (Proverbs 25,17)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Leviticus 6:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus_6%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>צַו אֶת אַהֲרֹן זֹאת תּוֹרַת הָעוֹלָה.</b> אַחַר שֶׁהִגִּיד מַעֲשֵׂה הַקָּרְבָּנוֹת, אָמַר הַתּוֹרָה הָרְאוּיָה לְכָל אֶחָד וְאֶחָד, אֲשֶׁר בָּה רָמַז חֵלֶק עִיּוּנִי בָּהֶם. וְאֵין סָפֵק כִּי יֵשׁ הֶבְדֵּל רַב בֵּין בְּנֵי אֵל חַי בִּפְעוּלוֹתֵיהֶם וְכַוָּנוֹתֵיהֶם, דּוֹמֶה לְהֶבְדֵּל אֲשֶׁר בֵּין מִינֵי הַקָּרְבָּנוֹת. וְהִזְכִּיר בָּעוֹלָה שֶׁכֻּלָּהּ עַל הַמִּזְבֵּחַ לְרֵיחַ נִיחוֹחַ, אָמְנָם קִצְתָהּ עוֹלָה בְּלַהַב הַמִּזְבֵּחַ, וְאָמַר שֶׁהִיא הָעוֹלָה בֶּאֱמֶת. וְחֵלֶק מִמֶּנָּה אֵצֶל הַמִּזְבֵּחַ וְהוּא הַדֶּשֶׁן, שֶׁיֵּשׁ בָּהּ קְצָת לַחְלוּחִית, בְּאֹפֶן שֶׁהָאֵשׁ בּוֹעֶרֶת בּוֹ עִם אוֹתוֹ הַחֵלֶק הָעוֹלֶה בֶּאֱמֶת, כְּאָמְרוֹ <b>הַדֶּשֶׁן אֲשֶׁר תֹּאכַל הָאֵשׁ אֶת הָעֹלָה</b>. וְקִצָת מִמֶּנָּה וְהוּא הַדֶּשֶׁן הַגָּמוּר, יוֹצִיאוּהוּ אֶל מִחוּץ לַמַּחֲנֶה בִּבְגָדִים פְּחוּתִים, מִכָּל מָקוֹם יִהְיֶה מוֹצָאוֹ אֶל מָקוֹם טָהוֹר."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "צו את אהרן זאת תורת העולה, after the Torah had informed us about most of the sacrifices and how they were to be offered, the Torah now refers to the specific “Torah” pertaining to each of these voluntary burnt offerings. We pointed out already that different people who feel the need to offer this sacrifice are motivated by quite different considerations. The variety of sacrificial offerings provided for by the Torah corresponds roughly to the variety of human personalities and the considerations motivating their actions. The Torah mentions as a salient feature of the burnt-offering, עולה, that the entire animal is offered on the altar for ריח ניחוח, “sweet smelling fragrance,” although only a small part of it is actually going up in flames. It is this small part which is truly the sacrifice called עולה. Further parts of that sacrifice (animal) [which burned to ash from the heat but did not go up in flames. Ed. ] are deposited אצל המזבח, next to the altar after having turned to ash. Those parts are referred to as דשן, containing a certain degree of moisture which gives the fire a chance to smolder within them. This is meant by the words אשר תאכל אותם האש את העולה, some of it, when completely turned to ash is removed outside the camp while the priest carrying same wears garments of a lower rank. Even though these ashes are just that, ash, the place they are being consigned to cannot be just any dump but must be a site described by the Torah as טהור, ritually pure. [A significant ingredient of this “Torah”, (call it symbolism if you will) of the Olah is the מוקד, the burning center of the altar. We do not find the expression in connection with the other sacrifices. Perhaps this is symbolic of the “rising” of the עולה heavenwards. Ed.]"
         }
       }
     },
@@ -281,6 +365,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Vayikra 9:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Vayikra_9%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>חכמות בנתה ביתה חצבה עמודיה שבעה, טבחה טבחה מסכה יינה אף ערכה שלחנה, שלחה נערותיה תקרא על גפי מרומי קרת (משלי ט, א)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b>חכמות בנתה ביתה חצבה עמודיה שבעה. טבחה טבחה מסכה יינה אף ערכה שלחנה. שלחה נערותיה תקרא, על גפי מרמי קרת., “Wisdom has built her house, when she has hewn seven pillars. She has slaughtered the meat, mixed her wine; she has also set her table. She has sent out her maids, she cries out from the highest places in the town.” (Proverbs 9,1-3). </b>"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Leviticus 9:4:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus_9%3A4%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיְהִי בַּיּוֹם הַשְּׁמִינִי. כִּי הַיּוֹם ה׳ נִרְאָה אֲלֵיכֶם.</b> כְּבָר נִרְאָה בְּמַעֲשֵׂה יְדֵיכֶם, כְּאָמְרוֹ ״וּכְבוֹד ה׳ מָלֵא אֶת הַמִּשְׁכָּן״ (שמות מ:לד), וְרָאוּי שֶׁתְּכַבְּדוּהוּ בְּקָרְבָּן זֶה עַל גִּלּוּי שְׁכִינָתוֹ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "כי היום ה' נראה אליכם, it had already become manifest as an appreciation of their handiwork when we read that the Presence (glory) of the Lord filled the Tabernacle (Exodus 40,34). It is therefore no more than appropriate that you express your appreciation of this by this sacrifice."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Shmini, Introduction 1",
@@ -381,6 +507,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> דבר …לאמור. \"Speak…to say.\"</b> Why does the word לאמור have to be repeated here, seeing verse 1 ended with the word לאמור, \"to say?\" Perhaps the reason is that this commandment is addressed primarily to women. The word לאמור after \"the children of Israel,\" is a warning to the women to pay special attention to this legislation. We may also explain this extra word לאמור in accordance with <i>Torat Kohanim</i> on this verse which explains the words בני ישראל as excluding Gentiles. The word לאמור stresses that it is a privilege for Jewish women to be given this legislation. Had they not been on a spiritually higher level than their non-Jewish counterparts they would not have been considered as having suffered impurity through such a natural process as giving birth. [seeing that their spiritual level had been temporarily eclipsed by the need to focus on purely bodily functions, the mothers need to purify their bodies to make it fit again for their spiritual functions. Ed.]"
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Vayikra 12:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Vayikra_12%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>שמחה לאיש במענה פיו ודבר בעתו מה טוב (משלי טו, כג)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> שמחה לאיש במענה פיו ודבר בעתו מה טוב, “A ready response causes man joy; how good is a word spoken at the right time!” (Prov.15,23)</b>"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Leviticus 12:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus_12%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אִשָּׁה כִּי תַזְרִיעַ וְיָלְדָה זָכָר.</b> כְּבָר אָמְרוּ: ״אִשָּׁה מַזְרַעַת תְּחִלָּה יוֹלֶדֶת זָכָר״ (נדה לא.), וְזֶה כִּי אָמְנָם זֶרַע הָאִשָּׁה וְהוּא הַלַּחוּת הַנִּפְלָט מִמֶּנָּה לִפְעָמִים בְּעֵת הַחִבּוּר לֹא יִכָּנֵס בִּיצִירַת הַזָּכָר כְּלָל, אֲבָל דָּמָהּ יִתְפָּעֵל וְיִקְפָּא בְּזֶרַע הָאִישׁ, וְכַאֲשֶׁר יִכָּנֵס מִזַּרְעָהּ הַלַּחוּתִי בְּדָמָהּ הַנִּקְפָּא יִהְיֶה בוֹ לְלַחוּת מוֹתָרִיִּי וְיִהְיֶה הַוָּלָד נְקֵבָה."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "אשה כי תזריע וילדה זכר, the sages in Niddah 31 explain the term תזריע in our verse as “when a woman experiences her orgasm before her male partner the child born from such a union will be a male. The perception underlying this is that the woman’s “seed” is the moisture which she excretes from time to time at the time she engages in physical union with her partner does not enter into the formation of a male embryo. Her “semen” is active in suppressing the effect of the man’s semen. But her blood enters the semen of the male it moistens and provides addition impetus to the man’s semen,"
         }
       }
     },
@@ -504,6 +672,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Vayikra 14:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Vayikra_14%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>מפרי פי איש תשבע בטנו תבואת שפתיו ישבע (משלי יח, כ)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> מפרי פי איש תשבע בטנו תבואת שפתיו ישבע, “A man’s belly is filled with the fruit of his mouth he will be filled by the produce of his lips.” (Proverbs 18,20)</b>"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Leviticus 14:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus_14%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>זֹאת תִּהְיֶה וְהוּבָא אֶל הַכֹּהֵן.</b> אֶל מָקוֹם קָרוֹב חוּץ לַמַּחֲנֶה, שֶׁיּוּכַל הַכֹּהֵן בְּכָבוֹד וּבְלִי רַב טֹרַח לָלֶכֶת לִרְאוֹתוֹ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "והובא אל הכהן, to a site near the boundary of the encampment where the priest can come to inspect the afflicted person easily without having to subject himself to special effort."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Tazria Metzora, Introduction 1",
@@ -604,6 +814,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> וידבר ה׳ אל משה אחרי מות, G'd spoke to Moses after the death, etc.</b> Why doesn't the Torah spell out what G'd told Moses on this occasion? Secondly, why did the Torah have to add that this communication occurred after the death of two of Aaron's sons? What bearing does this have on the content of G'd's message? Thirdly, why did the Torah have to add the words: בקרבתם לפני ה׳ וימותו, \"when they came close to the presence of G'd and died?\" If the Torah wanted to tell us the reason these sons died, we have been told this already in Leviticus 10,1, when the Torah wrote: ויקריבו לפני ה׳ אש זרה? The Torah was far more specific about the death of these sons in that context than it is here. We could not determine what the sin of these sons of Aaron had been by relying merely on what the Torah has written here. What is so terrible about wanting to come close to the presence of G'd? Fourthly, the word וימותו, they died, is quite superfluous seeing the verse commenced with the mention of their deaths? Fifthly, why did the Torah use the additional letter ו in the word וימותו?"
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Vayikra 16:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Vayikra_16%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>כי תשב ללחום את מושל בין תבין את אשר לפניך (משלי כג, א)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b>כי תשב ללחום את מושל בין תבין את אשר לפניך, “When you sit down to dine with a ruler, consider well who is before you.” (Proverbs 23,1).</b>"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Leviticus 16:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus_16%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיְדַבֵּר ה׳ אֶל מֹשֶׁה אַחֲרֵי מוֹת.</b> הִנֵּה תֵּיבַת ״וַיְדַבֵּר״ בִּלְשׁוֹן הַקֹּדֶשׁ לֹא תִפּוֹל בְּרֹב עַל חֶלְקֵי הַדִּבּוּר, אֲבָל תִּפּוֹל עַל מֶשֶׁךְ הַדִּבּוּר בִּכְלָלוֹ, וּלְכֵן אַחַר לְשׁוֹן הַדִּבּוּר יָבֹא בְּרֹב לְשׁוֹן הָאֲמִירָה הַפְּרָטִית. אָמַר אִם כֵּן ״וַיְדַבֵּר ה׳ אֶל מֹשֶׁה אַחֲרֵי מוֹת... וַיֹּאמֶר אֵלָיו דַּבֵּר אֶל אַהֲרֹן אָחִיךָ״ (ויקרא טז:א-ב). וּמִפְּנֵי שֶׁהֶאֱרִיךְ בְּסִפּוּר ״אַחֲרֵי מוֹת״ לֹא כָתַב ״וַיֹּאמֶר אֵלָיו״, אֲבָל חָזַר וְהִזְכִּיר הָאֵל יִתְבָּרַךְ הָאוֹמֵר וּמֹשֶׁה הַשּׁוֹמֵעַ. אָמְנָם לְדִבְרֵי קְצָת מֵרַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (תורת כהנים א:ג) הָיוּ שְׁנֵי דִבּוּרִים, וְיִהְיֶה שִׁעוּר הַכָּתוּב ״וַיְדַבֵּר ה׳ אֶל מֹשֶׁה וַיֹּאמֶר אֵלָיו דַּבֵּר אֶל אַהֲרֹן וְאַל יָבֹא וְלֹא יָמוּת״, וְ״אַחֲרֵי מוֹת שְׁנֵי בְּנֵי אַהֲרֹן״ אָמַר לְמֹשֶׁה ״דַּבֵּר אֶל אַהֲרֹן וְאַל יָבֹא״ – שֶׁלֹּא יִכָּנֵס יוֹתֵר מִמַּה שֶּׁצִּוָּה, ״וְלֹא יָמוּת״ כְּדֶרֶךְ שֶׁמֵּתוּ בָנָיו בִּהְיוֹתָם הוֹרְסִים לַעֲשׂוֹת קְטֹרֶת יוֹתֵר מִמַּה שֶׁצִּוּוּ, וְזֶה לְזָרְזוֹ יוֹתֵר מִן הָרִאשׁוֹן."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "וידבר ה' אל משה אחרי מות, normally, the expression וידבר in the Holy Tongue is not used to describe specific parts of the verbal message but applies to the entire speech, characterising its nature. This is the reason why we find so many times the word לאמור, i.e. אמירה after the introduction וידבר. This is why verse 2 continues with ויאמר אליו דבר אל אהרן אחיך, He said to him: “say to your brother Aaron,” without a change of subject between the two verses. Seeing that the thrust of the message, i.e. its being connected to the immediately preceding death of the two sons of Aaron, Nadav and Avihu, had not changed, there was no need to once again identity the speaker, i.e. G’d, by adding the words ויאמר אליו, “He said to him,” as is customary in similar constructions in the Torah. However, according to a minority of our sages (Torat Kohanim 1,3) there were two separate addresses by G’d and we would then have to understand the verse as follows: one concerned the prohibition for Aaron not to enter the sanctuary any time he felt like it otherwise he would be courting death. The second time was after Aaron’s sons had died; Aaron was to enter only at G’d’s command. The warning this time was more urgent, warning that G’d’s presence in the sanctuary would be visible from the outside by means of the cloud hovering over the Tabernacle. At that point the voice of G’d addressed itself to Moses again, issuing instructions concerning the conduct of prophets and High priests in future generations. We find a reference to such matters in Samuel I 3,3-4 where Samuel is reported as lying down in the sanctuary of the Lord when G’d called to him."
         }
       }
     },
@@ -712,6 +964,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Vayikra 19:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Vayikra_19%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>תאוה נהיה תערב לנפש ותועבת כסילים סור מרע (משלי יג, יט)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> תאוה נהיה תערב לנפש ותועבת כסילים סור מרע, “Desire realized is sweet for the soul; it is an abomination to the wicked to abandon evil.” (Proverbs 13,19).</b>"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Leviticus 19:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus_19%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>דַּבֵּר אֶל כָּל עֲדַת. קְדֹשִׁים תִּהְיוּ.</b> אַחַר שֶׁהִשְׁרָה שְׁכִינָתוֹ בְּיִשְׂרָאֵל לְקַדְּשָׁם לְחַיֵּי עוֹלָם, כְּמוֹ שֶׁהָיְתָה הַכַּוָּנָה בְּאָמְרוֹ ״וְאַתֶּם תִּהְיוּ לִי מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ״ (שמות יט:ו), וּבְאָמְרוֹ ״כִּי אֲנִי ה׳ הַמַּעֲלֶה אֶתְכֶם מֵאֶרֶץ מִצְרַיִם לִהְיוֹת לָכֶם לֵאלֹהִים וִהְיִיתֶם קְדֹשִׁים״ (ויקרא יא:מה), וְהִבְדִּילָם מִטֻּמְאַת הַמַּאֲכָלוֹת וְהַזֶּרַע בְּטֻמְאַת הַנִּדָּה וְהַנְּגָעִים הַנִּמְשָׁכִים מִמֶּנָּה וּמִטֻּמְאַת הַזָּבָה וְטֻמְאַת הַחֲטָאִים כְּאָמְרוֹ ״מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי ה׳ תִּטְהָרוּ״ (ויקרא טז:ל), וּמֵחֶבְרַת הַשֵּׁדִים וְרוּחַ הַטֻּמְאָה, וּמִטֻּמְאַת הָעֲרָיוֹת כְּאָמְרוֹ ״אַל תִּטַּמְּאוּ בְּכָל אֵלֶּה״ (ויקרא יח:כד), אָמַר עַתָּה שֶׁהַכַּוָּנָה בְּכָל אֵלֶּה הָאַזְהָרוֹת הִיא שֶׁיִּהְיוּ קְדֹשִׁים, וְזֶה כְּדֵי שֶׁיִּדְמוּ לְיוֹצְרָם כְּפִי הָאֶפְשָׁר, כְּמוֹ שֶׁהָיְתָה הַכַּוָּנָה בִּבְרִיאַת הָאָדָם כְּאָמְרוֹ ״נַעֲשֶׂה אָדָם בְּצַלְמֵנוּ כִּדְמוּתֵנוּ״ (בראשית א:כו), וְזֶה בֵּאֵר עַתָּה בְּאָמְרוֹ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "דבר אל כל עדת...קדושים תהיו; after the presence of G’d had manifested itself among the Jewish people, sanctifying them for eternal life, as had been the meaning of the verse in Exodus 19,6 “you shall become for Me a nation of priests a holy nation,” and taking into consideration G’d’s statement in Leviticus 11,45 “I have led you out of the land of Egypt in order to be your G’d and your becoming holy,” G’d had in the meantime separated the Jewish people from impurity through the legislation concerning forbidden foods, skin eczemas, ritual impurity contracted through cohabitation with menstruant women, or women afflicted with excretions from their vaginas at times other than when they were experiencing menstruation.<br> G’d had also elaborated on other ritual contaminations contracted through sinful contact. The objective of all these parts of Torah legislation was to establish a nation that could be described as “holy,” not least of it the legislation concerning incest.<br> At this point, i.e. after achieving this “holiness,” i.e. emulating the Creator’s holiness in the maximum manner possible for creatures, the Torah spells out this objective by saying כי קדוש אני, “For I the Lord am holy;” the message is that the original intention in creating man in the image of G’d (Genesis 1,26) had already had as its declared goal for this “image” to become something constant. The Torah now proceeds to list laws which appeared on the first of the Two Tablets, whose objective it is to ensure enduring life for the Jewish people as we explained on Exodus 20,11."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Achrei Mot Kedoshim, Introduction 1",
@@ -812,6 +1106,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> ויאמר ה׳ אל משה, אמור וגו׳ G'd said to Moses: \"say! etc.\"</b> Why does this paragraph begin with the word אמור instead of the word דבר which is the customary introduction when G'd announces legislation? Furthermore, why did the Torah mention the \"adjective,\" i.e. the priests before mentioning the noun that the \"adjective\" belongs to, i.e. the \"sons of Aaron?\" The correct description should have been בני אהרון הכהנים! Our sages both in <i>Torat Kohanim</i> and elsewhere have offered a number of explanations why the Torah chose this order. Perhaps the <i>Tanchuma</i> is worth quoting. \"G'd said to Moses: 'it is not fitting that someone who goes in and out of My Tabernacle should be exposed to looking at dead bodies all the time, etc.'\" Thus far Tanchuma. The address with the word אמור implies a compliment, an advantage; the words אל הכהנים is intended to justify the compliment, i.e. because the priests go in and out in the Tabernacle, i.e. in G'd's Presence where they perform service for the King of Kings. What does this compliment or advantage consist of? The priests are not to defile themselves through contact with the dead, as mentioned in <i>Tanchuma.</i> Seeing the כהנים are privileged to enter the Tabernacle and to be in G'd's presence most of the time, their present superior status is mentioned first before the Torah tells us how they came to be priests, i.e. through being descendants of Aaron. If the Torah had used the customary phraseology this point would not have come across."
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Vayikra 21:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Vayikra_21%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>שפתים ישק משיב דברים נכוחים (משלי כד, כו)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> שפתים ישק משיב דברים נכוחים, “he who gives the right answer is like giving a kiss on the lips.” (Proverbs 24,26)</b>"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Leviticus 21:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus_21%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיֹּאמֶר ה׳ אֶל מֹשֶׁה אֱמֹר אֶל הַכֹּהֲנִים.</b> מַה שֶּׁנֶּאֱמַר לְמַעְלָה לְהָבִין וּלְהוֹרוֹת כָּל מִינֵי הַטֻּמְאוֹת, וּלְהַבְדִּיל בֵּין הַבְּהֵמָה הַטְּהוֹרָה לַטְּמֵאָה וּבֵין הָעוֹף הַטָּמֵא לַטָּהוֹר, כִּי זֶה יָאוֹת יוֹתֵר לַכֹּהֲנִים, כַּאֲמָרוֹ (ויקרא י:י-יא) ״וּלְהַבְדִּיל בֵּין הַקֹּדֶשׁ וּבֵין הַחֹל וּבֵין הַטָּמֵא וּבֵין הַטָּהוֹר וּלְהוֹרֹת״."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "ויאמר ה' אל משה אמור אל הכהנים, what has been written earlier so that they will understand and instruct each other in the various categories of ritual impurities and contaminations, including the difference between ritually pure domestic beasts and birds, for these are the aspects of foremost concern to the priests on a regular basis as we read in 10,10-11 ולהבדיל בין הקדש ובין החול, ובין הטמא ובין הטהור ולהורות, “and to separate the sacred from the profane, and the ritually impure, and between the ritually contaminated, and to teach these values.”"
         }
       }
     },
@@ -920,6 +1256,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Vayikra 25:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Vayikra_25%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>לב צדיק יהגה לענות ופי רשעים יביע רעות (משלי טו, כח)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> צדיק יהגה לענות ופי רשעים יביע רעות, “The heart of the righteous plans his answers carefully; the mouth of the wicked pours forth evil.”</b> (Prov. 15,28)"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Leviticus 25:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus_25%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיְדַבֵּר ה׳ אֶל מֹשֶׁה בְּהַר סִינַי.</b> הִנֵּה לֹא יַזְכִּיר בְּשׁוּם מִצְוָה מְקוֹם הַצִּוּוּי, זוּלָתִי כַּאֲשֶׁר קָרָה חִדּוּשׁ אָז בְּאוֹתוֹ הַמָּקוֹם. אֲבָל בֵּאֵר שֶׁכְּשֶׁאָמַר הָאֵל יִתְעַלֶּה בְּסִינַי (שמות כג:יא) ״וְהַשְּׁבִיעִת תִּשְׁמְטֶנָּה וּנְטַשְׁתָּהּ וְאָכְלוּ אֶבְיֹנֵי עַמֶּךָ וְיִתְרָם וְכוּ׳״, פֵּרַשׁ לְמֹשֶׁה אָז כָּל דִּינֵי הַשְּׁבִיעִית הָאֲמוּרִים בָּזֶה הַמָּקוֹם. וְזֶה לְהָבִין וּלְהוֹרוֹת שֶׁזֶּה בְּעַצְמוֹ הָיָה בְּכָל שְׁאָר הַמִּצְווֹת, שֶׁאַף עַל פִּי שֶׁנֶּאֱמַר בְּקִצָּתָם מִקְרָא מוּעָט, הָיָה הַבֵּאוּר אָז רָחָב בָּאֵר הֵיטֵב, כְּאָמְרָם זִכְרוֹנָם לִבְרָכָה (תורת כהנים א:א) ״מָה עִנְיַן שְׁמִטָּה לְעִנְיַן הַר סִינַי? אֶלָּא מָה שְׁמִטָּה נֶאֶמְרוּ כְּלָלוֹתֶיהָ וּפֵרוּשֶׁיהָ וְדִקְדּוּקֶיהָ מִסִּינַי, אַף כָּל הַמִּצְווֹת נֶאֶמְרוּ מִסִּינַי כְּלָלוֹתֵיהֶם וְדִקְדּוּקֵיהֶם וּפֵרוּשֵׁיהֶם״. וְהִזְכִּיר מֹשֶׁה רַבֵּינוּ זֹאת הַפָּרָשָׁה בָּזֶה הַמָּקוֹם, כִּי חָשַׁב שֶׁיִּכָּנְסוּ תֵּכֶף לָאָרֶץ, כְּמוֹ שֶׁהֵעִיד בְּאָמְרוֹ (במדבר י:כט) ״נֹסְעִים אֲנַחְנוּ אֶל הַמָּקוֹם״. וְהִזְהִיר עַל שְׁמִטַּת קַרְקַע בִּפְרָט, כִּי בְּחֶטְאָם בִּשְׁמִירָתָהּ יִגְלוּ מִמֶּנָּה, כְּמוֹ שֶׁהֵעִיד בְּאָמְרוֹ (ויקרא כו:לד) ״אָז תִּרְצֶה הָאָרֶץ אֶת שַׁבְּתֹתֶיהָ״, וְכֵן הֵעִיד בְּסוֹף דִּבְרֵי הַיָּמִים בְּאָמְרוֹ (דברי הימים ב לו:כא) ״עַד רָצְתָה הָאָרֶץ אֶת שַׁבְּתוֹתֶיהָ״."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "וידבר ה' אל משה בהר סיני, it is noteworthy that nowhere else when the Torah announces new legislation does it also mention where this legislation was originally issued. The only time such locations are mentioned is when a new element of that commandment is added. We have heard about the principle of the sh’mittah legislation in Exodus 23,11 where the general outline was presented, the Torah writing that the produce of the land during the seventh year should be left untouched by the farmer and is intended for the poor of the nation.<br>Now the Torah reverts to present this legislation in greater detail. This is the reason why we are told where these details were first spelled out. What we read here is only a prototype. The principle does not apply only to the sh’mittah legislation, but wherever some legislation had been mentioned in a general manner only, when the details were filled in this took place at Mount Sinai, just as it did in the case of the sh’mittah legislation. (Torat Kohanim 1,1)<br>The reason that Moses mentioned this particular legislation at this point is because at this time he was still under the impression that the Israelites would proceed in short order to the land of Canaan, the sin of the spies which set them back by forty years not having occurred yet. Even as late as Numbers 10,29 Moses still spoke to the people of the impending journey to the Holy Land. Speaking about the soil of the holy Land “resting,” is the subject in Leviticus 26,34 as well as in Chronicles II 36,21. This shows that the main focus of the sh’mittah legislation concerns the “Sabbatical” experienced by the farmland of the nation."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Behar Bechukotai, Introduction 1",
@@ -1020,6 +1398,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> אם בחקותי תלכו, \"If you walk in My statutes, etc.\"</b> In <i>Torat Kohanim</i> they explain this as follows: \"if the Torah had spoken only about בחוקותי, I would have assumed that what was meant were the מצות. Now that the Torah added the words ואת מצותי, the word בחקותי cannot apply to the מצות seeing the Torah already wrote about them. The additional word בחקותי therefore teaches us that that one has to toil in order to get Torah knowledge.\" The reason the Torah refers to toiling over Torah by using the expression חקה is because there is a commandment to study matters again and again even if one had already studied them several times and they have been well absorbed. G'd wants us to study Torah out of a fondness for it and this is why He formulated a statute to that effect. We find that our sages in <i>Kohelet Rabbah</i> 3 state that G'd decreed that we will forget part of what we learned in order that we should sit down and learn it repeatedly."
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Vayikra 26:3:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Vayikra_26%3A3%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>עטרת חכמים עשרם אולת כסילים אולת (משלי יד, כד)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> עטרת חכמים עשרם אולת כסילים אולת, ”The crown of the wise is their riches; the foolishness of fools is folly”</b> (Proverbs 14,10)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Leviticus 26:3:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus_26%3A3%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אִם בְּחֻקֹּתַי תֵּלֵכוּ.</b> חֻקּוֹת הֵם גְּזֵרוֹת מֶלֶךְ שֶׁיִּנְהַג הָאָדָם בָּהֶם בְּהִשְׁתַּדְּלוּת עִסְקֵי חַיָּיו, וְהַהִתְנַהֵג בָּהֶם יִקָּרֵא הֲלִיכָה, כַּאֲמָרוֹ ״וּבְחֻקֹּתֵיהֶם לֹא תֵלֵכוּ״ (ויקרא יח:ג), וְכֵן ״וְאֶת חֻקֹּתַי תִּשְׁמְרוּ לָלֶכֶת בָּהֶם״ (ויקרא יח:ד), וְכֵן ״בְּחֻקֹּת הַחַיִּים הָלָךְ״ (יחזקאל לג:טו)."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "אם בחקותי תלכו, chukkot are like Royal decrees, something person has to be guided by if he expects his endeavours in life to prosper. The Hebrew expression describing the fact that one abides by them is called הליכה, “walking.” We have encountered this expression in connection with these חקים already in Leviticus 18,3, as well as in 18,4. We also find the term in the Books of Prophets, for instance in Ezekiel 33,15 בחקת החיים הלך, “he followed the laws of life.” ואת מצותי תשמורו; the term שמירה in connection with G’d’s commandments, [something intangible, so that the word “guarding” seems at first glance somewhat incongruous, Ed.] is the meticulous observance of them, i.e. performance in accordance with what they represent. It means that they cannot just be performed by rote but must be performed consciously as such. This has been spelled out by Sifri, Parshat Re-ay where the wording is: “שמור =study.” The thrust of our verse then is as follows: “if you will conduct yourselves in accordance with the practical part of My Torah, i.e. the performance of commandments requiring deeds, and you will study these laws in order to understand their purpose and in order to give meaning to your performance of these laws, you will accomplish that you will deserve the description of being a creature which reflects “His image.”"
         }
       }
     },

@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from reader import parashah_aids, parashah_panel
+from reader import ben_ish_chai_library, parashah_aids, parashah_panel
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "reader/parashah-aids/data"
@@ -65,7 +65,7 @@ class ParashahTests(unittest.TestCase):
         for portion in entries.values():
             readings = portion["commentaries"]
             names = {reading["en"] for reading in readings}
-            self.assertTrue({"Ramban", "Abarbanel", "Ibn Ezra", "Or HaChaim"} <= names, portion["slug"])
+            self.assertTrue({"Ramban", "Abarbanel", "Ibn Ezra", "Or HaChaim", "Rabbenu Bachya", "Sforno"} <= names, portion["slug"])
             for reading in readings:
                 self.assertTrue(reading["url"].startswith("https://www.sefaria.org/"))
                 for edition in reading["versions"].values():
@@ -74,6 +74,38 @@ class ParashahTests(unittest.TestCase):
         html = parashah_panel.parashah_page(entries["vayishlach"])
         self.assertIn('lang="he" dir="rtl"', html)
         self.assertIn("Ben Ish Chai · Second Year", html)
+
+    def test_hirsch_has_the_same_verses_as_the_chumash(self):
+        editions = parashah_panel.load()
+        supplements = set()
+        references = set()
+        for parashah in editions.values():
+            translations = parashah["hirsch"]
+            original = parashah["chumash"]["verses"]
+            self.assertEqual([(c, v) for c, v, _ in translations], [(v["c"], v["v"]) for v in original])
+            for c, v, source in translations:
+                self.assertTrue(source[0])
+                references.add((parashah["book"], c, v))
+                if len(source) == 3:
+                    self.assertEqual(parashah["book"], "Genesis")
+                    self.assertTrue(source[2].startswith("https://talmud.de/"))
+                    supplements.add((c, v))
+        self.assertEqual(len(references), 5846)
+        self.assertEqual(len(supplements), 36)
+        self.assertIn("Von Anfang hat Gott den Himmel und die Erde erschaffen.", parashah_panel.hirsch_pane(editions["bereshit"]))
+
+    def test_ben_ish_chai_preserves_bands_and_segment_ids(self):
+        records = ben_ish_chai_library.load()
+        self.assertEqual(len(records), 154)
+        self.assertEqual(sum(len(section["segments"]) for section in records), 2967)
+        locations = {(section["volume"], segment[0]) for section in records for segment in section["segments"]}
+        self.assertEqual(len(locations), 2967)
+        self.assertTrue({("01", "BIH-0000519"), ("02", "BIH-0000519")} <= locations)
+        weekly = ben_ish_chai_library.weekly_links(records)
+        self.assertEqual(len(weekly), 54)
+        self.assertIn("02/bih-0001030/", {record["href"] for record in weekly["vayechi"]})
+        self.assertIn("04/bih-0002589/", {record["href"] for record in weekly["shlach"]})
+        self.assertIn('<b>bold</b> &lt;script&gt;', ben_ish_chai_library.text_markup("<b>bold</b> <script>"))
 
     def test_lesson_gains_a_small_panel_and_the_parashah_page_holds_the_text(self):
         source = next(iter(sorted((ROOT / "site/shiur").glob("*/index.html"))))
@@ -94,7 +126,8 @@ class ParashahTests(unittest.TestCase):
             self.assertIn(f'id="{key}" data-pane="{key}"', standalone)
         expected = {"chumash": 'lang="he" dir="rtl"><b>בראשית.</b>', "moharan": "Happy are those",
                     "zohar": "https://dailyzohar.com/parasha/x/", "sichos": "https://www.chabad.org/x",
-                    "commentaries": "https://archive.org/details/derpentateuch01hirsuoft"}
+                    "commentaries": 'id="commentaries"', "hirsch": "https://archive.org/details/derpentateuch01hirsuoft",
+                    "ben-ish-chai": "../../ben-ish-chai/"}
         for key, _, _ in parashah_panel.TABS:
             self.assertIn(expected[key], standalone)
 

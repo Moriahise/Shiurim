@@ -73,6 +73,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>מוכיח אדם אחרי חן ימצא ממחליק לשון (משלי כח, כג)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> מוכיח אדם אחרי חן ימצא ממחליק לשון, “He who rebukes a man (after me) will ultimately find favor; [more so] than he who flatters with his tongue.” </b>(Proverbs 28,23)"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 1:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_1%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אֵלֶּה הַדְּבָרִים אֲשֶׁר דִּבֶּר מֹשֶׁה אֶל כָּל יִשְׂרָאֵל וְגוֹ׳.</b> אָמַר שֶׁבְּכָל אֶחָד מֵהַמְּקוֹמוֹת שֶׁהִזְכִּיר פֹּה, וְהֵם מְקוֹמוֹת אֲשֶׁר עִוְּתוּ שָׁם אָרְחוֹת דַּרְכָּם בִּגְזֵרַת הָאֵל יִתְעַלֶּה לַהֲנִיעָם בַּמִּדְבָּר בַּעֲוֹן הַמְרַגְּלִים, אָמַר מֹשֶׁה לְכָל יִשְׂרָאֵל אֵלֶּה הַדְּבָרִים שֶׁיַּזְכִּיר. וְהֵם."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "'אלה הדברים אשר דבר משה אל כל ישראל וגו, he means that in all the locations mentioned by him here he had communicated what follows to the people, some in each location. In all of these locations the people had angered G’d. Each time he reminded them that if it had not been for their sins they would have long since reached their destination. The locations in question were the following: 'אחד עשר יום מחורב וגו, all the 38 years that they were wandering in the desert they did not travel in a straight line, nor did they travel on well marked routes used by desert travelers. Each time they arrived at a spot where they made camp Moses reminded them that the reason that they had still not reached their final destination was due to their having committed so many sins. The proof was that אחד עשר יום יש מחורב עד קדש ברנע...דרך הר שעיר, the shortest route to Kadesh Barnea, the southern boundary of the Land of Israel is only 11 days’ march away from Mount Chorev when traveling via Mount Seir. In fact, G’d made them reach Kadesh Barnea after they set out from Chorev in only three days by leading them through the great and terrible desert. If they were still not in the Holy Land this was only due to their sins. The delay had been designed to make them have remorse and to return to G’d without mental reservations."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Devarim, Introduction 1",
@@ -158,6 +200,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> ואתחנן אל ה׳ בעת ההיא לאמור, \"I pleaded with G'd at that time, saying, etc.\"</b> Why did Moses have to say \"at that time?\" <i>Sifri</i> writes that when Moses saw how Sichon and Og had fallen, he believed that the fact that he had lived to see this was proof that G'd had relented in His decree against him and that this was an opportune time to plead to be allowed to enter the West Bank. If we accept this interpretation the words בעת ההיא refer to the time of the wars with Sichon and Og. Moses excused himself saying that had it not been for what he had been allowed to witness at that time he would not have pleaded for G'd to rescind His decision seeing he was aware that the decree was final."
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 3:23:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_3%3A23%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>מלוה ה' חונן דל וגמולו ישלם לו (משלי יט, יז)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> מלוה ה' חונן דל וגמולו ישלם לו, “G’d is a lender to him who is gracious to the poor; He will recompense him.”</b> (Proverbs 19,17)"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 3:24:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_3%3A24%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וָאֶתְחַנַּן אֶל ה׳ וְאֶת יָדְךָ הַחֲזָקָה.</b> לְשַׁנּוֹת טֶבַע הַנִּבְרָאִים הַבִּלְתִּי נִפְסָדִים, שֶׁלֹּא יוּכַל זֶה זוּלָתְךָ. וְכָל אֵלֶּה עָשִׂיתָ כְּדֵי לְהָבִיא אֶת יִשְׂרָאֵל לָאָרֶץ, וְלָכֵן רָאוּי לְהִשְׁתַּדֵּל בְּקִיּוּם שִׁבְתָּם בָּהּ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "ואת ידך החזקה, demonstrated by overriding well known laws of nature. No one but the Creator of the universe is able to do this. Moses credits G’d with having done all this only in order to be able to bring the Jewish people to the Holy Land. In view of the length to which G’d had gone to do this it behooves the people to do everything in order to justify their remaining in that land."
         }
       }
     },
@@ -281,6 +365,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 7:12:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_7%3A12%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>בני לדברי הקשיבה לאמרי הט אזנך אל יליזו מעיניך שמרם בתוך לבבך כי חיים הם למוצאיהם ולכל בשרו מרפא (משלי ד, כ)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b>בני לדברי הקשיבה לאמרי הט אזנך אל יליזו מעיניך שמרם בתוך לבבך כי חיים הם למוצאיהם ולכל בשרו מרפא, “My son, give attention to my words; incline your ears to my words. Do not lose sight of them; keep them in your heart. For they are life to those that find them; and healing for all flesh.”</b> (Proverbs 4,20- 22)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 7:12:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_7%3A12%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְהָיָה עֵקֶב תִּשְׁמְעוּן.</b> הִנֵּה הַמֶּלֶךְ צִוָּה אֶת כָּל אֵלֶּה כְּדֵי שֶׁתִּזְכּוּ שֶׁיִּשְׁמֹר לָכֶם הַבְּרִית וְהַחֶסֶד, וְזֶה שֶׁאַתֶּם תִּשְׁמְרוּ הַיּוֹם לַעֲשׂוֹתָם מֵאַהֲבָה, שֶׁלֹּא עַל מְנָת לְקַבֵּל פְּרָס, וְהוּא בִּשְׁבִיל זֶה יִשְׁמֹר לָכֶם הַבְּרִית וְהַחֶסֶד."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "והיה עקב תשמעון, Moses explains that the reason why the King, i.e. G’d, commands them to observe all these commandments is in order to be able to fulfill the promises made to their forefathers regarding them. The people were meant to observe these commandments out of a feeling of love for G’d, not because they did so in order to earn a reward. [If I understand the author correctly, the wordsואת החסד in the phrase את הברית והחסד, are to establish reciprocity of G’d’s loving care for the patriarchs, the parties to the covenant, and their descendants’ feeling of love on their part towards the Creator. Ed.]"
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Eikev, Introduction 1",
@@ -381,6 +507,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> ראה אנכי נתן היום, \"Behold, I have given this day, etc.\"</b> Why did Moses employ the term \"seeing,\" in connection with words, i.e. the words of a blessing? Furthermore, why did he describe himself as אנכי? Moreover, why does Moses address the people in the singular i.e. ראה instead of ראו, although during the whole passage he addresses them in the plural [with the exception of verse 29, Ed.]?"
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 11:26:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_11%3A26%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>מחרף עצל לא יחרוש ושאל בקציר ואין (משלי כ, ד)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> מחרף עצל לא יחרוש, ושאל בקציר ואין, “in winter the lazy man does not plough; at harvest time he seeks but finds nothing”</b> (Proverbs 20,4)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 11:26:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_11%3A26%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>רְאֵה.</b> הַבִּיטָה וּרְאֵה שֶׁלֹּא יִהְיֶה עִנְיָנְךָ עַל אֹפֶן בֵּינוֹנִי כְּמוֹ שֶׁהוּא הַמִּנְהָג בִּשְׁאָר הָאֻמּוֹת, כִּי אָמְנָם <b>אָנֹכִי נֹתֵן לִפְנֵיכֶם הַיּוֹם בְּרָכָה וּקְלָלָה</b>, וְהֵם שְׁנֵי הַקְּצָווֹת. כִּי הַבְּרָכָה הִיא הַצְלָחָה יוֹתֵר מִן הַמַּסְפִּיק עַל צַד הַיּוֹתֵר טוֹב, וְהַקְּלָלָה הִיא מְאֵרָה מַחְסֶרֶת שֶׁלֹּא יוּשַּׂג הַמַּסְפִּיק, וּשְׁנֵיהֶם לִפְנֵיכֶם לְהַשִּׂיג כְּפִי מַה שֶׁתִּבְחֲרוּ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "ראה, pay good attention so that you will not be like the nations of the world who are always trying to find middle ground. Remember that אנכי נותן לפניכם היום ברכה וקללה, I present you this day with the choice of two extremes, opposites. The ברכה is an extreme in that it provides you with more than you need, whereas the קללה is another extreme making sure that you have less than your basic needs. You have the choice of both before you; all you have to do is make a choice."
         }
       }
     },
@@ -489,6 +657,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 16:18:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_16%3A18%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>דרכיה דרכי נועם וכל נתיבותיה שלום (משלי ג, יז)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> דרכיה דרכי נועם וכל נתיבותיה שלום, “Her ways are ways of pleasantness, and all her paths are peace.</b> (Proverbs 3,17)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 16:18:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_16%3A18%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>שׁוֹפְטִים וְשׁוֹטְרִים.</b> אַחַר הַמִּצְווֹת לְהֶהָמוֹן צִוָּה עִנְיְנֵי מַנְהִיגָיו, וְהֵם הַמְּלָכִים וְהַשּׁוֹפְטִים וְהַכֹּהֲנִים וְהַנְּבִיאִים, אֲשֶׁר בְּתִקּוּנָם יְתֻקַּן עִנְיַן הֶהָמוֹן וּבְקִלְקוּלָם יְקֻלְקָל, כְּמוֹ שֶׁהֵעִיר הַנָּבִיא בְּאָמְרוֹ ״שָׂרֶיהָ בְקִרְבָּהּ אֲרָיוֹת שׁוֹאֲגִים, שֹׁפְטֶיהָ זְאֵבֵי עֶרֶב לֹא גָרְמוּ לַבֹּקֶר, נְבִיאֶיהָ פֹּחֲזִים אַנְשֵׁי בֹגְדוֹת, כֹּהֲנֶיהָ חִלְּלוּ קֹדֶשׁ חָמְסוּ תוֹרָה״ (צפניה ג:ג-ד)."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "שופטים ושוטרים, after Moses had addressed a number of commandments to the people at large, he now turned to instruct the leaders of the people in commandments of special concern for them. By paying especial attention to observing these laws, the leaders, especially the judges, kings and prophets, would be able to maintain the spiritual level of the people at large, and thus ensure the people’s continued tenure of the Land of Israel. In the words of the prophet: “when the lion roars who does not tremble?” (Amos 3,8) Tzefaniah phrased it somewhat differently, providing degrees of reactions to people in varying degrees of authority. (Tzefaniah 3,3 describes the princes, leading authorities as being feared like roaring lions, whereas the judges who have no executive powers are feared in the manner one is afraid of wolves.)"
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Shoftim, Introduction 1",
@@ -589,6 +799,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> כי תצא למלחמה על איביך, When you go to war against your enemies, etc.</b> Why did the Torah need to write this whole introduction when it would have sufficed to write: \"when you see an attractive woman amongst the prisoners, etc.\" The whole of verse one seems extraneous to the subject matter under discussion! Furthermore, seeing the Torah did decide to write: \"when you go out to war against your enemies, etc.,\" why did we need the words \"against your enemies?\" Against whom does one go to war if not against one's enemies? Perhaps the reason is to be found in halachic relaxations which apply to troops in wartime. A woman such as the attractive woman prisoner mentioned here would be totally out of bounds if not for the fact that she was captured in war; the same applies to other relaxations of the halachah such as the prohibition of eating the hind parts of a pig, etc, (compare <i>Chulin</i> 17). This gave rise to the Torah using a different style in this instance. Seeing that the Jewish soldier was aware of the halachic relaxations which are applicable even to Torah law under conditions of war, the Torah was concerned lest some of the soldiers would actually look forward to the battle in order to avail themselves of these relaxations of Torah law. The Torah was keenly aware of this and reminded the soldier that when he goes to war his only purpose should be to avenge himself on the enemies of the Jewish people, not in order to have an excuse to indulge in things which are normally forbidden. The words כי תצא, \"when you go out,\" are a reminder that although you depart from the normal rules of halachic restrictions when your life is at stake, למלחמה, your mind must concentrate only on the war, on the battle, not on what you consider the fringe benefits. The reason the Torah adds the words על איביך, \"against your enemies,\" is to remind you that your enemies are G'd's enemies as we have been told by David in Psalms 139,21: \"O Lord, You know I hate those who hate You, and I loathe Your adversaries.\" Your entire reason for going to war must be for this sole purpose. If that will be the case, then the Torah's assurance: \"and the Lord your G'd will deliver them into your hand\" will be fulfilled. From our verse (verse 1) you may deduce therefore that unless your motivation is the one the Torah expects of you, your success will not be assured."
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 21:10:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_21%3A10%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>תנה בני לבך לי ועיניך דרכי תצורנה (משלי כג, כו)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> תנה בני לבך לי ועיניך דרכי תצורנה, “Give your heart to me my son, and let your eyes observe my ways.” </b>(Proverbs 23,26)"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 21:10:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_21%3A10%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>כִּי תֵצֵא.</b> אֶל חוּצָה לָאָרֶץ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "כי תצא, beyond the boundaries of your land."
         }
       }
     },
@@ -697,6 +949,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 26:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_26%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>כבד את ה' מהונך ומראשית כל תבואתך, וימלאו אסמיך שבע ותירוש יקביך יפרוצו (משלי ג, ט)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> כבד את ה' מהונך ומראשית כל תבואתך, וימלאו אסמיך שבע ותירוש יקביך יפרוצו, “Honor the Lord with your wealth, with the first fruits of all your harvests; so that your barns will be filled with plenty, and your vats will overflow with new wine.”</b> (Proverbs 3, 9-10)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 26:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_26%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>מֵרֵאשִׁית כָּל פְּרִי הָאֲדָמָה אֲשֶׁר תָּבִיא מֵאַרְצְךָ.</b> הַמְשֻׁבָּחִים שֶׁבְּכָל פֵּרוֹתֶיהָ, כְּמוֹ ״וְרֵאשִׁית שְׁמָנִים יִמְשָׁחוּ״ (עמוס ו:ו), ״נְקֻבֵי רֵאשִׁית הַגּוֹיִם״ (עמוס ו:א). וְהַמְשֻׁבָּחִים הֵם שִׁבְעָה מִינִין שֶׁנִּשְׁתַּבְּחָה בָּהֶם אֶרֶץ יִשְׂרָאֵל, כְּמוֹ שֶׁבָּא בַּקַּבָּלָה. וְזֶה בֵּאוּר מַה שֶּׁצִּוָּה לְמַעְלָה בְּאָמְרוֹ ״רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ תָּבִיא״ (שמות כג:יט). וּבֵאֵר שֶׁבְּאָמְרוֹ ״רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ״ הָיְתָה הַכַּוָּנָה שֶׁתָּבִיא הַבִּכּוּרִים מִמִּבְחַר פֵּרוֹת אַדְמָתְךָ, וְהֵם שִׁבְעַת הַמִּינִים שֶׁנִּשְׁתַּבְּחָה בָּהֶם (דברים ח:ח-ט)."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "מראשית כל פרי האדמה אשר תביא מארצך, the choicest of each category. [the word ראשית is not understood as “first.” Ed] We find the term ראשית used in this sense in Amos 6,6 וראשית שמנים ימשחו, “they anoint themselves with the choicest oils.” In verse 1 of the same chapter we read נקובי ראשית הגויים, “the ones known as the choicest of the nations. ” These “choicest” fruit are the seven types of produce for which the Land of Israel is famous, and this is why we have been commanded already in Exodus 23,19 to offer samples of these in the Temple. The gift known as ביכורים is not literally the fist ripe produce of each of these seven species, but the ones that grow on the best soil the farmer has so that it is truly also his choicest. The seven categorise of produce have been enumerated in Deut. 8,8-9."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Ki Tavo, Introduction 1",
@@ -797,6 +1091,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> אתם נצבים היום, \"You are standing today, etc.\"</b> We have to analyse what these words are meant to tell us. Besides, why did Moses have to single out ראשיכם, טפכם, \"your heads and your children,\" and did not simply say כלכם, \"all of you?\" Moreover, what was the reason for this covenant? Just a few lines ago (28,69) Moses had written: \"these are the words of the covenant, etc.\" If Moses was anxious to include what is written in this portion in the covenant, he should have written this chapter sooner and everything would have been included in what are described as \"the words of the covenant in 28,69.\""
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 29:9:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_29%3A9%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>טובה תוכחת מגולה מאהבה מסותרת (משלי כז, ה)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> טובה תוכחת מגולה מאהבה מסוטרת, “Better an open rebuke than love which is concealed.”</b> (Prov.27,5)"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 29:9:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_29%3A9%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>אַתֶּם נִצָּבִים לִפְנֵי ה׳ אֱלֹהֵיכֶם.</b> וּמִי שֶׁיַּטְעֶה אוֹתִי לֹא יוּכַל לְהַטְעוֹת אוֹתוֹ, וְעַל דַּעְתּוֹ תְּקַבְּלוּ עֲלֵיכֶם."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "אתם נצבים...לפני ה' אלוקיכם , so that anyone who is capable of misleading me cannot mislead Him. You will accept this covenant in His presence, on His authority, not merely on mine."
         }
       }
     },
@@ -905,6 +1241,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 31:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_31%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>לכו לחמו בלחמי ושתו ביין מסכתי (משלי ט, ה)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b>לכו לחמו בלחמי ושתו ביין מסכתי, “Come and eat my bread, drink the wine which I have mixed.” (Proverbs 9,5.)</b>"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 31:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_31%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וַיֵּלֶךְ מֹשֶׁה.</b> הִתְעוֹרֵר לָזֶה, כְּמוֹ ״וַיֵּלֶךְ אִישׁ מִבֵּית לֵוִי״ (שמות ב:א), ״וַיֵּלֶךְ וַיַּעֲבֹד״ (דברים יז:ג) וְדוֹמֵיהֶם. וְזֶה, שֶׁאַחַר שֶׁהִשְׁלִים עִנְיְנֵי כְּרִיתַת הַבְּרִית, הִתְעוֹרֵר לְנַחֵם אֶת יִשְׂרָאֵל עַל מִיתָתוֹ, כְּדֵי שֶׁלֹּא יְעָרְבְּבוּ שִׂמְחַת הַבְּרִית הָרְאוּיָה לָהֶם לְהוֹרוֹת עַל הֱיוֹתָם מְקַבְּלִים הַבְּרִית בְּשִׂמְחָה, עַל דֶּרֶךְ ״יִשְׂמַח יִשְׂרָאֵל בְּעֹשָׂיו״ (תהלים קמט:ב), כְּאָמְרוֹ ״וְזָבַחְתָּ שְׁלָמִים וְאָכַלְתָּ שָּׁם וְשָׂמַחְתָּ לִפְנֵי ה׳ אֱלֹהֶיךָ״ (דברים כז:ז)."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "וילך משה, he was self-propelled, just as was Amram, Moses’ father who married his aunt Yocheved, daughter of Levi, and almost certainly many years his senior. (Exodus 2,1) Another of many uses of the word וילך meaning that the person described acted of their own initiative is found in Deut. 17,3 where the Jewish idolater described had not been seduced by anyone. After having concluded the matter of the covenant between G’d and this second generation of Israelites many of whom had not been born at the time of the Exodus, Moses now proceeds to comfort the people over his impending death. He does so in order that the joy over G’d having concluded this covenant with them should not be turned into sorrow over the prospect of his impending passing from the scene. Rejoicing over having been found fit to become a party to such a covenant is something natural, the psalmist in Psalms 149,2 speaking of Israel rejoicing with or over its Maker. Being in G’d’s presence, such as here, is always a joyful experience, as is offering sacrifices to Him, as we know from Deut. 27,7.when the occasion was to mark the erecting of the stones after the successful crossing of the river Jordan."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Vayeilech, Introduction 1",
@@ -994,6 +1372,48 @@
       }
     },
     {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 32:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_32%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>פי צדיק ינוב חכמה ולשון תהפוכות תכרת (משלי י, לא)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b>פי צדיק ינוב חכמה ולשון תהפוכות תכרת, “The mouth of the righteous produces wisdom; but the tongue of the perverted shall be cut off.”</b> (Proverbs 10,31)"
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 32:2:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_32%3A2%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>יַעֲרֹף כַּמָּטָר לִקְחִי.</b> הִנֵּה תּוֹרָתִי הִיא תַּעֲרוֹף וְתָבֹא בְּשֶׁטֶף כַּמָּטָר לַמְּבִינִים הַמּוּכָנִים לְקַבֵּל מִבּוּעַ מְקוֹר חָכְמָה."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "יערוף כמטר לקחי, here my teachings will pour down and flow without interruption like rain for those who understand and are prepared to receive it from the fountain, the source of wisdom."
+        }
+      }
+    },
+    {
       "en": "Ben Ish Chai · First Year",
       "he": "בן איש חי · שנה ראשונה",
       "ref": "Ben Ish Hai, Halachot 1st Year, Ha'Azinu, Introduction 1",
@@ -1079,6 +1499,48 @@
           "source": "http://www.urimpublications.com/or-hachayim-commentary-on-the-torah-5-vols.html",
           "license": "CC-BY",
           "text": "<b> וזאת הברכה, and this is the blessing, etc.</b> We need to explain the conjunctive letter ו at the beginning of this verse. Moreover, we need to examine the need for the entire verse. If the Torah meant to inform us as to who was the person who bestowed this blessing and who it was bestowed upon, surely we would have known this without the benefit of this verse. All the Torah had to do was to commence with the word ויאמר in verse two and I would have known all this. If, on the other hand, the Torah wanted to inform us that Moses bestowed these blessings immediately prior to his death, this too had become clear from what the Torah had written in the previous paragraph. Besides, why was it important to record precisely when Moses bestowed these blessings?"
+        }
+      }
+    },
+    {
+      "en": "Rabbenu Bachya",
+      "he": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Devarim 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Rabbeinu_Bahya%2C_Devarim_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
+          "source": "https://www.nli.org.il/he/books/NNL_ALEPH001202474",
+          "license": "Public Domain",
+          "text": "<b>תנו לה מפרי ידיה ויהללוה בשערים מעשיה (משלי לא, לא)</b>"
+        },
+        "en": {
+          "title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=ba&Category_Code=bde",
+          "license": "CC-BY",
+          "text": "<b> תנו לה מפרי ידיה ויהללוה בשערים מעשיה, “Acknowledge her for the fruit of her hands, and let her accomplishments praise her in her gates” </b>(Proverbs 31,31)."
+        }
+      }
+    },
+    {
+      "en": "Sforno",
+      "he": "ספורנו",
+      "ref": "Sforno on Deuteronomy 33:1:1",
+      "kind": "commentary",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy_33%3A1%3A1",
+      "versions": {
+        "he": {
+          "title": "Sefaria Vocalized Edition",
+          "source": "https://www.sefaria.org/",
+          "license": "CC0",
+          "text": "<b>וְזֹאת הַבְּרָכָה אֲשֶׁר בֵּרַךְ מֹשֶׁה.</b> כְּשֶׁהֶרְאָהוּ הָאֵל יִתְבָּרַךְ אֶת כָּל הָאָרֶץ לִפְנֵי מוֹתוֹ, כְּדֵי שֶׁיְּבָרֵךְ אֶת הָאָרֶץ וְאֶת יִשְׂרָאֵל בָּהּ, כְּמוֹ שֶׁהָיְתָה כַּוָּנָתוֹ בְּאָמְרוֹ ״אֶעְבְּרָה נָּא וְאֶרְאֶה״ (דברים ג:כה). וְכֵן כַּוָּנַת הָאֵל יִתְבָּרַךְ כַּאֲשֶׁר אָמַר לוֹ ״וּרְאֵה אֶת הָאָרֶץ״ (במדבר כז:יב). זֹאת הִיא הַבְּרָכָה שֶׁבֵּרַךְ."
+        },
+        "en": {
+          "title": "Eliyahu Munk, HaChut Hameshulash",
+          "source": "http://www.urimpublications.com/Merchant2/merchant.mv?Screen=PROD&Store_Code=UP&Product_Code=chut",
+          "license": "CC-BY",
+          "text": "וזאת הברכה אשר ברך משה, after G’d had shown him the whole Land of Israel before he died, in order that he should be able to pronounce a blessing both over the land and over the people who were going to live in it. Both Moses‘ plea to see the land by crossing the river Jordan (Deut. 3,25) אעברה נא ואראה, and G’d’s purpose in granting him this part of his prayer (Numbers 27,12) were intended for this purpose, i.e. for him to bless the people after viewing the Land of Israel would inspire him to do so. Here we have the text of this blessing."
         }
       }
     },
