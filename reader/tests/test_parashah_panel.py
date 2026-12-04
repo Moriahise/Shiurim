@@ -94,6 +94,35 @@ class ParashahTests(unittest.TestCase):
         self.assertEqual(len(supplements), 36)
         self.assertIn("Von Anfang hat Gott den Himmel und die Erde erschaffen.", parashah_panel.hirsch_pane(editions["bereshit"]))
 
+    def test_hirsch_commentary_is_in_the_matching_verse_disclosure(self):
+        editions = parashah_panel.load()
+        self.assertEqual(len(editions), 54)
+        total = 0
+        continuations = []
+        for slug, portion in editions.items():
+            groups = portion["hirsch-commentary"]
+            verse_refs = {(c, v) for c, v, _ in portion["hirsch"]}
+            self.assertTrue(groups, slug)
+            for group in groups:
+                total += 1
+                first_page, last_page = group["pages"]
+                self.assertLessEqual(first_page, last_page)
+                self.assertTrue(group["paragraphs"])
+                if group["at"] is None:
+                    continuations.append(slug)
+                else:
+                    c, first, last = group["at"]
+                    self.assertIn((c, first), verse_refs)
+                    self.assertLessEqual(first, last)
+        self.assertEqual(total, 3468)
+        self.assertCountEqual(continuations, ["toldot", "vayetzei"])
+        html = parashah_panel.hirsch_pane(editions["bereshit"])
+        verse = html.split('id="hirsch-1-1"', 1)[1].split('id="hirsch-1-2"', 1)[0]
+        self.assertIn('<details class="pa-rashi pa-hirsch-comment">', verse)
+        self.assertIn("Die Lautverwandtschaft", verse)
+        self.assertIn('<bdi lang="he" dir="rtl">', verse)
+        self.assertIn("PDF-Seiten 9–14", verse)
+
     def test_ben_ish_chai_preserves_bands_and_segment_ids(self):
         records = ben_ish_chai_library.load()
         self.assertEqual(len(records), 154)
@@ -106,6 +135,16 @@ class ParashahTests(unittest.TestCase):
         self.assertIn("02/bih-0001030/", {record["href"] for record in weekly["vayechi"]})
         self.assertIn("04/bih-0002589/", {record["href"] for record in weekly["shlach"]})
         self.assertIn('<b>bold</b> &lt;script&gt;', ben_ish_chai_library.text_markup("<b>bold</b> <script>"))
+
+    def test_weekly_ben_ish_chai_can_read_the_chapter_in_place(self):
+        portion = parashah_panel.load()["vayishlach"]
+        html = parashah_panel.ben_ish_chai_pane(portion)
+        self.assertIn('data-pa-bih="../../ben-ish-chai/04/bih-0002077/"', html)
+        self.assertIn('class="pa-bih-text"', html)
+        record = next(r for r in ben_ish_chai_library.load() if r["href"] == "04/bih-0002077/")
+        chapter = ben_ish_chai_library.section(record, None, None)
+        self.assertIn('<div class="bih-chapter-text">', chapter)
+        self.assertIn('id="BIH-0002077"', chapter)
 
     def test_lesson_gains_a_small_panel_and_the_parashah_page_holds_the_text(self):
         source = next(iter(sorted((ROOT / "site/shiur").glob("*/index.html"))))

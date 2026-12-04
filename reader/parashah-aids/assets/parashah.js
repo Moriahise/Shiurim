@@ -59,7 +59,7 @@
     panel.querySelectorAll('.pa-pane').forEach(p => { p.hidden = !(p.dataset.slug === slug && p.dataset.pane === tab); });
     tabs.forEach(t => t.setAttribute('aria-selected', String(t.dataset.paTab === tab)));
     panel.querySelectorAll('[data-pa-slug]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.paSlug === slug)));
-    if (root.classList.contains('pa-is-open')) load(slug);
+    if (root.classList.contains('pa-is-open')) load(slug).then(showOpenBenIshChai);
   }
   function select(next, remember) { tab = next; if (remember) { state.tab = next; write(); } show(); panel.querySelector('.pa-body').scrollTop = 0; }
   function applyPin() {
@@ -120,5 +120,40 @@
       const pane = b.closest('.pa-pane');
       b.addEventListener('click', () => { const off = !pane.classList.toggle('pa-no-ar'); b.setAttribute('aria-pressed', String(off)); });
     });
+    scope.querySelectorAll('[data-pa-bih]').forEach(details => {
+      details.addEventListener('toggle', () => { if (details.open) loadBenIshChai(details); });
+    });
+    showOpenBenIshChai();
+  }
+
+  function showOpenBenIshChai() {
+    document.querySelectorAll('.pa-pane:not([hidden]) [data-pa-bih][open]').forEach(loadBenIshChai);
+  }
+
+  function loadBenIshChai(details) {
+    if (details.dataset.bihState) return;
+    const source = details.dataset.paBih;
+    const output = details.querySelector('.pa-bih-text');
+    const pane = details.closest('.pa-pane');
+    details.dataset.bihState = 'loading';
+    output.setAttribute('aria-busy', 'true');
+    fetch(source, { credentials: 'same-origin' }).then(response => {
+      if (!response.ok) throw new Error(response.status);
+      return response.text();
+    }).then(text => {
+      const doc = new DOMParser().parseFromString(text, 'text/html');
+      const section = doc.querySelector('.bih-chapter-text');
+      if (!section) throw new Error('Missing reading text');
+      const key = source.split('/').filter(Boolean).slice(-2).join('-');
+      section.querySelectorAll('.bih-segment[id]').forEach(segment => {
+        const id = `pa-bih-${pane.dataset.slug}-${key}-${segment.id}`;
+        segment.id = id;
+        segment.querySelector('.bih-anchor').setAttribute('href', `#${id}`);
+      });
+      output.replaceChildren(...[...section.childNodes].map(n => document.importNode(n, true)));
+      details.dataset.bihState = 'ready';
+    }).catch(() => {
+      delete details.dataset.bihState;
+    }).finally(() => output.removeAttribute('aria-busy'));
   }
 })();

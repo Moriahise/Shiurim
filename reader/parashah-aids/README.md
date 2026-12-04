@@ -6,7 +6,7 @@ Welche Reiter diese Seite zeigt, steht in `config.json`. Derselbe Code läuft im
 |---|---|---|
 | Shiurim | Chumash · Rashi – ganzer Wochenabschnitt Vers für Vers, Raschi aufklappbar | Sefaria · Hebräisch „Miqra according to the Masorah“ (CC-BY-SA) · Englisch und Raschi HE/EN „Metsudah Publications 2009“ (CC-BY) |
 | Shiurim | Mefarshim – ausgewählte Stellen zu jeder Parascha | Sefaria-Export mit Versions- und Lizenznachweis pro Auszug. |
-| Shiurim | Hirsch – deutsche Toraübersetzung | 5.846 Verse aus der gelieferten Satzvorlage, ergänzt um 36 dort fehlende deutsche Verse in Genesis. Die Ergänzungen sind am Vers gekennzeichnet. |
+| Shiurim | Hirsch – deutsche Toraübersetzung und Kommentar | 5.846 Verse und 3.468 Kommentarabschnitte. Der Kommentar lässt sich am Vers aufklappen. |
 | Shiurim | Ben Ish Chai – hebräisch-englische Leseausgabe | Vier gelieferte Bände, 154 Abschnitte und 2.967 zweisprachige Segmente. |
 | Shiurim | Likkutei Sichos – Links zu „Selections from Likkutei Sichos“ (Englisch neben Hebräisch/Jiddisch) | Chabad.org / Sichos in English · nur verlinkt (Weitergabe auf Websites nur mit Genehmigung) |
 | Zohar | DailyZohar – Link zur Parascha auf DailyZohar.com und zum ganzen Zohar-Abschnitt bei Sefaria | DailyZohar erlaubt keine Weitergabe, daher nur verlinkt |
@@ -30,9 +30,9 @@ Der Offline-Bestand übernimmt die Texte der angegebenen Versionen. Fußnoten, e
 
 ## Leseausgaben
 
-Hirschs deutscher Text ist unter `reader/editions/hirsch/` versweise gespeichert. Die Seitennummern beziehen sich auf die gelieferten PDFs einschließlich Vorsatz. In Genesis 24:63–67, 25:1–20 und 28:10–20 sind die deutschen Spalten der Satzvorlage leer. Dort ergänzt die Webausgabe dieselbe historische Übersetzung aus der von Marina Struse digitalisierten Ausgabe auf [talmud.de](https://talmud.de/torah/index.html) und nennt den Fundort am Vers. Den historischen Kommentar bieten die zusätzlich verlinkten Digitalisate.
+Hirschs deutscher Text ist unter `reader/editions/hirsch/` versweise gespeichert. Die komprimierten Kommentarabschnitte stammen aus dem neun Punkt großen Satz der gelieferten PDFs. Gedruckte Kapitel- und Versüberschriften bestimmen die Zuordnung. Zwei nach einer Lücke einsetzende Fortsetzungen erscheinen mit ihren PDF-Seiten. Die Seitennummern beziehen sich auf die gelieferten PDFs einschließlich Vorsatz. In Genesis 24:63–67, 25:1–20 und 28:10–20 fehlen der deutsche Text und der Kommentar in der gelieferten Vorlage. Die deutsche Versübersetzung stammt dort aus der von Marina Struse digitalisierten Ausgabe auf [talmud.de](https://talmud.de/torah/index.html). Der Fundort ist am Vers vermerkt.
 
-Die TXT-Dateien der vier Bände von Ben Ish Chai liefern den Wortlaut, die Reihenfolge, die Segmentnummern und Hervorhebungen für die Leseausgabe. Kapitel ohne ausdrückliche Überschrift sind nach Anfangsvers und Segment-ID zugeordnet. Überschneidende Kennungen bleiben in ihrem jeweiligen Band erhalten. Die Startseite `/ben-ish-chai/` bietet das vollständige Inhaltsverzeichnis einschließlich Einleitung, Derashot und Chanukka. Die Wochenreiter verlinken auf die jeweiligen Kapitel.
+Die TXT-Dateien der vier Bände von Ben Ish Chai liefern den Wortlaut, die Reihenfolge, die Segmentnummern und Hervorhebungen für die Leseausgabe. Kapitel ohne ausdrückliche Überschrift sind nach Anfangsvers und Segment-ID zugeordnet. Überschneidende Kennungen bleiben in ihrem jeweiligen Band erhalten. Die Startseite `/ben-ish-chai/` bietet das vollständige Inhaltsverzeichnis einschließlich Einleitung, Derashot und Chanukka. Der Wochenreiter lädt die Kapitel der jeweiligen Parascha direkt in die Seitenleiste. Die Leseseite bleibt zusätzlich erreichbar.
 
 ## Befehle
 

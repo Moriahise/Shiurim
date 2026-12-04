@@ -83,13 +83,14 @@ def section(record, previous, following):
     title = bilingual(record['en'], record['he'])
     index = f'<a href="../../#volume-{volume}">{bilingual("Contents", "תוכן העניינים")}</a>'
     parts = [f'<nav class="pa-page-nav">{index}<span>{volume_label(volume)}</span></nav>',
-             f'<h1>{title}</h1>', f'<p class="pa-note">{bilingual(*YEARS[record["year"]])}</p>']
+             f'<h1>{title}</h1>', f'<p class="pa-note">{bilingual(*YEARS[record["year"]])}</p>',
+             '<div class="bih-chapter-text">']
     for identifier, number, original, translation in record['segments']:
         parts.append(f'<article class="bih-segment" id="{identifier}"><a class="bih-anchor" href="#{identifier}" '
                      f'aria-label="Segment {number}, {identifier}">{escape(number)}</a>'
                      f'<div class="bih-pair"><div class="l-he" lang="he" dir="rtl">{text_markup(original)}</div>'
                      f'<div class="l-en" lang="en" dir="ltr">{text_markup(translation)}</div></div></article>')
-    parts.append('<nav class="pa-page-nav bih-next" aria-label="Adjacent sections">')
+    parts.append('</div><nav class="pa-page-nav bih-next" aria-label="Adjacent sections">')
     for other, en, he in ((previous, '← Previous section', 'המדור הקודם'), (following, 'Next section →', 'המדור הבא')):
         if other:
             parts.append(f'<a href="../../{other["href"]}">{bilingual(en, he)}</a>')
