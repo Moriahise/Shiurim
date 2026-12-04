@@ -130,3 +130,20 @@ html.pa-ready.pa-is-open .pa-launcher{display:none}
 }
 @media(prefers-reduced-motion:reduce){html.pa-ready .pa{transition:none}}
 @media print{.pa,.pa-launcher,.reading-actions .pa-open,.pa-toc,.pa-toc-head{display:none!important}html.pa-ready.pa-pinned body{padding:0}}
+/* Complete Mefarshim: commentator choice, Hebrew-only passages */
+.pa-mef-tools{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.pa-mef-tools button{border:1px solid var(--line);background:var(--white);padding:4px 10px;font-size:11px;cursor:pointer}
+.pa-mef-tools button .l-he{font-size:14px}
+html[data-mode=parallel] .pa-mef-tools .l-he{display:inline;margin-inline-start:.4em}
+.pa-mef-tools [aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.pa-mef+.pa-mef{margin-top:2px}
+.pa-mef>summary .l-he{font-size:15px}
+.pa-he-only{font-family:var(--he);font-size:18px;line-height:1.7;margin:0 0 6px}
+.pa-he-note{display:block;font-size:10.5px;color:var(--muted);margin:4px 0 2px;font-style:italic}
+.pa-intros .pa-mef{margin-bottom:6px}
+.pa-mef-credits{margin:8px 0 0;padding-inline-start:16px}
+.pa-mef-credits li{margin:0 0 4px}
+[data-mef-show=ramban] .pa-mef:not([data-mef=ramban]),[data-mef-show=abarbanel] .pa-mef:not([data-mef=abarbanel]),
+[data-mef-show=ibn-ezra] .pa-mef:not([data-mef=ibn-ezra]),[data-mef-show=or-hachaim] .pa-mef:not([data-mef=or-hachaim]),
+[data-mef-show=rabbenu-bachya] .pa-mef:not([data-mef=rabbenu-bachya]),[data-mef-show=sforno] .pa-mef:not([data-mef=sforno]){display:none}
+html[data-mode=parallel] .pa-rashi>summary .l-he{margin-inline-start:.45em}

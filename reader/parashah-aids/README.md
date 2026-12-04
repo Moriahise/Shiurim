@@ -5,7 +5,7 @@ Welche Reiter diese Seite zeigt, steht in `config.json`. Derselbe Code läuft im
 | Repo | Reiter | Quelle und Lizenz |
 |---|---|---|
 | Shiurim | Chumash · Rashi – ganzer Wochenabschnitt Vers für Vers, Raschi aufklappbar | Sefaria · Hebräisch „Miqra according to the Masorah“ (CC-BY-SA) · Englisch und Raschi HE/EN „Metsudah Publications 2009“ (CC-BY) |
-| Shiurim | Mefarshim – ausgewählte Stellen zu jeder Parascha | Sefaria-Export mit Versions- und Lizenznachweis pro Auszug. |
+| Shiurim | Commentaries · מפרשים – Ramban, Abarbanel, Ibn Ezra, Or HaChaim, Rabbenu Bachya und Sforno vollständig, nach Kapiteln geordnet, Vers für Vers aufklappbar wie Chumash · Rashi; Auswahl einzelner Kommentatoren | Sefaria, lokal gespeichert · Ausgaben und Lizenzen siehe „Mefarshim in Shiurim“ |
 | Shiurim | Hirsch – deutsche Toraübersetzung und Kommentar | 5.846 Verse und 3.468 Kommentarabschnitte. Der Kommentar lässt sich am Vers aufklappen. |
 | Shiurim | Ben Ish Chai – hebräisch-englische Leseausgabe | Vier gelieferte Bände, 154 Abschnitte und 2.967 zweisprachige Segmente. |
 | Shiurim | Likkutei Sichos – Links zu „Selections from Likkutei Sichos“ (Englisch neben Hebräisch/Jiddisch) | Chabad.org / Sichos in English · nur verlinkt (Weitergabe auf Websites nur mit Genehmigung) |
@@ -22,7 +22,22 @@ Weitere Dateien: `parashot.json` (54 Abschnitte mit Versgrenzen, von Sefaria), `
 
 ## Mefarshim in Shiurim
 
-`commentaries/<torabuch>.json` speichert pro Parascha hebräische Auszüge von Ramban (Nachmanides), Abarbanel, Ibn Ezra, Or HaChaim, Rabbenu Bachya ben Asher und Sforno. Bei Ramban, Or HaChaim, Rabbenu Bachya und Sforno ergänzt der Import die englische Übersetzung, wenn der konkrete Eintrag in einer offen lizenzierten Version vorliegt. Die Stellen stammen aus dem Versbereich der Parascha. Rambams *Mishneh Torah* wird bei ausgewählten Paraschot als thematisch passende Halakha geführt.
+Der Reiter „Commentaries“ zeigt die sechs Kommentare **vollständig**: pro Parascha alle Verse mit Toratext (Hebräisch/Englisch wie im Reiter Chumash · Rashi), darunter je Kommentator ein aufklappbarer Eintrag mit Anzahl der Abschnitte. Oben lässt sich „Alle“ oder ein einzelner Kommentator wählen (die Wahl bleibt im Browser gespeichert); „Open all“ öffnet nur die sichtbaren Einträge. Bei der ersten Parascha eines Buches stehen die Einleitungen der Kommentatoren voran. Die Sprache folgt der Umschaltung EN · עב · Parallel; wo es zu einem Vers keine englische Übersetzung gibt, erscheint der hebräische Text mit dem Hinweis „Hebrew only“.
+
+Speicherung: `reader/editions/mefarshim/<buch>/<kommentator>.json.gz` (Kapitel → Vers → Abschnitte, mit Ausgaben- und Lizenzangaben). Erneuern mit `python3 reader/import_mefarshim.py` (oder nur einen Kommentator: `… import_mefarshim.py ramban`). Der Build schreibt pro Parascha eine eigene Seite `/parashah/<parascha>/mefarshim/`; das Panel lädt sie erst, wenn der Reiter geöffnet wird. Diese Seiten haben ein eigenes Größenbudget (80 MB), getrennt von der 50-MB-Grenze der übrigen Website – wie beim Hirsch-Kommentar.
+
+| Kommentator | Hebräisch | Englisch (je Vers die erste vorhandene) |
+|---|---|---|
+| Ramban | Sefaria Vocalized Edition (CC0) | Chavel, Shilo 1971–76 (CC-BY) · Sefaria Community Translation (CC0) |
+| Abarbanel | Warschau 1862 (gemeinfrei) | Sefaria Community Translation (CC0) – nur wenige Abschnitte übersetzt |
+| Ibn Ezra | Piotrków 1907–11 bzw. „On Your Way“ (gemeinfrei) | Shachter (CC-BY, Deuteronomium) · Strickman/Silver, Menorah 1988–2004 (**CC-BY-NC**, nichtkommerzielle Nutzung) · Sefaria Community Translation (CC0) |
+| Or HaChaim | Sefaria Vocalized Edition (CC0) | Munk (CC-BY) · Sefaria Community Translation (CC0) |
+| Rabbenu Bachya | Sefaria Vocalized Edition (CC0) | Munk 1998 (CC-BY) · Sefaria Community Translation (CC0) |
+| Sforno | Sefaria Vocalized Edition (CC0) | Munk, HaChut Hameshulash (CC-BY) · Sefaria Community Translation (CC0) · Wikisource (CC-BY-SA) |
+
+Die einzige vollständige englische Übersetzung des Ibn Ezra auf Sefaria (Strickman/Silver) steht unter CC-BY-NC; sie ist eingebunden, weil Shiurim eine freie, nichtkommerzielle Lernseite ist. Soll sie entfallen, genügt es, `STRICKMAN` in `import_mefarshim.py` aus der Liste der Ibn-Ezra-Ausgaben zu nehmen und den Import zu wiederholen.
+
+`commentaries/<torabuch>.json` enthält weiterhin die frühere Auswahl je Parascha. Daraus erscheinen unter „Further readings“ die Einleitungen des *Ben Ish Chai* und die passenden Halachot aus Rambams *Mishneh Torah*.
 
 Die öffentlichen hebräischen Einleitungen zu *Ben Ish Chai* stammen aus der von Sefaria als gemeinfrei ausgewiesenen Wikisource-Ausgabe. Wo sich zwei Paraschot ein Kapitel teilen, zeigt die Quellenzeile den gemeinsamen Kapitelbezug. Die vorhandenen zweisprachigen Essenzen im Zyklus 5787 verwenden weiterhin die dafür bereits ausgewerteten Bände.
 
@@ -41,7 +56,8 @@ python reader/parashah_aids.py status
 python reader/parashah_aids.py fetch                 # fehlende Paraschot
 python reader/parashah_aids.py fetch vayeshev bo     # bestimmte
 python reader/parashah_aids.py fetch all --refresh   # alles neu
-python reader/parashah_commentaries.py               # Mefarshim in Shiurim aktualisieren
+python reader/import_mefarshim.py                    # vollständige Mefarshim neu laden
+python reader/parashah_commentaries.py               # Auswahl (Ben Ish Chai, Rambam) aktualisieren
 python reader/parashah_panel.py --site _site         # Build-Schritt (im Publish-Workflow)
 python -m unittest discover -s reader/tests -q
 ```

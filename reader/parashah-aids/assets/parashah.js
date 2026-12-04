@@ -39,21 +39,34 @@
     panel.querySelector('.pa-controls').prepend(copy);
   }
 
+  // Each pane names the page it comes from (data-src). Most share the Parashah page;
+  // the complete commentaries have their own page and load only when their tab is shown.
+  const docs = new Map();
+  function fetchDoc(src) {
+    if (!docs.has(src)) {
+      docs.set(src, fetch(src, { credentials: 'same-origin' })
+        .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(text => new DOMParser().parseFromString(text, 'text/html'))
+        .catch(error => { docs.delete(src); throw error; }));
+    }
+    return docs.get(src);
+  }
+  function fill(pane) {
+    if (!pane || pane.dataset.loaded) return Promise.resolve();
+    return fetchDoc(pane.dataset.src).then(doc => {
+      if (pane.dataset.loaded) return;
+      const source = doc.querySelector(`.pa-pane[data-pane="${pane.dataset.pane}"]`);
+      if (!source) return;
+      source.querySelector('.pa-pane-title')?.remove();
+      pane.replaceChildren(...[...source.childNodes].map(n => document.importNode(n, true)));
+      pane.dataset.loaded = '1';
+      wire(pane);
+    }).catch(() => {});
+  }
   function load(name) {
-    if (loaded.has(name)) return loaded.get(name);
-    const src = panel.querySelector(`.pa-pane[data-slug="${name}"]`).dataset.src;
-    const job = fetch(src, { credentials: 'same-origin' }).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); }).then(text => {
-      const doc = new DOMParser().parseFromString(text, 'text/html');
-      panel.querySelectorAll(`.pa-pane[data-slug="${name}"]`).forEach(pane => {
-        const source = doc.querySelector(`.pa-pane[data-pane="${pane.dataset.pane}"]`);
-        if (!source) return;
-        source.querySelector('.pa-pane-title')?.remove();
-        pane.replaceChildren(...[...source.childNodes].map(n => document.importNode(n, true)));
-        wire(pane);
-      });
-    }).catch(() => { loaded.delete(name); });
-    loaded.set(name, job);
-    return job;
+    const panes = [...panel.querySelectorAll(`.pa-pane[data-slug="${name}"]`)];
+    const current = panes.find(p => p.dataset.pane === tab) || panes[0];
+    return fill(current).then(() => Promise.all(panes.filter(p => p.dataset.src === current.dataset.src).map(fill)));
   }
   function show() {
     panel.querySelectorAll('.pa-pane').forEach(p => { p.hidden = !(p.dataset.slug === slug && p.dataset.pane === tab); });
@@ -106,20 +119,9 @@
   else if (state.open && state.pinned && wide()) open(false);
   else { state.open = false; panel.setAttribute('aria-hidden', 'true'); }
 
-  // Buttons inside loaded material: open all Rashi, Aramaic on/off.
+  // Buttons inside loaded material: open all Rashi, Aramaic on/off, commentator choice.
   function wire(scope) {
-    scope.querySelectorAll('[data-pa-rashi]').forEach(b => {
-      b.hidden = false;
-      b.addEventListener('click', () => {
-        const all = [...b.closest('.pa-pane, main').querySelectorAll('.pa-rashi')];
-        const openAll = !all.every(d => d.open); all.forEach(d => { d.open = openAll; });
-      });
-    });
-    scope.querySelectorAll('[data-pa-aramaic]').forEach(b => {
-      b.hidden = false;
-      const pane = b.closest('.pa-pane');
-      b.addEventListener('click', () => { const off = !pane.classList.toggle('pa-no-ar'); b.setAttribute('aria-pressed', String(off)); });
-    });
+    wireTools(scope);
     scope.querySelectorAll('[data-pa-bih]').forEach(details => {
       details.addEventListener('toggle', () => { if (details.open) loadBenIshChai(details); });
     });
@@ -155,5 +157,36 @@
     }).catch(() => {
       delete details.dataset.bihState;
     }).finally(() => output.removeAttribute('aria-busy'));
+  }
+
+  function wireTools(scope) {
+    scope.querySelectorAll('[data-pa-rashi]').forEach(b => {
+      b.hidden = false;
+      b.addEventListener('click', () => {
+        // Only what is visible: a chosen commentator hides the others.
+        const all = [...b.closest('.pa-pane, main').querySelectorAll('.pa-rashi')].filter(d => d.getClientRects().length);
+        const openAll = !all.every(d => d.open); all.forEach(d => { d.open = openAll; });
+      });
+    });
+    scope.querySelectorAll('[data-pa-aramaic]').forEach(b => {
+      b.hidden = false;
+      const pane = b.closest('.pa-pane');
+      b.addEventListener('click', () => { const off = !pane.classList.toggle('pa-no-ar'); b.setAttribute('aria-pressed', String(off)); });
+    });
+    const KEY = (location.pathname.split('/')[1] || 'site') + '.mefarshim';
+    scope.querySelectorAll('.pa-mef-tools').forEach(group => {
+      const pane = group.closest('.pa-pane');
+      const buttons = [...group.querySelectorAll('[data-pa-mef]')];
+      const choose = (key, remember) => {
+        if (!buttons.some(b => b.dataset.paMef === key)) key = 'all';
+        pane.dataset.mefShow = key;
+        buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.paMef === key)));
+        if (remember) { try { localStorage.setItem(KEY, key); } catch (_) { /* optional */ } }
+      };
+      buttons.forEach(b => b.addEventListener('click', () => choose(b.dataset.paMef, true)));
+      let saved = 'all';
+      try { saved = localStorage.getItem(KEY) || 'all'; } catch (_) { /* optional */ }
+      choose(saved, false);
+    });
   }
 })();
