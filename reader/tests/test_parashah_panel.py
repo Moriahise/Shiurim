@@ -3,6 +3,7 @@ import json
 import shutil
 import tempfile
 import unittest
+import subprocess
 from pathlib import Path
 
 from reader import ben_ish_chai_library, parashah_aids, parashah_panel
@@ -195,6 +196,53 @@ class ParashahTests(unittest.TestCase):
                     "ben-ish-chai": "../../ben-ish-chai/"}
         for key, _, _ in parashah_panel.TABS:
             self.assertIn(expected[key], standalone)
+
+
+class LearnTests(unittest.TestCase):
+    """Guided learning ("Begin learning") is an additional layer: it adds, it never replaces."""
+
+    def setUp(self):
+        if not parashah_panel.LEARN:
+            self.skipTest("guided learning is switched off for this site")
+        self.entries = parashah_panel.load()
+
+    def test_aliyot_cover_every_portion_in_order(self):
+        for slug, record in self.entries.items():
+            verses = [(v["c"], v["v"]) for v in record["chumash"]["verses"]]
+            aliyot = record["aliyot"]
+            self.assertEqual(len(aliyot), 7, slug)
+            self.assertEqual(tuple(aliyot[0][0]), verses[0], slug)
+            self.assertEqual(tuple(aliyot[-1][1]), verses[-1], slug)
+            positions = [verses.index(tuple(point)) for aliyah in aliyot for point in aliyah]
+            self.assertEqual(positions, sorted(positions), slug)
+
+    def test_parashah_page_offers_learning_without_touching_the_panes(self):
+        record = self.entries["noach"]
+        html = parashah_panel.parashah_page(record)
+        self.assertIn('class="lh-start" data-lh-start="noach" data-lh-src="./" hidden', html)
+        self.assertIn('assets/learn.js', html)
+        data = json.loads(html.split('<script type="application/json" id="lh-data">', 1)[1].split("</script>", 1)[0])
+        self.assertEqual(data["slug"], "noach")
+        self.assertEqual(len(data["aliyot"]), 7)
+        self.assertTrue(data["mefarshim"])
+        for key, _, _ in parashah_panel.TABS:
+            self.assertIn(f'data-pane="{key}"', html)
+        markup, _, button = parashah_panel.panel([record])
+        self.assertIn("data-lh-start", markup)
+        self.assertIn("data-lh-start", button)
+        self.assertIn('data-pa-open', button)
+
+    def test_learning_scripts_are_valid_and_complete(self):
+        assets = parashah_panel.AIDS / "assets"
+        voices = (assets / "learn-voices.js").read_text(encoding="utf-8")
+        for role in ("chavruta", "rav", "rosh", "chacham", "yoetz"):
+            self.assertIn(f"{role}: {{ en:", voices)
+        self.assertIn("שֶׁלֹּא יֶאֱרַע דְּבַר תַּקָּלָה", voices)
+        self.assertIn("מוֹדֶה אֲנִי לְפָנֶיךָ", voices)
+        node = shutil.which("node")
+        if node:
+            for name in ("learn.js", "learn-voices.js"):
+                subprocess.run([node, "--check", str(assets / name)], check=True)
 
 
 if __name__ == "__main__":

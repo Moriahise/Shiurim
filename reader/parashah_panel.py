@@ -49,6 +49,10 @@ HIRSCH_COMMENTARY_BYTES = 16_000_000
 MEFARSHIM = ROOT / "reader" / "editions" / "mefarshim"
 MEFARSHIM_ORDER = ("ramban", "abarbanel", "ibn-ezra", "or-hachaim", "rabbenu-bachya", "sforno")
 MEFARSHIM_BYTES = 80_000_000
+# Guided learning ("Begin learning"): an extra layer over the study aids, switched on per site in config.json.
+LEARN = bool(CONFIG.get("learn"))
+LEARN_ASSETS = ("learn.css", "learn-voices.js", "learn.js")
+LEARN_BUTTON = {"en": "Begin learning", "he": "בואו נלמד"}
 HEBREW_RUN = re.compile(r"[\u0590-\u05ff]+(?:[ '\u2018\u2019\u05be-]+[\u0590-\u05ff]+)*")
 
 
@@ -108,6 +112,9 @@ def load(ben_ish_chai_records=None):
                     with gzip.open(location, "rt", encoding="utf-8") as file:
                         works.append(json.load(file))
             mefarshim[book] = works
+    aliyot = {}
+    if LEARN and (AIDS / "aliyot.json").exists():
+        aliyot = json.loads((AIDS / "aliyot.json").read_text(encoding="utf-8"))
     entries = {}
     for path in sorted((AIDS / "data").glob("*.json")):
         record = json.loads(path.read_text(encoding="utf-8"))
@@ -122,6 +129,8 @@ def load(ben_ish_chai_records=None):
                 record["hirsch-commentary"] = json.load(file)
         if ben_ish_chai:
             record["ben-ish-chai"] = ben_ish_chai[record["slug"]]
+        if aliyot:
+            record["aliyot"] = aliyot.get(record["slug"], [])
         entries[record["slug"]] = record
     return entries
 
@@ -460,14 +469,38 @@ def panes(r):
     return {key: makers[key]() for key, _, _ in TABS}
 
 
-def standalone(title, root, nav, sections, eyebrow):
+def learn_head(root):
+    if not LEARN:
+        return ""
+    return (f'<link rel="stylesheet" href="{root}assets/learn.css"><script defer src="{root}assets/learn-voices.js"></script>'
+            f'<script defer src="{root}assets/learn.js"></script>')
+
+
+def learn_button(attributes):
+    """Hidden until learn.js runs; without JavaScript nothing changes."""
+    return (f'<button type="button" class="lh-start" {attributes} hidden>'
+            + bi(LEARN_BUTTON["en"] + " ▸", "◂ " + LEARN_BUTTON["he"]) + "</button>")
+
+
+def learn_data(r):
+    """What the guided learning needs besides the page itself (read from the Parashah page)."""
+    bih = [{"en": row["en"], "he": row["he"], "href": "../../ben-ish-chai/" + row["href"]}
+           for row in r.get("ben-ish-chai", []) if row["year"] == 1][:3]
+    data = {"slug": r["slug"], "en": r["en"], "he": r["he"], "book": r["book"], "aliyot": r.get("aliyot", []),
+            "mefarshim": bool(r.get("mefarshim")), "hirsch": bool(r.get("hirsch")), "bih": bih,
+            "sichos": [{"title": s["title"], "url": s["url"]} for s in r.get("sichos", [])]}
+    text = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return f'<script type="application/json" id="lh-data">{text}</script>'
+
+
+def standalone(title, root, nav, sections, eyebrow, head=""):
     return (f'<!doctype html>\n<html lang="en" dir="ltr" class="no-js" data-mode="en"><head>\n<meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(title)} · Shiurim</title>'
             f'<meta name="theme-color" content="#152d39"><meta name="color-scheme" content="light">'
             f'<meta http-equiv="Content-Security-Policy" content="{CSP}">'
             f'<link rel="icon" href="{root}assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="{root}assets/site.css">'
             f'<link rel="stylesheet" href="{root}assets/parashah.css"><script defer src="{root}assets/site.js"></script>'
-            f'<script defer src="{root}assets/parashah.js"></script></head><body class="pa-standalone">'
+            f'<script defer src="{root}assets/parashah.js"></script>{head}</head><body class="pa-standalone">'
             f'<header class="site-header"><a class="wordmark" href="{root}"><span class="brand-mark" aria-hidden="true">ש</span><span>SHIURIM<small lang="he" dir="rtl">שיעורים</small></span></a>'
             f'<div class="language-controls" role="group" aria-label="Reading language"><button data-mode-set="en" aria-pressed="true">EN</button>'
             f'<button data-mode-set="he" aria-pressed="false" lang="he">עב</button><button data-mode-set="parallel" aria-pressed="false">EN | עב</button></div></header>'
@@ -481,8 +514,10 @@ def parashah_page(r):
         f'<section class="pa-pane" id="{key}" data-pane="{key}" data-slug="{r["slug"]}"><h2 class="pa-pane-title">{bi(en, he)}</h2>{bodies[key]}</section>'
         for key, en, he in TABS)
     nav = f'<h1>{bi(r["en"], r["he"])}</h1><nav class="pa-page-nav">' + "".join(f'<a href="#{k}">{bi(en, he)}</a>' for k, en, he in TABS) + "</nav>"
+    if LEARN:
+        nav += learn_button(f'data-lh-start="{r["slug"]}" data-lh-src="./"') + learn_data(r)
     return standalone(f'{r["en"]} · Study aids', "../../", nav, sections,
-                      bi(TITLE["en"] + " · study aids", TITLE["he"] + " · עזרי לימוד"))
+                      bi(TITLE["en"] + " · study aids", TITLE["he"] + " · עזרי לימוד"), learn_head("../../"))
 
 
 def mefarshim_page(r):
@@ -517,13 +552,16 @@ def panel(found):
               f' data-label-en="{escape(BUTTON["en"], quote=True)}" data-label-he="{escape(BUTTON["he"], quote=True)}">'
               f'<header class="pa-head"><p class="eyebrow">{bi(TITLE["en"], TITLE["he"])}</p>'
               f'<h2 id="pa-heading">{bi(names_en + " · study aids", names_he + " · עזרי לימוד")}</h2>'
-              f'<div class="pa-controls"><button type="button" data-pa-pin aria-pressed="false" hidden title="Pin beside the text · הצמדה לצד הטקסט">{bi("Pin", "הצמד")}</button>'
+              + (learn_button('data-lh-start data-lh-root="../../parashah/"') if LEARN else "")
+              + f'<div class="pa-controls"><button type="button" data-pa-pin aria-pressed="false" hidden title="Pin beside the text · הצמדה לצד הטקסט">{bi("Pin", "הצמד")}</button>'
               f'<button type="button" data-pa-close hidden aria-label="Close · סגירה">×</button></div>{switch}'
               f'<nav class="pa-tabs" role="tablist" aria-label="Study aids">{tabs}</nav></header>'
               f'<div class="pa-body">{body}</div></section>')
     toc = (f'<p class="eyebrow pa-toc-head">{bi(TITLE["en"], TITLE["he"])}</p>'
            + "".join(f'<a class="pa-toc" href="#pa-{k}" data-pa-tab="{k}">{bi(en, he)}</a>' for k, en, he in TABS))
     button = f'<a class="pa-open" href="#parashah-aids" data-pa-open>{bi(BUTTON["en"], BUTTON["he"])}</a>'
+    if LEARN:
+        button += learn_button('data-lh-start data-lh-root="../../parashah/"')
     return markup, toc, button
 
 
@@ -535,7 +573,8 @@ def enrich(page, found):
         if html.count(needle) != 1:
             raise ValueError(f"Cannot place study aids in {page}: {needle}")
     markup, toc, button = panel(found)
-    html = html.replace("</head>", '<link rel="stylesheet" href="../../assets/parashah.css"><script defer src="../../assets/parashah.js"></script></head>')
+    html = html.replace("</head>", '<link rel="stylesheet" href="../../assets/parashah.css"><script defer src="../../assets/parashah.js"></script>'
+                        + learn_head("../../") + "</head>")
     html = html.replace('<div class="reading-actions">', '<div class="reading-actions">' + button)
     start = html.index('<aside class="contents">')
     end = html.index("</aside>", start)
@@ -552,7 +591,7 @@ def build(site):
     if not entries:
         print("No cached Parashah aids; nothing to add.")
         return 0
-    for name in ("parashah.css", "parashah.js"):
+    for name in ("parashah.css", "parashah.js") + (LEARN_ASSETS if LEARN else ()):
         shutil.copyfile(AIDS / "assets" / name, site / "assets" / name)
     if ben_ish_chai_records:
         ben_ish_chai_library.build(site, ben_ish_chai_records)

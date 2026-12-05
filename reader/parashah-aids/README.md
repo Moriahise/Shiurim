@@ -43,6 +43,32 @@ Die öffentlichen hebräischen Einleitungen zu *Ben Ish Chai* stammen aus der vo
 
 Der Offline-Bestand übernimmt die Texte der angegebenen Versionen. Fußnoten, externe Inline-Verweise und Layout-Auszeichnungen sind für die Leseansicht reduziert. Die Quellenangabe nennt die jeweilige Ausgabe und die Lizenzbezeichnung des Anbieters.
 
+## Geführtes Lernen („Begin learning · בואו נלמד“)
+
+Eine zusätzliche Ebene über den Lernhilfen; die Reiter und Seiten darunter bleiben unverändert. Eingeschaltet wird sie in `config.json` mit `"learn": true` (nur Shiurim). Der Button steht auf jeder Parascha-Seite unter der Überschrift, auf den Shiur-Seiten neben „Parashah“ und oben im Panel. Ohne JavaScript bleibt er verborgen.
+
+**Ablauf.** Auswahl: Aliyah des Tages (So = 1 … Schabbat = 7), jede andere Aliyah, ein Kapitel oder die ganze Parascha; dazu der Lehrer und die Optionen (Vorlesen, automatisch weiter, Rav Hirsch). Dann:
+1. Begrüßung und Gebet beim Eintritt ins Lehrhaus (Berachot 28b, Rabbi Nechunja ben HaKana).
+2. Vers für Vers: der Lehrer kündigt an, der Vers wird gelesen, Raschi kommt zu Wort, danach die Mefarschim. Das Stichwort, auf das sich ein Kommentar bezieht, wird im Vers markiert. Erwähnt ein Kommentator einen anderen (z. B. Ramban Raschi), stellt der Lehrer das als Gespräch vor.
+3. Rückfragen: „Was hat Raschi gestört?“, „Wer überzeugt euch mehr, A oder B?“, Fragen zum Nachdenken, kurze Wiederholungen.
+4. Am Ende Zusammenfassung, die eigenen Notizen, Hinweise zum Weiterlernen (Hirsch, Ben Ish Chai, Likkutei Sichos), dann die Hodaah beim Verlassen des Lehrhauses.
+
+**Lernende greifen ein:** Klick auf ein Wort des Verses („Wer spricht über dieses Wort?“), auf einen Kommentator („Den will ich hören“), Notiz/Frage schreiben, zu einem Vers springen, „Weiter lesen“ bei langen Kommentaren, Wiederholen. Der Lehrer antwortet jeweils passend zu seiner Rolle.
+
+**Geschriebene Fragen.** Unter „Note / question“ sucht „Ask the teacher“ nach Versangaben, Kommentatorennamen und Stichwörtern in der aktuellen Parascha. Fragen wie „What does Rashi say on 6:9?“, „מה ההבדל בין רש״י לרמב״ן כאן?“ und „Was sagt Hirsch zu 6:9?“ führen zu Textauszügen mit Quellenlinks. Wenn es keine eindeutige Stelle gibt, bittet das Lehrhaus um eine genauere Angabe. Die Suche verwendet die vorhandenen Texte und läuft im Browser ohne KI-Dienst. „Save note“ legt einen Eintrag ohne Suche ab. Fragen werden ebenfalls gespeichert.
+
+**Fünf Lehrer:** Chavruta (fragt und streitet mit), Rav (erklärt), Rosch Jeschiwa (Kuschiot, Vergleich der Rischonim), Talmid Chacham (Sprache und Wortlaut, bevorzugt Ibn Ezra und Hirsch), Jo'ez/Mentor (Bedeutung für das eigene Leben; bevorzugt Sforno, Rabbenu Bachja). Die Rolle bestimmt Ton, Häufigkeit der Fragen, Zahl der Kommentatoren pro Vers und welche Mefarschim bevorzugt werden.
+
+**Immer verschieden, aber ähnlich:** Jeder Satz des Lehrers hat mehrere Fassungen (`assets/learn-voices.js`, je Englisch und Hebräisch). Ein Zufallsgenerator mit Startwert aus Parascha, Einheit, Datum und Rolle wählt Fassungen und Kommentatoren aus. Er bevorzugt dabei Kommentatoren, die länger nicht dran waren oder einen anderen erwähnen, und wiederholt dieselbe Formulierung nicht sofort.
+
+**Vorlesen** nutzt die Sprachausgabe des Browsers: Englisch, Hebräisch, Deutsch für Hirsch, Tempo einstellbar. Ob es eine hebräische Stimme gibt, hängt vom Gerät ab; wenn nicht, sagt der Lehrer das einmal. Beim Vorlesen wird der Gottesname als „HaSchem“ gelesen.
+
+**Lernstand.** Einstellungen einschließlich Sprachmodus, angefangene und abgeschlossene Einheiten, Notizen und Fragen werden im Browser gespeichert. Unter „Learning backup“ lädt „Save learning state (JSON)“ eine Datei für alle Paraschot herunter. „Load learning state (JSON)“ prüft die Datei und ersetzt nach Bestätigung den gespeicherten Stand. Beim Fortsetzen beginnt der Unterricht am gespeicherten Vers. Unter „Saved notes and questions“ sind die Einträge der angezeigten Parascha abrufbar. Die JSON-Datei enthält die eigenen Notizen und Fragen im Klartext.
+
+**Dateien:** `assets/learn.js` (Ablauf), `assets/learn-voices.js` (Rollen, Sätze, Gebete), `assets/learn.css`, `aliyot.json` (Aliyot-Grenzen, erneuern mit `python reader/parashah_aliyot.py`). Die Texte liest das Lernen aus den vorhandenen Seiten `/parashah/<parascha>/` und `/parashah/<parascha>/mefarshim/`.
+
+**Gebete:** Hebräisch nach Berachot 28b (Mischna Berachot 4,2); Englisch: A. Cohen, *Tractate Berakot*, Cambridge 1921 (gemeinfrei).
+
 ## Leseausgaben
 
 Hirschs deutscher Text ist unter `reader/editions/hirsch/` versweise gespeichert. Die komprimierten Kommentarabschnitte stammen aus dem neun Punkt großen Satz der gelieferten PDFs. Gedruckte Kapitel- und Versüberschriften bestimmen die Zuordnung. Zwei nach einer Lücke einsetzende Fortsetzungen erscheinen mit ihren PDF-Seiten. Die Seitennummern beziehen sich auf die gelieferten PDFs einschließlich Vorsatz. In Genesis 24:63–67, 25:1–20 und 28:10–20 fehlen der deutsche Text und der Kommentar in der gelieferten Vorlage. Die deutsche Versübersetzung stammt dort aus der von Marina Struse digitalisierten Ausgabe auf [talmud.de](https://talmud.de/torah/index.html). Der Fundort ist am Vers vermerkt.
@@ -57,6 +83,7 @@ python reader/parashah_aids.py fetch                 # fehlende Paraschot
 python reader/parashah_aids.py fetch vayeshev bo     # bestimmte
 python reader/parashah_aids.py fetch all --refresh   # alles neu
 python reader/import_mefarshim.py                    # vollständige Mefarshim neu laden
+python reader/parashah_aliyot.py                     # Aliyot-Grenzen für das geführte Lernen
 python reader/parashah_commentaries.py               # Auswahl (Ben Ish Chai, Rambam) aktualisieren
 python reader/parashah_panel.py --site _site         # Build-Schritt (im Publish-Workflow)
 python -m unittest discover -s reader/tests -q

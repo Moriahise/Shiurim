@@ -2,6 +2,7 @@
  "sources": ["chumash", "commentaries", "hirsch", "ben-ish-chai", "sichos"],
  "title": {"en": "Weekly Parashah", "he": "פרשת השבוע"},
  "button": {"en": "Parashah", "he": "הפרשה"},
+ "learn": true,
  "tabs": [
   {"key": "chumash", "en": "Chumash · Rashi", "he": "חומש · רש״י"},
   {"key": "commentaries", "en": "Commentaries", "he": "מפרשים"},
