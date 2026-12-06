@@ -1,24 +1,8 @@
 {
   "schema": 1,
-  "calculated_at": "2026-12-05T21:19:47.298053+02:00",
+  "calculated_at": "2026-12-06T03:45:16.873151+02:00",
   "timezone": "Asia/Jerusalem",
   "weeks": [
-    {
-      "target_shabbat": "2026-12-05",
-      "hebrew_date": "כ״ה כסלו תשפ״ז",
-      "israel": {
-        "en": "Vayeishev",
-        "he": "וישב"
-      },
-      "diaspora": {
-        "en": "Vayeishev",
-        "he": "וישב"
-      },
-      "different_readings": false,
-      "festival": "Chanuka",
-      "festival_he": "חנוכה",
-      "has_weekly_parashah": true
-    },
     {
       "target_shabbat": "2026-12-12",
       "hebrew_date": "ב׳ טבת תשפ״ז",
@@ -829,6 +813,22 @@
       "diaspora": {
         "en": "Chayei Sarah",
         "he": "חיי שרה"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": true
+    },
+    {
+      "target_shabbat": "2027-12-04",
+      "hebrew_date": "ד׳ כסלו תשפ״ח",
+      "israel": {
+        "en": "Toldos",
+        "he": "תולדות"
+      },
+      "diaspora": {
+        "en": "Toldos",
+        "he": "תולדות"
       },
       "different_readings": false,
       "festival": null,
