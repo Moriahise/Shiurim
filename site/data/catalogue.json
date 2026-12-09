@@ -117,6 +117,19 @@
       },
       "target_shabbat": "2026-12-05",
       "category": "tanach"
+    },
+    {
+      "id": "5787-2026-12-12",
+      "title": {
+        "en": "Mikeitz: Foresight and the Common Good",
+        "he": "מקץ: מבט קדימה וטובת הכלל"
+      },
+      "parashah": {
+        "en": "Mikeitz",
+        "he": "מקץ"
+      },
+      "target_shabbat": "2026-12-12",
+      "category": "tanach"
     }
   ]
 }
