@@ -130,6 +130,19 @@
       },
       "target_shabbat": "2026-12-12",
       "category": "tanach"
+    },
+    {
+      "id": "5787-2026-12-19",
+      "title": {
+        "en": "Vayigash — From Plea to Providence",
+        "he": "ויגש — מן התחינה אל ההשגחה"
+      },
+      "parashah": {
+        "en": "Vayigash",
+        "he": "ויגש"
+      },
+      "target_shabbat": "2026-12-19",
+      "category": "tanach"
     }
   ]
 }
