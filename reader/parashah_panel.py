@@ -44,6 +44,7 @@ CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' 
 HIRSCH_VOLUMES = {"Genesis": 1, "Exodus": 2, "Leviticus": 3, "Numbers": 4, "Deuteronomy": 5}
 HIRSCH_BOOKS = {"Genesis": "Genesis", "Exodus": "Exodus", "Leviticus": "Levitikus",
                 "Numbers": "Numeri", "Deuteronomy": "Deuteronomium"}
+ANNUAL_COURSE_BYTES = 10_000_000  # Per course, including its source sheets and index.
 HIRSCH_COMMENTARY_BYTES = 16_000_000
 # Complete Mefarshim, one lazily loaded page per Parashah (own budget, like Hirsch's commentary).
 MEFARSHIM = ROOT / "reader" / "editions" / "mefarshim"
@@ -584,6 +585,23 @@ def enrich(page, found):
     return True
 
 
+def annual_course_bytes(site):
+    """Count only the annual publisher's HTML, never regular YYYY-MM-DD lessons."""
+    totals = {}
+    for page in (site / "shiur").glob("*/**/index.html"):
+        parts = page.relative_to(site / "shiur").parts
+        match = re.fullmatch(r"([0-9]{4})-(?:(?:[0-9]{2}|holiday)-[a-z0-9-]+-halacha|halakha)", parts[0])
+        if not match or int(match[1]) < 5788 or parts[1:] not in (("index.html",), ("sources", "index.html")):
+            continue
+        year = match[1]
+        if (site / "shiur" / f"{year}-halakha/index.html").is_file():
+            totals[year] = totals.get(year, 0) + page.stat().st_size
+    for year, size in totals.items():
+        if size >= ANNUAL_COURSE_BYTES:
+            raise ValueError(f"Annual course {year} size limit exceeded: {size} bytes")
+    return sum(totals.values())
+
+
 def build(site):
     site = Path(site)
     ben_ish_chai_records = ben_ish_chai_library.load() if "ben-ish-chai" in CONFIG["sources"] else None
@@ -625,10 +643,11 @@ def build(site):
         raise ValueError(f"Hirsch commentary size limit exceeded: {hirsch_bytes} bytes")
     if mefarshim_bytes >= MEFARSHIM_BYTES:
         raise ValueError(f"Mefarshim size limit exceeded: {mefarshim_bytes} bytes")
-    if MAX_READER_BYTES and total - hirsch_bytes - mefarshim_bytes >= MAX_READER_BYTES:
+    annual_bytes = annual_course_bytes(site)
+    if MAX_READER_BYTES and total - hirsch_bytes - mefarshim_bytes - annual_bytes >= MAX_READER_BYTES:
         raise ValueError(f"Reader size limit exceeded: {total} bytes")
     print(json.dumps({"parashot": len(entries), "lessons": enriched, "skipped": skipped, "bytes": total,
-                      "hirsch_commentary_bytes": hirsch_bytes, "mefarshim_bytes": mefarshim_bytes}))
+                      "annual_course_bytes": annual_bytes, "hirsch_commentary_bytes": hirsch_bytes, "mefarshim_bytes": mefarshim_bytes}))
     return enriched
 
 
