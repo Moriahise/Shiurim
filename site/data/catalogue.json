@@ -143,6 +143,19 @@
       },
       "target_shabbat": "2026-12-19",
       "category": "tanach"
+    },
+    {
+      "id": "5787-2026-12-26",
+      "title": {
+        "en": "Vayechi: Blessing Without Erasing Memory",
+        "he": "ויחי: ברכה בלי למחוק את הזיכרון"
+      },
+      "parashah": {
+        "en": "Vayechi",
+        "he": "ויחי"
+      },
+      "target_shabbat": "2026-12-26",
+      "category": "tanach"
     }
   ]
 }
