@@ -156,6 +156,19 @@
       },
       "target_shabbat": "2026-12-26",
       "category": "tanach"
+    },
+    {
+      "id": "5787-2027-01-02",
+      "title": {
+        "en": "Shemos: How Redemption Begins",
+        "he": "שמות: כיצד מתחילה הגאולה"
+      },
+      "parashah": {
+        "en": "Shemos",
+        "he": "שמות"
+      },
+      "target_shabbat": "2027-01-02",
+      "category": "tanach"
     }
   ]
 }
